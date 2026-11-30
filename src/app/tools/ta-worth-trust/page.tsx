@@ -2,6 +2,8 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
+import { usePersistHydrated } from '@/lib/hooks/usePersistHydrated';
+import { useTrustStore, type TrustPhase } from '@/stores/trustStore';
 import {
   maritalOptions,
   childrenOptions,
@@ -28,9 +30,6 @@ import {
   type Candidate,
   type CandidateScore,
 } from '@/data/ta-worth-trust/trustData';
-
-// ── 阶段类型 ──
-type Phase = 'social' | 'nominate' | 'evaluate' | 'alternative' | 'report';
 
 // ── Radio 选择组件 ──
 function RadioGroup<T extends string>({
@@ -281,7 +280,7 @@ function NominatePhase({
   candidates: Candidate[];
   onAdd: (relation: CandidateRelation) => void;
   onRemove: (id: string) => void;
-  onUpdate: (id: string, field: keyof Candidate, value: string) => void;
+  onUpdate: (id: string, field: 'name' | 'phone', value: string) => void;
   onNoCandidate: () => void;
   onNext: () => void;
   onBack: () => void;
@@ -560,10 +559,12 @@ function ReportPhase({
   candidates,
   scoreResults,
   recommendation,
+  onReset,
 }: {
   candidates: Candidate[];
   scoreResults: CandidateScore[];
   recommendation: { topId: string; reason: string } | null;
+  onReset: () => void;
 }) {
   const topCandidate = candidates.find((c) => c.id === recommendation?.topId);
   const topRelOpt = topCandidate ? relationTypeOptions.find((r) => r.value === topCandidate.relation) : null;
@@ -789,13 +790,15 @@ function ReportPhase({
       </div>
 
       {/* 重新测评 */}
-      <div className="flex justify-center">
-        <Link
-          href="/tools/ta-worth-trust"
+      <div className="flex flex-col items-center gap-2">
+        <button
+          type="button"
+          onClick={onReset}
           className="inline-block rounded-xl border border-[#C87941] bg-white px-6 py-3 text-sm font-bold text-[#C87941] transition-all hover:bg-[#FDF5EE]"
         >
           重新评估
-        </Link>
+        </button>
+        <span className="text-[11px] text-[#A8927A]">清空本机保存的答案，从第一步重来</span>
       </div>
     </div>
   );
@@ -803,59 +806,78 @@ function ReportPhase({
 
 // ── 主页面 ──
 export default function TaWorthTrustPage() {
-  const [phase, setPhase] = useState<Phase>('social');
+  const hydrated = usePersistHydrated(useTrustStore);
 
-  // 社交状况
-  const [marital, setMarital] = useState<MaritalStatus | null>(null);
-  const [childrenStatus, setChildrenStatus] = useState<ChildrenStatus | null>(null);
-  const [parentsAlive, setParentsAlive] = useState<ParentsStatus | null>(null);
-  const [siblingRelation, setSiblingRelation] = useState<RelationQuality | null>(null);
-  const [closeFriends, setCloseFriends] = useState<number | null>(null);
-  const [isSolo, setIsSolo] = useState<boolean | null>(null);
+  const phase = useTrustStore((s) => s.phase);
+  const marital = useTrustStore((s) => s.marital);
+  const childrenStatus = useTrustStore((s) => s.childrenStatus);
+  const parentsAlive = useTrustStore((s) => s.parentsAlive);
+  const siblingRelation = useTrustStore((s) => s.siblingRelation);
+  const closeFriends = useTrustStore((s) => s.closeFriends);
+  const isSolo = useTrustStore((s) => s.isSolo);
+  const candidates = useTrustStore((s) => s.candidates);
+  const scores = useTrustStore((s) => s.scores);
 
-  // 候选人
-  const [candidates, setCandidates] = useState<Candidate[]>([]);
-  const [scores, setScores] = useState<Record<string, Record<string, number>>>({});
-  const [scoreResults, setScoreResults] = useState<CandidateScore[]>([]);
-  const [recommendation, setRecommendation] = useState<{ topId: string; reason: string } | null>(null);
+  const setPhase = useTrustStore((s) => s.setPhase);
+  const setMarital = useTrustStore((s) => s.setMarital);
+  const setChildrenStatus = useTrustStore((s) => s.setChildrenStatus);
+  const setParentsAlive = useTrustStore((s) => s.setParentsAlive);
+  const setSiblingRelation = useTrustStore((s) => s.setSiblingRelation);
+  const setCloseFriends = useTrustStore((s) => s.setCloseFriends);
+  const setIsSolo = useTrustStore((s) => s.setIsSolo);
+  const addCandidate = useTrustStore((s) => s.addCandidate);
+  const removeCandidate = useTrustStore((s) => s.removeCandidate);
+  const updateCandidate = useTrustStore((s) => s.updateCandidate);
+  const setScore = useTrustStore((s) => s.setScore);
+  const reset = useTrustStore((s) => s.reset);
 
-  let candidateIdCounter = 0;
-  const genId = () => `cand_${++candidateIdCounter}_${Date.now()}`;
+  // 报告内容全部由答案派生，不另存一份：刷新后从本机恢复答案即可还原报告，
+  // 也避免「答案改了、报告还是旧的」两份数据不同步。
+  const scoreResults = candidates.map((c) => calculateCandidateScore(c.id, scores[c.id] ?? {}));
+  const recommendation = getRecommendation(scoreResults);
 
-  const handleAddCandidate = (relation: CandidateRelation) => {
-    setCandidates((prev) => [...prev, { id: genId(), name: '', relation }]);
-  };
-
-  const handleRemoveCandidate = (id: string) => {
-    setCandidates((prev) => prev.filter((c) => c.id !== id));
-    setScores((prev) => {
-      const next = { ...prev };
-      delete next[id];
-      return next;
+  // 切步后回到顶部：下一步按钮在长页底部，不重置会落在新内容的中段
+  const wrapRef = React.useRef<HTMLDivElement | null>(null);
+  const prevPhase = React.useRef<TrustPhase>(phase);
+  React.useEffect(() => {
+    if (prevPhase.current === phase) return;
+    prevPhase.current = phase;
+    // 必须等下一帧：同步时量到的是旧布局，算出被夹断的目标位置
+    requestAnimationFrame(() => {
+      const el = wrapRef.current;
+      if (!el) return;
+      window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 84 });
     });
+  }, [phase]);
+
+  const phaseTitle: Record<TrustPhase, string> = {
+    social: '意定人选择',
+    nominate: '提名候选人',
+    evaluate: '评估候选人',
+    alternative: '权宜方案',
+    report: '评估报告',
   };
 
-  const handleUpdateCandidate = (id: string, field: keyof Candidate, value: string) => {
-    setCandidates((prev) => prev.map((c) => (c.id === id ? { ...c, [field]: value } : c)));
-  };
-
-  const handleScore = (candidateId: string, dimensionId: string, score: number) => {
-    setScores((prev) => ({
-      ...prev,
-      [candidateId]: { ...(prev[candidateId] ?? {}), [dimensionId]: score },
-    }));
-  };
-
-  const goToNominate = () => setPhase('nominate');
-  const goToEvaluate = () => setPhase('evaluate');
-  const goToAlternative = () => setPhase('alternative');
-  const goToReport = () => {
-    const results = candidates.map((c) => calculateCandidateScore(c.id, scores[c.id] ?? {}));
-    const rec = getRecommendation(results);
-    setScoreResults(results);
-    setRecommendation(rec);
-    setPhase('report');
-  };
+  if (!hydrated) {
+    return (
+      <div className="min-h-screen bg-[#F5F0E8]">
+        <nav className="sticky top-0 z-50 border-b border-[#E8D9C2]/50 bg-white/80 px-4 py-4 backdrop-blur-md">
+          <div className="mx-auto flex max-w-3xl items-center justify-between">
+            <Link href="/chapter/chapter-3" className="text-sm font-medium text-[#8A7E6A] hover:text-[#C87941]">
+              ← 返回清楚交代
+            </Link>
+            <h1 className="text-sm font-bold text-[#4A3728]">意定人选择</h1>
+            <div className="w-20" />
+          </div>
+        </nav>
+        <main className="mx-auto max-w-2xl px-4 pt-8">
+          <div className="rounded-xl border border-[#E8D9C2] bg-white p-8">
+            <p className="text-sm text-[#8A7E6A]">正在读取上次的进度…</p>
+          </div>
+        </main>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-[#F5F0E8] pb-20">
@@ -864,14 +886,12 @@ export default function TaWorthTrustPage() {
           <Link href="/chapter/chapter-3" className="text-sm font-medium text-[#8A7E6A] hover:text-[#C87941]">
             ← 返回清楚交代
           </Link>
-          <h1 className="text-sm font-bold text-[#4A3728]">
-            {phase === 'social' ? '意定人选择' : phase === 'nominate' ? '提名候选人' : phase === 'evaluate' ? '评估候选人' : phase === 'alternative' ? '权宜方案' : '评估报告'}
-          </h1>
+          <h1 className="text-sm font-bold text-[#4A3728]">{phaseTitle[phase]}</h1>
           <div className="w-20" />
         </div>
       </nav>
 
-      <main className="mx-auto max-w-2xl px-4 pt-8">
+      <main ref={wrapRef} className="mx-auto max-w-2xl px-4 pt-8">
         {phase === 'social' && (
           <>
             <div className="mb-8">
@@ -890,7 +910,7 @@ export default function TaWorthTrustPage() {
               onSibling={setSiblingRelation}
               onFriends={setCloseFriends}
               onSolo={setIsSolo}
-              onNext={goToNominate}
+              onNext={() => setPhase('nominate')}
             />
           </>
         )}
@@ -898,11 +918,11 @@ export default function TaWorthTrustPage() {
         {phase === 'nominate' && (
           <NominatePhase
             candidates={candidates}
-            onAdd={handleAddCandidate}
-            onRemove={handleRemoveCandidate}
-            onUpdate={handleUpdateCandidate}
-            onNoCandidate={goToAlternative}
-            onNext={goToEvaluate}
+            onAdd={addCandidate}
+            onRemove={removeCandidate}
+            onUpdate={updateCandidate}
+            onNoCandidate={() => setPhase('alternative')}
+            onNext={() => setPhase('evaluate')}
             onBack={() => setPhase('social')}
           />
         )}
@@ -911,8 +931,8 @@ export default function TaWorthTrustPage() {
           <EvaluatePhase
             candidates={candidates}
             scores={scores}
-            onScore={handleScore}
-            onNext={goToReport}
+            onScore={setScore}
+            onNext={() => setPhase('report')}
             onBack={() => setPhase('nominate')}
           />
         )}
@@ -926,6 +946,7 @@ export default function TaWorthTrustPage() {
             candidates={candidates}
             scoreResults={scoreResults}
             recommendation={recommendation}
+            onReset={reset}
           />
         )}
       </main>
