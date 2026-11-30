@@ -17,6 +17,7 @@ import {
   activationNote,
   conflictNotice,
   witnessFallback,
+  medicalGap,
   calculateCandidateScore,
   getRecommendation,
   type MaritalStatus,
@@ -644,7 +645,7 @@ function ReportPhase({
           <span className="text-[11px] text-[#A8927A]">{checkedCount} / {agreementElements.length} 已确认</span>
         </div>
         <p className="mt-1 text-[12px] leading-[1.7] text-[#8A7E6A]">
-          《民法典》第三十三条只要求「书面」，没有规定格式。这八项是实务中容易漏、漏了最容易扯皮的地方。
+          《民法典》第三十三条只要求「书面」，没有规定格式。这八项是实务中容易漏、漏了最容易扯皮的地方。上海已发布省级示范文本，可直接逐条对照。
         </p>
         <div className="mt-3">
           {agreementElements.map((el) => {
@@ -685,6 +686,15 @@ function ReportPhase({
             );
           })}
         </div>
+        <p className="mt-3 border-t border-[#F0E6D6] pt-3 text-[11.5px] leading-[1.7] text-[#A8927A]">
+          另外：协议里若要写「身后财产怎么分」，那不是监护条款，请另立遗嘱——{' '}
+          <Link
+            href="/tools/will-preparation"
+            className="font-semibold text-[#C87941] hover:underline"
+          >
+            去准备遗嘱
+          </Link>
+        </p>
       </div>
 
       {/* 启动机制 */}
@@ -703,6 +713,26 @@ function ReportPhase({
           ))}
         </div>
         <p className="mt-3 text-[11.5px] leading-[1.7] text-[#A8927A]">{activationNote}</p>
+      </div>
+
+      {/* 生效空窗期：急症签字 */}
+      <div className="rounded-xl border border-[#E8D9C2] bg-white p-5 shadow-sm">
+        <h4 className="text-sm font-bold text-[#4A3728]">{medicalGap.title}</h4>
+        <p className="mt-2 text-[12.5px] leading-[1.75] text-[#5A5A5A]">{medicalGap.body}</p>
+        <ul className="mt-3 space-y-1.5">
+          {medicalGap.points.map((t) => (
+            <li key={t} className="flex gap-2 text-[12.5px] leading-[1.75] text-[#5A5A5A]">
+              <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#C9B49A]" />
+              <span>{t}</span>
+            </li>
+          ))}
+        </ul>
+        <Link
+          href={medicalGap.cta.href}
+          className="mt-3 inline-block rounded-full border border-[#C87941] px-4 py-2 text-[12.5px] font-bold text-[#C87941] transition-colors hover:bg-[#FDF5EE]"
+        >
+          {medicalGap.cta.label} →
+        </Link>
       </div>
 
       {/* 利益冲突提示 */}
