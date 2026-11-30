@@ -11,6 +11,12 @@ import {
   evalDimensions,
   scoreOptions,
   alternativePlans,
+  preflightPoints,
+  agreementElements,
+  activationModes,
+  activationNote,
+  conflictNotice,
+  witnessFallback,
   calculateCandidateScore,
   getRecommendation,
   type MaritalStatus,
@@ -88,6 +94,74 @@ function ScoreSelector({
         })}
       </div>
       <span className="shrink-0 text-[10px] sm:text-[11px] text-[#8A7E6A]">符合</span>
+    </div>
+  );
+}
+
+// ── 先弄清三件事（设立窗口期 / 生效条件 / 四角色） ──
+function PreflightSection() {
+  const [openId, setOpenId] = useState<string | null>(null);
+
+  return (
+    <div className="rounded-xl border border-[#E8D9C2] bg-white p-6 shadow-sm">
+      <span className="inline-block rounded-full bg-[#FDF5EE] px-3 py-1 text-[10px] font-bold uppercase tracking-[0.2em] text-[#C87941]">
+        先弄清
+      </span>
+      <h3 className="mt-2 text-lg font-bold text-[#4A3728]">三件事，再看人选</h3>
+      <p className="mt-1 text-sm text-[#8A7E6A]">
+        这三条决定这件事能不能成，和「人选靠不靠得住」同样重要。点开看。
+      </p>
+
+      <div className="mt-4 space-y-2">
+        {preflightPoints.map((p) => {
+          const open = openId === p.id;
+          return (
+            <div
+              key={p.id}
+              className={`rounded-lg border transition-colors ${
+                open ? 'border-[#C87941]/50 bg-[#FDF5EE]/60' : 'border-[#E8D9C2] bg-[#FAF8F3]'
+              }`}
+            >
+              <button
+                type="button"
+                onClick={() => setOpenId(open ? null : p.id)}
+                className="flex w-full items-start gap-2.5 p-3.5 text-left"
+              >
+                <span className="mt-0.5 shrink-0 rounded-full bg-white px-2 py-0.5 text-[10px] font-medium text-[#A85E2D]">
+                  {p.tag}
+                </span>
+                <span className="min-w-0 flex-1">
+                  <span className="block text-sm font-bold text-[#4A3728]">{p.title}</span>
+                  <span className="mt-0.5 block text-[12.5px] leading-[1.7] text-[#6A6256]">
+                    {p.summary}
+                  </span>
+                </span>
+                <span
+                  className={`mt-1 shrink-0 text-[10px] text-[#A8927A] transition-transform ${
+                    open ? 'rotate-180' : ''
+                  }`}
+                >
+                  ▼
+                </span>
+              </button>
+
+              {open && (
+                <ul className="space-y-1.5 px-3.5 pb-3.5">
+                  {p.details.map((d) => (
+                    <li
+                      key={d}
+                      className="flex gap-2 text-[12.5px] leading-[1.75] text-[#5A5A5A]"
+                    >
+                      <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#C9B49A]" />
+                      <span>{d}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </div>
+          );
+        })}
+      </div>
     </div>
   );
 }
@@ -419,6 +493,11 @@ function AlternativePhase({ onBack }: { onBack: () => void }) {
             <h4 className="text-base font-bold text-[#4A3728]">{plan.title}</h4>
           </div>
           <p className="mt-3 text-sm leading-relaxed text-[#5A5A5A]">{plan.description}</p>
+          {plan.caution && (
+            <p className="mt-2 rounded-lg border border-[#E8D9C2] bg-[#FAF8F3] px-3 py-2 text-[12px] leading-[1.75] text-[#8A7E6A]">
+              {plan.caution}
+            </p>
+          )}
           <div className="mt-4 space-y-2">
             {plan.steps.map((step, i) => (
               <div key={i} className="flex gap-2 text-sm text-[#5A5A5A]">
@@ -434,6 +513,20 @@ function AlternativePhase({ onBack }: { onBack: () => void }) {
           )}
         </div>
       ))}
+
+      {/* 见证兜底 */}
+      <div className="rounded-xl border border-[#E8D9C2] bg-white p-5 shadow-sm">
+        <h4 className="text-base font-bold text-[#4A3728]">{witnessFallback.title}</h4>
+        <p className="mt-2 text-sm leading-relaxed text-[#5A5A5A]">{witnessFallback.body}</p>
+        <div className="mt-4 space-y-2">
+          {witnessFallback.steps.map((step, i) => (
+            <div key={step} className="flex gap-2 text-sm text-[#5A5A5A]">
+              <span className="shrink-0 font-bold text-[#C87941]">{i + 1}.</span>
+              <span>{step}</span>
+            </div>
+          ))}
+        </div>
+      </div>
 
       {/* 培养建议 */}
       <div className="rounded-xl border border-[#C87941]/20 bg-[#FDF5EE] p-5">
@@ -473,6 +566,8 @@ function ReportPhase({
 }) {
   const topCandidate = candidates.find((c) => c.id === recommendation?.topId);
   const topRelOpt = topCandidate ? relationTypeOptions.find((r) => r.value === topCandidate.relation) : null;
+  const [checkedElements, setCheckedElements] = useState<Record<string, boolean>>({});
+  const checkedCount = agreementElements.filter((el) => checkedElements[el.id]).length;
 
   return (
     <div className="space-y-8">
@@ -542,25 +637,123 @@ function ReportPhase({
         </div>
       </div>
 
+      {/* 协议八要素自查 */}
+      <div className="rounded-xl border border-[#E8D9C2] bg-white p-5 shadow-sm">
+        <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+          <h4 className="text-sm font-bold text-[#4A3728]">签之前，协议里该有这八项</h4>
+          <span className="text-[11px] text-[#A8927A]">{checkedCount} / {agreementElements.length} 已确认</span>
+        </div>
+        <p className="mt-1 text-[12px] leading-[1.7] text-[#8A7E6A]">
+          《民法典》第三十三条只要求「书面」，没有规定格式。这八项是实务中容易漏、漏了最容易扯皮的地方。
+        </p>
+        <div className="mt-3">
+          {agreementElements.map((el) => {
+            const on = Boolean(checkedElements[el.id]);
+            return (
+              <button
+                key={el.id}
+                type="button"
+                onClick={() =>
+                  setCheckedElements((prev) => ({ ...prev, [el.id]: !prev[el.id] }))
+                }
+                className={`flex w-full items-start gap-3 border-t border-[#F0E6D6] py-2.5 text-left first:border-t-0 ${
+                  on ? 'opacity-60' : ''
+                }`}
+              >
+                <span
+                  className={`mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded border text-[10px] font-bold ${
+                    on
+                      ? 'border-[#C87941] bg-[#C87941] text-white'
+                      : 'border-[#D6C4AB] bg-white text-transparent'
+                  }`}
+                >
+                  ✓
+                </span>
+                <span className="min-w-0">
+                  <span
+                    className={`block text-[13px] font-medium text-[#4A3728] ${
+                      on ? 'line-through decoration-[#C9B49A]' : ''
+                    }`}
+                  >
+                    {el.label}
+                  </span>
+                  <span className="mt-0.5 block text-[11.5px] leading-[1.65] text-[#A8927A]">
+                    {el.hint}
+                  </span>
+                </span>
+              </button>
+            );
+          })}
+        </div>
+      </div>
+
+      {/* 启动机制 */}
+      <div className="rounded-xl border border-[#E8D9C2] bg-white p-5 shadow-sm">
+        <h4 className="text-sm font-bold text-[#4A3728]">协议里要写清：怎么证明「我失能了」</h4>
+        <p className="mt-1 text-[12px] leading-[1.7] text-[#8A7E6A]">
+          签完不等于生效。监护职责从你丧失或部分丧失民事行为能力时才起算，所以要约定由谁来认定。
+        </p>
+        <div className="mt-3 grid gap-2.5 sm:grid-cols-2">
+          {activationModes.map((mode) => (
+            <div key={mode.id} className="rounded-lg bg-[#FAF8F3] p-3.5">
+              <p className="text-[13px] font-bold text-[#4A3728]">{mode.label}</p>
+              <p className="mt-1 text-[12px] leading-[1.7] text-[#5A5A5A]">{mode.desc}</p>
+              <p className="mt-1.5 text-[11.5px] leading-[1.65] text-[#A8927A]">{mode.usage}</p>
+            </div>
+          ))}
+        </div>
+        <p className="mt-3 text-[11.5px] leading-[1.7] text-[#A8927A]">{activationNote}</p>
+      </div>
+
+      {/* 利益冲突提示 */}
+      {recommendation && (
+        <div className="rounded-xl border border-[#C87941]/20 bg-[#FDF5EE] p-5">
+          <h4 className="text-sm font-bold text-[#4A3728]">{conflictNotice.title}</h4>
+          <p className="mt-2 text-[12.5px] leading-[1.75] text-[#5A5A5A]">{conflictNotice.body}</p>
+          <p className="mt-2 text-[12.5px] leading-[1.75] text-[#8A7E6A]">{conflictNotice.tip}</p>
+        </div>
+      )}
+
       {/* 下一步行动 */}
       <div className="rounded-xl border border-[#E8D9C2] bg-white p-5 shadow-sm">
         <h4 className="mb-3 text-sm font-bold text-[#4A3728]">下一步行动</h4>
-        <div className="space-y-2 text-sm text-[#5A5A5A]">
+        <div className="space-y-2.5 text-sm text-[#5A5A5A]">
           <div className="flex gap-2">
             <span className="shrink-0 font-bold text-[#C87941]">1.</span>
-            <span>与推荐人选坦诚沟通，了解 TA 对意定监护的态度</span>
+            <span>与推荐人选坦诚沟通，确认 TA 真正理解这份托付的分量，并愿意接受</span>
           </div>
           <div className="flex gap-2">
             <span className="shrink-0 font-bold text-[#C87941]">2.</span>
-            <span>让 TA 阅读你的生前预嘱，确认 TA 能理解并尊重你的意愿</span>
+            <span>
+              让 TA 读你的{' '}
+              <Link href="/tools/choice-rights" className="font-semibold text-[#C87941] hover:underline">
+                生前预嘱
+              </Link>
+              ，确认 TA 能理解并在关键时刻照着做
+            </span>
           </div>
           <div className="flex gap-2">
             <span className="shrink-0 font-bold text-[#C87941]">3.</span>
-            <span>前往公证处办理意定监护公证，确保法律效力</span>
+            <span>
+              尽早书面签订——在你还具备完全民事行为能力的时候。对照上面八项逐条写全，别用口头约定
+            </span>
           </div>
           <div className="flex gap-2">
             <span className="shrink-0 font-bold text-[#C87941]">4.</span>
-            <span>定期（每年至少一次）与意定人沟通，更新你的意愿和安排</span>
+            <span>
+              <b className="font-semibold text-[#4A3728]">能公证就公证，但要清楚：公证不是生效要件，是最强证据。</b>
+              书面签订、签时有完全民事行为能力，协议就有效；公证固化的是「签时有行为能力 + 意思真实」这条证据链
+            </span>
+          </div>
+          <div className="flex gap-2">
+            <span className="shrink-0 font-bold text-[#C87941]">5.</span>
+            <span>
+              无法公证的，走见证兜底：请居委会、村委会、老年人组织或养老机构到场见证，全程录音录像，并保留当天的病历
+            </span>
+          </div>
+          <div className="flex gap-2">
+            <span className="shrink-0 font-bold text-[#C87941]">6.</span>
+            <span>定期（每年至少一次）与意定人沟通，关系或财产状况变化时及时书面变更</span>
           </div>
         </div>
       </div>
@@ -650,21 +843,26 @@ export default function TaWorthTrustPage() {
 
       <main className="mx-auto max-w-2xl px-4 pt-8">
         {phase === 'social' && (
-          <SocialPhase
-            marital={marital}
-            childrenStatus={childrenStatus}
-            parentsAlive={parentsAlive}
-            siblingRelation={siblingRelation}
-            closeFriends={closeFriends}
-            isSolo={isSolo}
-            onMarital={setMarital}
-            onChildren={setChildrenStatus}
-            onParents={setParentsAlive}
-            onSibling={setSiblingRelation}
-            onFriends={setCloseFriends}
-            onSolo={setIsSolo}
-            onNext={goToNominate}
-          />
+          <>
+            <div className="mb-8">
+              <PreflightSection />
+            </div>
+            <SocialPhase
+              marital={marital}
+              childrenStatus={childrenStatus}
+              parentsAlive={parentsAlive}
+              siblingRelation={siblingRelation}
+              closeFriends={closeFriends}
+              isSolo={isSolo}
+              onMarital={setMarital}
+              onChildren={setChildrenStatus}
+              onParents={setParentsAlive}
+              onSibling={setSiblingRelation}
+              onFriends={setCloseFriends}
+              onSolo={setIsSolo}
+              onNext={goToNominate}
+            />
+          </>
         )}
 
         {phase === 'nominate' && (
