@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>职场行业岗位全景图 · 2020 个岗位的薪酬与风险坐标</title>
+<style>
+:root{
+  --ink:#2b2320; --sub:#7a6f68; --line:#e8dfda; --bg:#fffdfc;
+  --accent:#ab1942; --gold:#c08a3e; --teal:#3f7d78; --blue:#4a6d8c;
+  --card:#fff; --shadow:0 2px 12px rgba(43,35,32,.07);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:#f6f2ef;color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased}
+body{padding:0 0 40px}
+header{padding:26px 20px 14px;max-width:1180px;margin:0 auto}
+/* 嵌入宿主页时加 ?embed=1：隐藏标题与主副标，只留读数说明，避免与宿主 H2 重复 */
+body.embed header h1,body.embed header .sub:first-of-type{display:none}
+body.embed header{padding:14px 20px 8px}
+h1{margin:0 0 8px;font-size:25px;line-height:1.35;letter-spacing:-.3px}
+h1 em{font-style:normal;color:var(--accent)}
+.sub{margin:0;color:var(--sub);font-size:13.5px;line-height:1.7}
+.sub b{color:var(--ink);font-weight:600}
+.wrap{max-width:1120px;margin:0 auto;padding:0 14px;display:block}
+@media(max-width:900px){.side{grid-template-columns:1fr}}
+
+.card{background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:14px 16px;min-width:0}
+.wrap>*{min-width:0}
+.seg{flex:none}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.seg{display:inline-flex;background:#f1ece8;border-radius:9px;padding:3px}
+.seg button{border:0;background:transparent;font:inherit;font-size:13px;color:var(--sub);
+  padding:6px 12px;border-radius:7px;cursor:pointer;transition:.18s}
+.seg button.on{background:#fff;color:var(--accent);font-weight:600;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+.chip{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--line);
+  background:#fff;border-radius:20px;padding:5px 11px;font-size:12.5px;color:var(--sub);
+  cursor:pointer;transition:.18s;white-space:nowrap}
+.chip.on{border-color:var(--accent);color:var(--accent);background:#fdf5f7;font-weight:600}
+.chip i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 10px}
+.searchbox{position:relative;flex:1;min-width:130px}
+.search{width:100%;border:1px solid var(--line);border-radius:9px;
+  padding:7px 11px;font:inherit;font-size:13px;background:#fff;color:var(--ink);outline:none}
+.search:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(171,25,66,.08)}
+.sug{position:absolute;top:100%;left:0;right:0;margin-top:5px;background:#fff;
+  border:1px solid var(--line);border-radius:10px;box-shadow:0 10px 28px rgba(43,35,32,.13);
+  max-height:290px;overflow:auto;z-index:30;display:none}
+.sug.on{display:block}
+.sug .it{display:flex;align-items:baseline;gap:8px;padding:8px 11px;cursor:pointer;
+  font-size:13px;border-bottom:1px solid #f7f3f0;line-height:1.45}
+.sug .it:last-child{border-bottom:0}
+.sug .it:hover,.sug .it.act{background:#fdf5f7}
+.sug .it .nm{color:var(--ink);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sug .it .nm em{color:var(--accent);font-style:normal;font-weight:700}
+.sug .it .abbr{font-style:normal;font-size:10.5px;color:#9a8f88;background:#f4efec;
+  border-radius:4px;padding:1px 5px;margin-left:6px;letter-spacing:.3px}
+.sug .it .mt{color:#a0968e;font-size:11px;flex:none;font-variant-numeric:tabular-nums}
+.sug .it .exp{flex:none;padding:0 2px 0 6px;color:#b8ada5;font-size:10px;cursor:pointer;
+  user-select:none;transition:color .15s}
+.sug .it .exp:hover{color:var(--accent)}
+.sug .sub{display:none;background:#faf7f4;border-bottom:1px solid #f2ece7}
+.sug .sub.on{display:block}
+.sug .subit{display:flex;align-items:center;gap:8px;padding:5px 11px 5px 24px;
+  font-size:11.5px;color:#7a6f68;cursor:pointer;line-height:1.5}
+.sug .subit:hover{background:#f4eeea}
+.sug .subit .ind{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sug .subit .cty{flex:none;color:#a0968e;font-size:11px}
+.sug .submore{padding:5px 11px 6px 24px;font-size:11px;color:#b0a69e;font-style:italic}
+.sug .subit .amt{flex:none;color:#2b2320;font-weight:600;font-variant-numeric:tabular-nums;
+  min-width:54px;text-align:right}
+.sug .empty{padding:11px;font-size:12.5px;color:#a0968e;text-align:center}
+.mini{font-size:12px;color:var(--sub);cursor:pointer;user-select:none;display:inline-flex;
+  align-items:center;gap:5px}
+input[type=checkbox]{accent-color:var(--accent);width:14px;height:14px}
+
+#plot{width:100%;height:auto;display:block;touch-action:manipulation}
+#plot text{font-family:inherit}
+#plot.noanim .pt,#plot.noanim .plabel{transition:none !important}
+.pt{cursor:pointer;transition:cx .5s cubic-bezier(.34,1.02,.35,1),cy .5s cubic-bezier(.34,1.02,.35,1),opacity .25s,r .2s}
+.pt.dim{opacity:.07}
+.pt.ghost{opacity:.03}
+.focusbar{display:none;align-items:center;gap:10px;margin-top:9px;padding:7px 12px;
+  background:#fdf3f5;border:1px solid #f0dbe0;border-radius:9px;font-size:12.5px;color:#8a5a66}
+.focusbar b{color:#ab1942}
+.focusbar button{margin-left:auto;border:1px solid #e3c3ca;background:#fff;color:#ab1942;
+  border-radius:7px;padding:3px 10px;font:inherit;font-size:12px;cursor:pointer}
+.focusbar button:hover{background:#fdeef1}
+.hit{fill:transparent;cursor:pointer}
+.plabel{font-size:11px;font-weight:600;fill:var(--ink);pointer-events:none;
+  transition:x .5s cubic-bezier(.34,1.02,.35,1),y .5s cubic-bezier(.34,1.02,.35,1),opacity .2s;opacity:0}
+.plabel.show{opacity:1}
+.qlabel{font-size:11.5px;font-weight:700;opacity:.55;cursor:pointer;user-select:none}
+.qlabel:hover{opacity:1}
+.qlabel.on{opacity:1;text-decoration:underline}
+.axis-t{font-size:11.5px;fill:var(--sub)}
+
+.side{display:grid;grid-template-columns:1.08fr .92fr 1fr;gap:12px;margin-top:14px}
+.side>.card{display:flex;flex-direction:column;min-width:0}
+.side>.card>#detail,.side>.card>.rankwrap{flex:1}
+.rankrow .vv{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+#detail .abbr2{font-style:normal;font-size:11px;color:#9a8f88;background:#f4efec;border-radius:4px;padding:1px 6px;margin-left:7px;letter-spacing:.3px}
+#detail .name{display:flex;align-items:center;gap:8px;font-size:19px;font-weight:700;margin-bottom:2px}
+#detail .emoji{font-size:21px}
+#detail .badge{display:inline-block;font-size:11.5px;padding:3px 9px;border-radius:20px;font-weight:600;margin-top:6px}
+#detail .grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px}
+#detail .k{font-size:11.5px;color:var(--sub);margin-bottom:2px}
+#detail .v{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
+#detail .v small{font-size:11.5px;font-weight:500;color:var(--sub);margin-left:2px}
+#detail .say{margin-top:11px;padding-top:11px;border-top:1px dashed var(--line);
+  font-size:13px;line-height:1.8;color:#4a423d}
+#detail .meta{font-size:11.5px;color:var(--sub);margin-top:8px;line-height:1.7}
+.hint{color:var(--sub);font-size:13px;line-height:1.85}
+.hint b{color:var(--accent)}
+
+h3{margin:0 0 10px;font-size:13.5px;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:baseline}
+h3 span{font-size:11.5px;font-weight:400;color:var(--sub)}
+.rankrow{display:flex;align-items:center;gap:7px;padding:3px 0;cursor:pointer;border-radius:6px}
+.rankrow:hover{background:#faf6f4}
+.rankrow .nm{font-size:12.5px;width:62px;flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rankrow .bar{flex:1;height:9px;border-radius:5px;background:#f1ece8;overflow:hidden}
+.rankrow .bar i{display:block;height:100%;border-radius:5px}
+.rankrow .vv{font-size:11.5px;color:var(--sub);width:32px;text-align:right;
+  font-variant-numeric:tabular-nums;flex:none}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:9px}
+.calc label{font-size:11.5px;color:var(--sub);display:block;margin-bottom:3px}
+.calc input{width:100%;border:1px solid var(--line);border-radius:8px;padding:7px 9px;
+  font:inherit;font-size:14px;outline:none;background:#fff;color:var(--ink)}
+.calc input:focus{border-color:var(--accent)}
+.res{background:#fdf5f7;border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.7}
+.res b{font-size:21px;color:var(--accent);font-variant-numeric:tabular-nums}
+.res .sm{font-size:11.5px;color:var(--sub)}
+details{margin-top:10px;font-size:12px;color:var(--sub);line-height:1.75}
+summary{cursor:pointer;font-size:12.5px;color:var(--ink);font-weight:600;outline:none}
+details p{margin:7px 0 0}
+@media(max-width:640px){
+  header{padding:20px 16px 10px}
+  h1{font-size:21px}
+  .sub{font-size:12.5px}
+  .seg button{font-size:12px;padding:6px 9px}
+  .card{padding:12px 12px}
+  .search{font-size:12.5px}
+}
+footer{max-width:1180px;margin:22px auto 0;padding:0 20px;font-size:11.5px;color:var(--sub);line-height:1.8}
+/* 修正：上面那条 max-width:900 的媒体查询写在 .side 基础规则之前，被基础规则覆盖，
+   导致窄屏三卡仍挤成三列。这里在样式表末尾补一条，保证堆叠生效。 */
+@media(max-width:900px){.side{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<script>if(/[?&]embed=1/.test(location.search))document.body.classList.add('embed');</script>
+<header>
+  <h1>职场行业岗位<em>全景图</em></h1>
+  <p class="sub"><b>2020 个岗位</b>的薪酬 × 强度 × AI 暴露度　·　按产业 / 行业 / 城市分层　·　数据来自公开薪酬报告，仅供参考</p>
+  <p class="sub" style="margin-top:5px;font-size:12px;color:#a0968e">纵轴对数刻度　·　行业按「4 产业 / 12 行业大类」归并　·　城市分超一线 / 准一线及以下　·　AI 与强度为推算值</p>
+</header>
+
+<div class="wrap">
+  <section class="card chart-card">
+    <div class="toolbar">
+      <div class="seg" id="segAxis">
+        <button data-k="ai" class="on">AI 暴露度</button>
+        <button data-k="busy">工作强度</button>
+        <button data-k="hourly">时薪</button>
+      </div>
+      <div class="searchbox">
+        <input class="search" id="q" placeholder="搜岗位，如「结构工程师」" autocomplete="off" spellcheck="false">
+        <div class="sug" id="sug"></div>
+      </div>
+      <label class="mini"><input type="checkbox" id="allLabels"> 显示全部名称</label>
+    </div>
+    <div class="chips" id="chips"></div>
+      <div class="chips" id="indchips"></div>
+      <div class="focusbar" id="focusbar"></div>
+    <svg id="plot" viewBox="0 0 720 540" preserveAspectRatio="xMidYMid meet" aria-label="职业分布矩阵"></svg>
+  </section>
+
+  <aside class="side">
+    <div class="card" id="detail"></div>
+
+    <div class="card">
+      <h3>算算你自己的 <span>年薪 ÷ 时间</span></h3>
+      <div class="calc">
+        <div><label>年薪（万元）</label><input id="inSal" type="number" value="20" min="0" step="0.5"></div>
+        <div><label>每周工作（小时）</label><input id="inHr" type="number" value="50" min="1" max="120" step="1"></div>
+      </div>
+      <div class="res" id="calcRes"></div>
+      <div class="hint" style="margin-top:8px;font-size:12px"><span style="margin-top:auto;display:block;padding-top:10px">切到「工作强度」轴，你的位置会用红色准星标出来。</span></div>
+    </div>
+
+    <div class="card">
+      <h3>时薪排行 <span>元 / 小时</span></h3>
+      <div id="rank"></div>
+    </div>
+  </aside>
+</div>
+
+<footer>
+  <details>
+    <summary>数据口径（点开看）</summary>
+    <p><b>年薪与 AI 暴露度</b>：读自《你的工作有多悬？2026 版 · 58 个国内职业 × Anthropic 经济指数》。其纵轴为对数刻度（¥5/15/30/50 万），本页按像素反解后取整；横轴为 Anthropic 2026 观测暴露度（0–75%，<b>不是失业率</b>），衡量工作内容被大模型直接触及的比例。</p>
+    <p><b>工作强度</b>：读自《当代打工人工作性价比分析 · 牛马含金量指数》的「工作忙←→工作闲」横轴；该图未覆盖的岗位按行业通识补齐。</p>
+    <p><b>产业归类</b>：依照《社会职场—产业&amp;行业 VS 职业之分类大全》的四产业口径。</p>
+    <p><b>时薪公式</b>：年工时 = 1800 + 12 × 工作强度；时薪 = 年薪 ÷ 年工时。三张原图均为示意图，本页数值为按刻度反解后的近似值，用于比较相对关系，不作为统计结论引用。</p>
+  </details>
+  <p style="margin-top:10px">建模 / 制图：思考熊　·　数据仅作示意，请勿当作薪酬谈判依据</p>
+</footer>
+
+<script>
+/*__DATA__*/
+
+const GC={'技术':'#4a6d8c','金融':'#ab1942','医疗教育':'#3f7d78','工程制造':'#8a6d3b',
+  '创意':'#9c5a7a','职能':'#6b7280','商务':'#c08a3e','生活服务':'#b5651d'};
+const QCOLOR={'高薪且稳':'#3f7d78','高薪高危':'#ab1942','暂时稳':'#9a9088','低薪高危':'#c08a3e'};
+const QSAY={'高薪且稳':'钱到手了，护城河也还在。这是最舒服的一格。',
+  '高薪高危':'现在的钱是够的，但这份钱正在被重新定价。',
+  '暂时稳':'AI 碰不到你，但时薪的天花板也压在那儿。',
+  '低薪高危':'钱少、活又最容易被替代，这一格最该提前动。'};
+const KEY=['飞机机长/副机长','首席执行官CEO/总裁/总经理','外科医生','牙科医生','软件工程师','架构师','算法工程师','大学教师/教授','公务员/事业单位人员','房地产销售人员','护士/护理人员','农艺师','客户服务专员/助理','运营经理/主管','电脑操作/打字/录入员','内科医生'];
+
+const F=data.rows.map(r=>({n:r[0],sal:r[1],ai:r[2],busy:r[3],hourly:r[4],
+  g:r[5],cat:r[6],tier:r[7],city:r[8],ind:r[9],lo:r[10],hi:r[11],src:r[12],ct:r[13],ind2:r[14],sec:r[15],al:r[16],nm:r[17],
+  q:(r[1]>=24?(r[2]>=55?'高薪高危':'高薪且稳'):(r[2]>=55?'低薪高危':'暂时稳'))}));
+
+const MED=data.median_hourly;
+
+const S={axis:'ai',group:'all',quad:'',search:'',sel:null,allLabels:false,hover:-1,focus:null,ind:'all'};
+const AUTO=new Set([].concat(
+  [...F].sort((a,b)=>b.sal-a.sal).slice(0,5).map(f=>f.n),
+  [...F].sort((a,b)=>a.sal-b.sal).slice(0,3).map(f=>f.n)));
+const gEl=document.getElementById('plot');
+const NS='http://www.w3.org/2000/svg';
+let W=720,H=540,L=52,R=18,T=18,B=58,pw=W-L-R,ph=H-T-B;
+
+/* 响应式坐标系：让 1 个 viewBox 单位 ≈ 1 个 CSS 像素，手机上字号才不会被缩放吃掉 */
+function setBox(){
+  const card=gEl.parentElement;
+  const cw=card.clientWidth-32;          // 减去卡片左右 padding
+  const small=cw<520;
+  W=Math.max(286,Math.min(860,Math.round(cw)));
+  L=small?38:52; R=small?12:18; T=18; B=small?56:58;
+  H=small?Math.round(W*1.12):W;
+  pw=W-L-R; ph=H-T-B;
+  gEl.setAttribute('viewBox',`0 0 ${W} ${H}`);
+}
+let PS={xmin:0,xmax:75};
+
+const X=v=>L+(v-PS.xmin)/(PS.xmax-PS.xmin)*pw;
+const YMIN=4, YMAX=520;
+const Y=v=>{v=Math.max(YMIN,Math.min(YMAX,v));
+  return T+ph-(Math.log(v)-Math.log(YMIN))/(Math.log(YMAX)-Math.log(YMIN))*ph;};
+
+/* ---------- 行业筛选 chips ---------- */
+const chips=document.getElementById('chips');
+const CT_ORDER=['超一线','准一线','新一线','二线及以下'];
+  const ctCount={};F.forEach(f=>{if(f.ct)ctCount[f.ct]=(ctCount[f.ct]||0)+1});
+  ['all',...CT_ORDER.filter(t=>ctCount[t])].forEach(g=>{
+  const b=document.createElement('button');
+  b.className='chip'+(g==='all'?' on':'');
+  b.dataset.g=g;
+  b.innerHTML=(g==='all'?'<span>全部城市</span>':`<i style="background:#c9b8ae"></i>${g==='准一线'?'准一线及以下':g}<em style="font-style:normal;opacity:.55;font-size:10.5px;margin-left:4px">${ctCount[g]||0}</em>`);
+  b.onclick=()=>{S.group=g;S.quad='';[...chips.children].forEach(c=>c.classList.toggle('on',c.dataset.g===g));layout();};
+  chips.appendChild(b);
+});
+
+/* ---------- 结构 ---------- */
+const gAxes=document.createElementNS(NS,'g');
+const gPts=document.createElementNS(NS,'g');
+gEl.appendChild(gAxes); gEl.appendChild(gPts);
+const nodes=[];
+F.forEach((f,i)=>{
+  const hit=document.createElementNS(NS,'circle');
+  hit.setAttribute('r',15); hit.setAttribute('class','hit');
+  const c=document.createElementNS(NS,'circle');
+  const isSupp=f.src==='md';
+  c.setAttribute('r',isSupp?5.2:6.3);
+  c.setAttribute('fill',isSupp?'none':GC[f.g]);
+  c.setAttribute('fill-opacity',isSupp?'0':'.72');
+  c.setAttribute('stroke',isSupp?GC[f.g]:'#fff');
+  c.setAttribute('stroke-opacity',isSupp?'.85':'1');
+  c.setAttribute('stroke-width',isSupp?'1.5':'1.4');
+  c.setAttribute('class','pt');
+  const t=document.createElementNS(NS,'text');
+  t.setAttribute('class','plabel'); t.textContent=f.nm;
+  [hit,c].forEach(el=>{
+    el.addEventListener('click',()=>{S.sel=f;layout();});
+    el.addEventListener('mouseenter',()=>{S.hover=i;layout();});
+    el.addEventListener('mouseleave',()=>{if(S.hover===i){S.hover=-1;layout();}});
+  });
+  gPts.appendChild(hit); gPts.appendChild(c); gPts.appendChild(t);
+  nodes.push({hit,c,t});
+});
+
+/* ---------- 轴 ---------- */
+function drawAxes(){
+  gAxes.innerHTML='';
+  const add=(tag,attrs,txt)=>{
+    const e=document.createElementNS(NS,tag);
+    for(const a in attrs) e.setAttribute(a,attrs[a]);
+    if(txt!=null) e.textContent=txt;
+    gAxes.appendChild(e); return e;
+  };
+  const qx=55, qy=24;
+  add('rect',{x:L,y:T,width:X(qx)-L,height:Y(qy)-T,fill:'#3f7d78','fill-opacity':.05});
+  add('rect',{x:X(qx),y:T,width:L+pw-X(qx),height:Y(qy)-T,fill:'#ab1942','fill-opacity':.05});
+  add('rect',{x:X(qx),y:Y(qy),width:L+pw-X(qx),height:T+ph-Y(qy),fill:'#ab1942','fill-opacity':.10});
+
+  (S.axis==='ai'?[0,10,20,30,40,55,70]:
+   S.axis==='busy'?[40,50,60,70,80,90,100]:[0,50,100,150,200]).forEach(v=>{
+    if(v<PS.xmin||v>PS.xmax) return;
+    add('line',{x1:X(v),y1:T,x2:X(v),y2:T+ph,stroke:'#e8dfda','stroke-width':1});
+    add('text',{x:X(v),y:T+ph+18,'text-anchor':'middle',class:'axis-t'},S.axis==='ai'?v+'%':(S.axis==='hourly'?v+'元':v));
+  });
+  [5,10,20,50,100,200,400].forEach(v=>{
+    add('line',{x1:L,y1:Y(v),x2:L+pw,y2:Y(v),stroke:'#e8dfda','stroke-width':1});
+    add('text',{x:L-8,y:Y(v)+4,'text-anchor':'end',class:'axis-t'},v>=100?v:v);
+  });
+
+  add('line',{x1:X(qx),y1:T,x2:X(qx),y2:T+ph,stroke:'#2b2320','stroke-width':1.4,
+    'stroke-dasharray':'7 5','stroke-opacity':.38});
+  add('line',{x1:L,y1:Y(qy),x2:L+pw,y2:Y(qy),stroke:'#2b2320','stroke-width':1.4,
+    'stroke-dasharray':'7 5','stroke-opacity':.38});
+
+  [['① 高薪且稳',L+8,T+18,'start','#3f7d78'],
+   ['② 高薪高危',L+pw-8,T+18,'end','#ab1942'],
+   ['③ 暂时稳',L+8,T+ph-8,'start','#9a9088'],
+   ['④ 低薪高危',L+pw-8,T+ph-8,'end','#ab1942']].forEach(([txt,x,y,anc,col])=>{
+    const e=add('text',{x,y,'text-anchor':anc,class:'qlabel'+(S.quad===txt.slice(2)?' on':''),fill:col},txt);
+    e.addEventListener('click',()=>{
+      const qq=txt.slice(2);
+      S.quad=(S.quad===qq)?'':qq;
+      if(S.quad){S.group='all';[...chips.children].forEach(c=>c.classList.toggle('on',c.dataset.g==='all'));}
+      layout();
+    });
+  });
+
+  // 图1 的真实点云（背景参考层）：仅在「工作强度」轴显示——只有这个轴能和图1 对齐
+  if(S.axis==='busy' && data.cloud){
+    data.cloud.forEach(c=>{
+      add('circle',{cx:X(c.busy).toFixed(1), cy:Y(Math.min(60,c.sal_pct*60)).toFixed(1),
+        r:3.0, fill:'#b8b0aa', 'fill-opacity':.17, stroke:'none'});
+    });
+  }
+
+  add('text',{x:L+pw/2,y:H-9,'text-anchor':'middle',class:'axis-t'},
+    S.axis==='ai'?'AI 暴露度（Anthropic 2026 观测，0–75%）→':
+    (S.axis==='busy'?'工作强度（越高越忙）→':'估算时薪（元/小时）→'));
+  add('text',{x:14,y:T+ph/2,'text-anchor':'middle',class:'axis-t',
+    transform:`rotate(-90 14 ${T+ph/2})`},'年薪（万元）→');
+}
+
+/* ---------- 布局 ---------- */
+function layout(){
+  setBox();
+  const k=S.axis;
+  PS = k==='ai' ? {xmin:0,xmax:75} : (k==='busy' ? {xmin:38,xmax:100} : {xmin:0,xmax:240});
+  drawAxes();
+  // 搜索时只给分数最高的 3 个匹配点标名，否则几十个标签会叠成一团
+  const topMatch=new Set(S.search
+    ? F.map((f,i)=>({i,s:score(f.n,S.search,f.al)})).filter(o=>o.s>0)
+        .sort((a,b)=>b.s-a.s).slice(0,1).map(o=>o.i)
+    : []);
+  const pos=[];
+  F.forEach((f,i)=>{
+    const x=X(f[k]), y=Y(f.sal);
+    const isMatch = !!S.search && score(f.n,S.search,f.al)>0;
+    const inScope = true;
+    const vis=inScope&&((((!S.group||S.group==='all'||f.ct===S.group)&&(!S.ind||S.ind==='all'||f.ind2===S.ind)&&(!S.quad||f.q===S.quad)&&(!S.search||isMatch)))||S.sel===f);
+    const {hit,c,t}=nodes[i];
+    hit.setAttribute('r',W<520?19:15);
+    hit.setAttribute('cx',x); hit.setAttribute('cy',y);
+    c.setAttribute('cx',x); c.setAttribute('cy',y);
+    const isFocus = S.focus && f===S.focus;
+    c.classList.toggle('ghost', !!S.focus && !isFocus);
+    c.classList.toggle('dim', !vis && !S.focus);
+    c.style.display=inScope?'':'none';
+
+    const _b=5.0;
+    const hotPt=S.sel===f||S.hover===i;
+    c.setAttribute('r', isFocus?10:(isMatch?(hotPt?_b+3.6:_b+2.4) : (hotPt?_b+2.3:_b)));
+    if(isFocus){
+      c.setAttribute('stroke','#ab1942'); c.setAttribute('stroke-width','3'); c.setAttribute('stroke-opacity','1');
+    }else if(isMatch){
+      c.setAttribute('stroke','#ab1942'); c.setAttribute('stroke-width','1.5'); c.setAttribute('stroke-opacity','.9');
+    }else{
+      c.setAttribute('stroke', f.src==='md'?GC[f.g]:'#fff');
+      c.setAttribute('stroke-width', '1.4');
+    }
+    if(isMatch||isFocus){
+      gPts.appendChild(hit); gPts.appendChild(c); gPts.appendChild(t);   // 置顶
+    }
+    c.style.strokeWidth=(S.sel===f)?'3':'1.6';
+    t.classList.remove('show');
+    pos.push({f,i,x,y,vis,t,isMatch});
+  });
+  // 标签避让：从上往下依次尝试 右 / 左 / 上 / 下
+  const placed=[[L-4,T+ph-26,L+112,T+ph+6],[L+pw-112,T+ph-26,L+pw+18,T+ph+6]];
+  const seenName=new Set();
+  pos.slice().sort((a,b)=>a.y-b.y).forEach(o=>{
+    const {f,x,y,vis,t,isMatch}=o;
+    const hot=(S.sel===f||S.hover===o.i);
+    const small=W<520;
+    const on = S.focus
+      ? (o.f===S.focus)                                   // 聚焦时只留目标标签
+      : ((S.allLabels||hot||topMatch.has(o.i)||(!small&&AUTO.has(f.n)&&S.group==='all'&&!S.quad))&&vis);
+    if(!on) return;
+    if(seenName.has(f.nm)) return;            // 同名岗位只标一次（选中项也去重）
+    seenName.add(f.nm);
+    const fs=hot?13:11;
+    const w=f.nm.length*fs+6, h=fs+5;
+    const cands=[
+      [x+13, y-h/2, x+13+w, y+h/2, 'start', y+fs*0.36],
+      [x-13-w, y-h/2, x-13, y+h/2, 'end', y+fs*0.36],
+      [x-w/2, y-10-h, x+w/2, y-10, 'middle', y-11],
+      [x-w/2, y+11, x+w/2, y+11+h, 'middle', y+11+fs*0.86],
+      [x+13, y-h/2-16, x+13+w, y+h/2-16, 'start', y+fs*0.36-16],
+      [x+13, y-h/2+16, x+13+w, y+h/2+16, 'start', y+fs*0.36+16]
+    ];
+    let pick=null;
+    for(const cd of cands){
+      if(cd[0]<L+2||cd[2]>L+pw-2) continue;
+      const clash=placed.some(q=>!(cd[2]<q[0]||cd[0]>q[2]||cd[3]<q[1]||cd[1]>q[3]));
+      if(!clash){pick=cd;break;}
+    }
+    if(!pick){                       // 四个候选都出界 → 优先左置，再退回右置
+      pick = (x-13-w >= L+2) ? cands[1] : cands[0];
+    }
+    placed.push(pick);
+    let anc=pick[4]; const ty=pick[5];
+    let tx = anc==='start'?pick[0]+2 : anc==='end'?pick[2]-2 : (pick[0]+pick[2])/2;
+    // 最后再夹一次，保证不出画布
+    if(anc==='start') tx=Math.min(tx, L+pw-w-4);
+    if(anc==='end'){                      // 靠左的点不要左置，否则会贴边被裁
+      if(tx-w < L+8){ anc='start'; tx=Math.min(x+13, L+pw-w-4); }
+      else tx=Math.max(tx, L+w+4);
+    }
+    if(anc==='middle') tx=Math.max(L+w/2+2, Math.min(L+pw-w/2-2, tx));
+    t.setAttribute('x',tx); t.setAttribute('y',ty); t.setAttribute('text-anchor',anc);
+    const isTop=topMatch.has(o.i);
+    t.style.fontSize=(isTop?fs+1:fs)+'px';
+    t.style.fontWeight=(hot||isTop)?'700':'600';
+    t.style.fill=isTop?'#ab1942':'#2b2320';
+    t.classList.add('show');
+  });
+  drawDetail(); drawRank(); drawCalc();
+}
+
+/* ---------- 详情 ---------- */
+function drawDetail(){
+  const d=document.getElementById('detail'), f=S.sel;
+  if(!f){
+    d.innerHTML=`<div class="hint">👆 <b>点任意一个圆点</b>，看它的年薪、时薪、AI 暴露度和所处象限。<br><br>
+      横轴可以在「AI 暴露度」和「工作强度」之间切换——同一批人，两种问法。<br><br>
+      这 397 个岗位的中位时薪是 <b>${MED} 元/时</b>，先找找自己的岗位站在哪儿。</div>`;
+    return;
+  }
+  const better=F.filter(x=>x.hourly<f.hourly).length;
+  d.innerHTML=`
+    <div class="name"><i style="width:11px;height:11px;border-radius:50%;flex:none;background:${GC[f.g]};display:inline-block"></i>${f.nm}${f.al?'<i class="abbr2">'+f.al+'</i>':''}</div>
+    <div class="badge" style="background:${QCOLOR[f.q]}1a;color:${QCOLOR[f.q]}">${f.q}</div>
+    <div class="grid">
+      <div><div class="k">年薪（中位）</div><div class="v">${f.sal}<small>万</small></div></div>
+      <div><div class="k">估算时薪</div><div class="v" style="color:${f.hourly>=MED?'#ab1942':'#7a6f68'}">${f.hourly.toFixed(0)}<small>元/时</small></div></div>
+      <div><div class="k">AI 暴露度</div><div class="v">${f.ai}<small>%</small></div></div>
+      <div><div class="k">工作强度</div><div class="v">${f.busy}<small>/100</small></div></div>
+    </div>
+    <div style="margin-top:8px;font-size:12px;color:#8a7f77">薪酬带宽 ${f.lo} – ${f.hi} 万（报告低/高值）</div>
+    <div class="say">${QSAY[f.q]}<br><span style="color:#8a7f77;font-size:12px">
+      时薪是中位的 ${(f.hourly/MED).toFixed(2)} 倍，在 ${F.length} 个岗位里排第 ${F.length-better} 高；估算年工时 ${Math.round(1800+12*f.busy)} 小时。</span></div>
+    <div class="meta">${f.sec?f.sec.replace('产业-','产业 · ')+' / ':''}${f.ind2||''}　·　${f.ct||''}　·　${f.cat}　·　${f.src==='md'
+    ?'<span style="color:#b08a5a">补充样本：按「该门类实测基准 × '+f.tier+' 系数」推算，同门类同层级会得到相同数值</span>'
+    :'<span style="color:#3f7d78;font-weight:600">薪酬为报告实测</span><span style="color:#b08a5a">，AI 与强度按门类基准 × '+f.tier+' 系数推算</span>'}</div>`;
+}
+
+/* ---------- 排行 ---------- */
+function drawRank(){
+  const box=document.getElementById('rank');
+  const arr=[...F].sort((a,b)=>b.hourly-a.hourly);
+  const top=arr.slice(0,7), bot=arr.slice(-5);
+  const mx=arr[0].hourly;
+  const row=f=>`<div class="rankrow" data-n="${f.n}">
+      <div class="nm">${f.n}</div>
+      <div class="bar"><i style="width:${Math.max(3,f.hourly/mx*100)}%;background:${GC[f.g]}"></i></div>
+      <div class="vv">${f.hourly.toFixed(0)}</div></div>`;
+  box.innerHTML=top.map(row).join('')
+    +'<div style="text-align:center;color:#c9bfb8;font-size:11px;line-height:1.6;margin:2px 0">· · ·</div>'
+    +bot.map(row).join('');
+  box.querySelectorAll('.rankrow').forEach(r=>{
+    r.onclick=()=>{
+      S.sel=F.find(x=>x.n===r.dataset.n); S.group='all'; S.quad=''; S.search='';
+      document.getElementById('q').value='';
+      [...chips.children].forEach(c=>c.classList.toggle('on',c.dataset.g==='all'));
+      layout();
+    };
+  });
+}
+
+/* ---------- 计算器 ---------- */
+let userPt=null, userTouched=false;
+function drawCalc(){
+  const sal=parseFloat(document.getElementById('inSal').value)||0;
+  const hrW=parseFloat(document.getElementById('inHr').value)||0;
+  const yearly=hrW*50;
+  const hourly=yearly>0?sal*10000/yearly:0;
+  const busy=Math.max(0,Math.min(100,(yearly-1800)/12));
+  const better=F.filter(f=>f.hourly<hourly).length;
+  document.getElementById('calcRes').innerHTML=
+    `你的时薪约 <b>${hourly.toFixed(0)}</b> 元/时
+     <div class="sm" style="margin-top:4px">年工时约 ${yearly.toFixed(0)} 小时 · 强度折算 ${busy.toFixed(0)} ·
+     高于 ${better} / ${F.length} 个职业</div>`;
+  if(userPt){userPt.remove();userPt=null;}
+  if(hourly>0&&S.axis==='busy'&&userTouched){
+    const g=document.createElementNS(NS,'g');
+    g.innerHTML=`<line x1="${X(busy)-12}" y1="${Y(sal)}" x2="${X(busy)+12}" y2="${Y(sal)}" stroke="#ab1942" stroke-width="1.6"/>
+      <line x1="${X(busy)}" y1="${Y(sal)-12}" x2="${X(busy)}" y2="${Y(sal)+12}" stroke="#ab1942" stroke-width="1.6"/>
+      <circle cx="${X(busy)}" cy="${Y(sal)}" r="12" fill="none" stroke="#ab1942" stroke-width="2" stroke-dasharray="3 3"/>
+      <text x="${X(busy)}" y="${Y(sal)-19}" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ab1942">你在这里</text>`;
+    gEl.appendChild(g); userPt=g;
+  }
+}
+
+/* ---------- 事件 ---------- */
+document.getElementById('segAxis').addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b) return;
+  S.axis=b.dataset.k;
+  [...e.currentTarget.children].forEach(x=>x.classList.toggle('on',x===b));
+  layout();
+});
+/* ---------- 行业大类筛选 ---------- */
+(function(){
+  const box=document.getElementById('indchips');
+  if(!box) return;
+  const cnt={};F.forEach(f=>{if(f.ind2)cnt[f.ind2]=(cnt[f.ind2]||0)+1});
+  const order=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]);
+  [['all','全部行业'],...order.map(k=>[k,k])].forEach(([k,label])=>{
+    const b=document.createElement('button');
+    b.className='chip'+(k==='all'?' on':'');
+    b.dataset.i=k;
+    b.innerHTML=`<span>${label}</span><em style="font-style:normal;opacity:.55;font-size:10.5px;margin-left:4px">${k==='all'?F.length:cnt[k]}</em>`;
+    b.onclick=()=>{S.ind=k;S.quad='';[...box.children].forEach(c=>c.classList.toggle('on',c.dataset.i===k));layout();};
+    box.appendChild(b);
+  });
+})();
+
+/* ---------- 搜索：模糊匹配 + 候选下拉 ---------- */
+const qEl=document.getElementById('q'), sugEl=document.getElementById('sug');
+let sugList=[], sugIdx=-1;
+
+// 打分：完全 > 前缀 > 包含 > 子序列（按紧凑度递减）
+function score(name,q,alias){
+  if(!q) return 0;
+  const n=name.toLowerCase(), k=q.toLowerCase();
+  if(n===k) return 100;
+  if(n.startsWith(k)) return 92;
+  const i=n.indexOf(k);
+  if(i>=0) return 84 - Math.min(10,i*0.5);
+  // 英文缩写：HRD / CFO / CEO / HRBP …
+  if(alias){
+    for(const a of alias.toLowerCase().split(/\s+/)){
+      if(!a) continue;
+      if(a===k) return 98;
+      if(a.startsWith(k) && k.length>=2) return 92;
+      if(k.length>=2 && a.includes(k)) return 82;
+    }
+  }
+  // 子序列匹配："程师" 能匹配 "软件工程师"
+  let p=0, first=-1, last=-1;
+  for(let j=0;j<n.length&&p<k.length;j++){
+    if(n[j]===k[p]){ if(first<0)first=j; last=j; p++; }
+  }
+  if(p===k.length) return 60 - (last-first-k.length)*2 - n.length*0.2;
+  return 0;
+}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function hl(name,q){
+  const i=name.toLowerCase().indexOf(q.toLowerCase());
+  if(i>=0) return esc(name.slice(0,i))+'<em>'+esc(name.slice(i,i+q.length))+'</em>'+esc(name.slice(i+q.length));
+  // 子序列：逐字高亮
+  let out='',p=0,k=q.toLowerCase();
+  for(const ch of name){
+    if(p<k.length&&ch.toLowerCase()===k[p]){out+='<em>'+esc(ch)+'</em>';p++;}
+    else out+=esc(ch);
+  }
+  return out;
+}
+function renderSug(){
+  const q=S.search;
+  if(!q){sugEl.classList.remove('on');sugEl.innerHTML='';sugList=[];sugIdx=-1;return;}
+  // 按归一化名分组：同名只占一条，但保留全部明细供展开
+  const gmap=new Map();
+  F.map(f=>({f,s:score(f.n,q,f.al)})).filter(o=>o.s>0)
+   .sort((a,b)=>b.s-a.s||a.f.nm.length-b.f.nm.length)
+   .forEach(o=>{
+     if(!gmap.has(o.f.nm)) gmap.set(o.f.nm,{f:o.f,s:o.s,items:[]});
+     gmap.get(o.f.nm).items.push(o.f);
+   });
+  sugList=[...gmap.values()].sort((a,b)=>b.s-a.s)
+            .slice(0,9);
+  sugList.forEach(g=>g.items.sort((a,b)=>b.sal-a.sal));
+  const arr=sugList;
+  sugList=arr; sugIdx=-1;
+  if(!arr.length){
+    sugEl.innerHTML='<div class="empty">没找到含「'+esc(q)+'」的岗位，换个词试试</div>';
+  }else{
+    sugEl.innerHTML=arr.map((g,i)=>{
+      const n=g.items.length;
+      return `<div class="it" data-i="${i}">
+         <span class="nm">${hl(g.f.nm,q)}${g.f.al?'<i class="abbr">'+hl(g.f.al,q)+'</i>':''}</span>
+         <span class="mt">${g.f.sal} 万${n>1?' · '+n+' 条':''}</span>
+         ${n>1?'<span class="exp" data-x="'+i+'">▸</span>':''}
+       </div>
+       <div class="sub" data-sub="${i}"></div>`;
+    }).join('');
+  }
+  sugEl.classList.add('on');
+}
+function setFocus(f){
+  S.focus=f;
+  const bar=document.getElementById('focusbar');
+  if(f){
+    bar.style.display='flex';
+    bar.innerHTML=`已锁定：<b>${f.n}</b>　${f.ct||''}　${f.sal} 万　时薪 ${f.hourly.toFixed(0)} 元
+      <button type="button" id="clrFocus">显示全部</button>`;
+    document.getElementById('clrFocus').onclick=()=>setFocus(null);
+  }else{
+    bar.style.display='none'; bar.innerHTML='';
+  }
+  layout();
+}
+function pickSug(i){
+  const g=sugList[i]; if(!g) return;
+  S.sel=g.f; S.search=''; qEl.value='';
+  setFocus(g.f); closeSug();
+}
+qEl.addEventListener('input',e=>{
+  S.search=e.target.value.trim();
+  if(S.search) S.quad='';
+  if(S.focus){ S.focus=null; const b=document.getElementById('focusbar'); b.style.display='none'; b.innerHTML=''; }
+  renderSug(); layout();
+});
+qEl.addEventListener('focus',()=>{ if(S.search) renderSug(); });
+qEl.addEventListener('keydown',e=>{
+  if(!sugEl.classList.contains('on')) return;
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+    e.preventDefault();
+    if(!sugList.length) return;
+    sugIdx=e.key==='ArrowDown'?Math.min(sugIdx+1,sugList.length-1):Math.max(sugIdx-1,0);
+    [...sugEl.querySelectorAll('.it')].forEach((el,i)=>el.classList.toggle('act',i===sugIdx));
+    const act=sugEl.querySelector('.it.act'); if(act) act.scrollIntoView({block:'nearest'});
+  }else if(e.key==='Enter'){
+    e.preventDefault();
+    if(sugIdx>=0) pickSug(sugIdx); else if(sugList.length) pickSug(0);
+  }else if(e.key==='Escape'){
+    sugEl.classList.remove('on');
+  }
+});
+function closeSug(){sugEl.classList.remove('on');sugEl.innerHTML='';sugList=[];sugIdx=-1;}
+sugEl.addEventListener('click',e=>{
+  const ex=e.target.closest('.exp');
+  if(ex){                                  // 展开明细
+    e.stopPropagation();
+    const i=+ex.dataset.x, box=sugEl.querySelector(`[data-sub="${i}"]`);
+    const on=box.classList.toggle('on');
+    ex.textContent=on?'▾':'▸';
+    if(on){
+      const all=sugList[i].items, cap=6;
+      box.innerHTML=all.slice(0,cap).map((f,k)=>
+        `<div class="subit" data-k="${i}-${k}">
+           <span class="ind">${f.ind2||'—'}</span>
+           <span class="cty">${(f.ct||'—').replace('及以下','')}</span>
+           <span class="amt">${f.sal} 万</span>
+         </div>`).join('')
+        + (all.length>cap
+            ? `<div class="submore">另有 ${all.length-cap} 条，最低 ${all[all.length-1].sal} 万</div>`
+            : '');
+    }
+    return;
+  }
+  const sub=e.target.closest('.subit');
+  if(sub){                                 // 点某条明细 → 直接锁定这条
+    const [gi,ki]=sub.dataset.k.split('-').map(Number);
+    const f=sugList[gi].items[ki];
+    S.sel=f; S.search=''; qEl.value='';
+    setFocus(f); closeSug();
+    return;
+  }
+  const it=e.target.closest('.it'); if(!it) return;
+  pickSug(+it.dataset.i);
+});
+document.addEventListener('click',e=>{
+  if(!e.target.closest('.searchbox')) sugEl.classList.remove('on');
+});
+gEl.addEventListener('click',e=>{
+  const tag=e.target.tagName;
+  if(S.focus && (tag==='svg' || tag==='rect' || tag==='line' || tag==='text')) setFocus(null);
+});
+document.getElementById('allLabels').addEventListener('change',e=>{S.allLabels=e.target.checked;layout();});
+
+document.getElementById('inSal').addEventListener('input',()=>{userTouched=true;drawCalc();});
+document.getElementById('inHr').addEventListener('input',()=>{userTouched=true;drawCalc();});
+let rzT=null;
+window.addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(layout,140);});
+
+S.sel=F[0];
+gEl.classList.add('noanim');
+layout();
+requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim')));
+</script>
+<script>
+/* 嵌入宿主页时上报真实高度：宿主不必写死 iframe 高度，改数据也不会错位。
+   图形按容器宽度等比放大，高度会随窗口变化，所以用 ResizeObserver 兜住。 */
+(function(){
+  var last=-1, timer=null;
+  function report(){
+    var h=Math.max(document.documentElement.scrollHeight, document.body.scrollHeight);
+    if(h===last) return;
+    last=h;
+    try{ parent.postMessage({type:'job-rover:height', height:h}, '*'); }catch(e){}
+  }
+  function schedule(){ clearTimeout(timer); timer=setTimeout(report, 60); }
+  window.addEventListener('load', schedule);
+  window.addEventListener('resize', schedule);
+  if(window.ResizeObserver){ new ResizeObserver(schedule).observe(document.documentElement); }
+  [200,600,1200,2500].forEach(function(ms){ setTimeout(report, ms); });
+})();
+</script>
+</body>
+</html>
