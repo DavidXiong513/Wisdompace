@@ -151,6 +151,10 @@ busy = 门类基准 + 层级加成 ± 岗位语义词修正
 因为本包已放在 `public/job-rover/`，Next.js 会原样静态服务，**无需任何配置**。
 CSP 已放行同源 iframe（`frame-src 'self'`），不需要改 `security.config.ts`。
 
+**站内实际用法（照这个抄）**：入口卡留在上层页面（`about-simon/services`），
+点击跳独立页 `/about-simon/works/job-map`，那一页里才挂 iframe。
+与「二河白道」同一套结构——正文页不放交互，避免把长内容塞进正文打断阅读。
+
 **高度必须自适应，不能写死。** 原因：`setBox()` 把坐标宽度 `W` 封顶 860，但 CSS 是
 `width:100%;height:auto`，viewBox 又被改成正方形，所以图形会**按容器宽度等比放大**——
 容器多宽，图就多高。实测：1280 视口下整页 1857px，390 视口下 1720px。写死高度改数据就会错位。

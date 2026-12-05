@@ -6,7 +6,6 @@ import { useTranslation } from 'react-i18next';
 import AboutHero from '@/components/about-simon/AboutHero';
 import ScrollToTopButton from '@/components/about-simon/ScrollToTopButton';
 import SectionNav from '@/components/about-simon/SectionNav';
-import JobRoverFrame from '@/components/about-simon/JobRoverFrame';
 
 const SECTIONS = [
   { id: 'b-services', label: '组织项目' },
@@ -253,7 +252,7 @@ export default function ServicesPage() {
       </section>
       <section id="job-map" className="as-section">
         <div className="as-container">
-          <div className="mb-5 text-center">
+          <div className="mb-6 text-center">
             <h2 className="as-serif text-3xl font-bold text-[var(--as-primary-700)]">
               <span className="as-heading-line">
                 {isEn ? 'Job & Industry Landscape' : '职场行业岗位全景图'}
@@ -261,51 +260,36 @@ export default function ServicesPage() {
             </h2>
             <p className="mt-2 text-sm text-[var(--as-gray-500)]">
               {isEn
-                ? '2,020 roles plotted on AI exposure × annual pay, sliced by sector, industry and city tier. The chart itself is in Chinese.'
-                : '2020 个岗位铺在「AI 暴露度 × 年薪」的坐标上，按产业、行业、城市分层。点任意一个点，看它的薪酬带宽、时薪与所处象限。'}
+                ? '2,020 roles plotted on AI exposure × annual pay, sliced by sector, industry and city tier.'
+                : '2020 个岗位铺在「AI 暴露度 × 年薪」的坐标上，按产业、行业、城市分层。'}
             </p>
           </div>
-          <div className="mx-auto mb-4 max-w-[1000px] rounded-xl border border-[var(--as-gray-100)] bg-[var(--as-bg-card)] px-4 py-3">
-            <ul className="grid gap-1.5 text-[12.5px] leading-relaxed text-[var(--as-gray-500)] sm:grid-cols-3">
-              <li>
-                {isEn
-                  ? 'Pay: traceable to public salary reports, line by line'
-                  : '薪酬：来自公开薪酬报告，逐条可回溯'}
-              </li>
-              <li>
-                {isEn
-                  ? 'AI exposure & workload: modelled by job category, not measured'
-                  : 'AI 暴露度与强度：按职业门类推算，非实测'}
-              </li>
-              <li>
-                {isEn
-                  ? 'Sample: salaried roles in reports, not all employment'
-                  : '样本：报告收录的岗位，不含零工与外包'}
-              </li>
-            </ul>
-            <p className="mt-2 border-t border-[var(--as-gray-100)] pt-2 text-[12.5px] leading-relaxed text-[var(--as-gray-600)]">
-              <b className="font-semibold text-[var(--as-primary-700)]">
-                {isEn ? 'The ¥500k median is not China’s average pay. ' : '中位 50 万不是中国职场平均薪资。'}
-              </b>
-              {isEn
-                ? 'It is the median of these 2,020 roles only — the reports survey salaried “talent”, so gig work, delivery and outsourced cleaning are out of scope.'
-                : '它是这 2020 个「被薪酬报告收录的岗位」的中位数。报告只测「人才」不测「人力」，月嫂、骑手、保洁都不在样本里。'}
-            </p>
-          </div>
-          <div className="mx-auto max-w-[1000px] overflow-hidden rounded-2xl border border-[var(--as-gray-100)] bg-white shadow-md">
-            <JobRoverFrame
-              title={isEn ? 'Job and industry landscape (chart in Chinese)' : undefined}
-            />
-          </div>
-          <div className="mt-4 text-center">
+          <div className="mx-auto max-w-[760px] rounded-2xl border border-[var(--as-gray-100)] bg-[var(--as-bg-card)] p-6 text-center shadow-md sm:p-8">
+            <div className="flex flex-wrap justify-center gap-2">
+              {(isEn
+                ? ['Pay: traceable to reports', 'AI & workload: modelled', 'Sample: salaried roles']
+                : ['薪酬：逐条可回溯', 'AI 与强度：按门类推算', '样本：不含零工外包']
+              ).map((chip) => (
+                <span
+                  key={chip}
+                  className="rounded-full bg-[var(--as-primary-50)] px-2.5 py-1 text-[11.5px] text-[var(--as-primary-600)]"
+                >
+                  {chip}
+                </span>
+              ))}
+            </div>
             <Link
-              href="/job-rover/jobs_matrix.html"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-block rounded-full border border-[var(--as-primary-600)] px-5 py-2 text-sm font-semibold text-[var(--as-primary-600)] transition hover:bg-[var(--as-primary-50)]"
+              scroll={false}
+              href="/about-simon/works/job-map"
+              className="mt-5 inline-block rounded-full bg-[var(--as-primary-600)] px-7 py-2.5 text-sm font-semibold text-white shadow-md transition hover:bg-[var(--as-primary-700)]"
             >
-              {isEn ? 'Open full screen ↗' : '全屏打开 ↗'}
+              {isEn ? 'Open the landscape →' : '打开全景图 →'}
             </Link>
+            <p className="mt-4 text-[11.5px] leading-relaxed text-[var(--as-gray-500)]">
+              {isEn
+                ? 'The ¥500k median is the median of these 2,020 reported roles — not China’s average pay.'
+                : '图中位 50 万，是这 2020 个「被薪酬报告收录的岗位」的中位数，不是中国职场平均薪资。'}
+            </p>
           </div>
         </div>
       </section>
