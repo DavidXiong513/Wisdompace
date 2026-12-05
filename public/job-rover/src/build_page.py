@@ -47,13 +47,26 @@ def main():
         'meta': d['meta'],
     }, ensure_ascii=False, separators=(',', ':'))
 
+    # 零工视图数据（可选）：与主数据一起内联，缺文件时前端自动降级
+    gig_path = os.path.join(JOB, 'data', 'gig_v1.json')
+    if os.path.exists(gig_path):
+        gig = json.load(open(gig_path, encoding='utf-8'))
+        gig_json = json.dumps(gig, ensure_ascii=False, separators=(',', ':'))
+    else:
+        gig_json = 'null'
+
     tpl = open(TPL, encoding='utf-8').read()
     if '/*__DATA__*/' not in tpl:
         raise SystemExit('模板里找不到 /*__DATA__*/ 占位符')
+    if '/*__GIG__*/' not in tpl:
+        raise SystemExit('模板里找不到 /*__GIG__*/ 占位符')
     html = tpl.replace('/*__DATA__*/', 'const data=' + payload + ';')
+    html = html.replace('/*__GIG__*/', 'data.gig=' + gig_json + ';')
     open(OUT, 'w', encoding='utf-8').write(html)
 
     print(f'岗位 {len(rows)} 条｜字段 {len(COLS)} 列｜payload {len(payload)/1024:.1f} KB')
+    if gig_json != 'null':
+        print(f"零工 {len(gig.get('gigs', []))} 条（有来源 {gig['meta'].get('sourced', 0)} / 行业均值 {gig['meta'].get('anchored', 0)} / 待补 {gig['meta'].get('pending', 0)}）")
     print(f'输出 {OUT}（{len(html)/1024:.0f} KB，自包含单文件）')
 
 

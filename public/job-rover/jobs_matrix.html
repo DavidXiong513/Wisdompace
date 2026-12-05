@@ -149,6 +149,16 @@ footer{max-width:1180px;margin:22px auto 0;padding:0 20px;font-size:11.5px;color
 /* 修正：上面那条 max-width:900 的媒体查询写在 .side 基础规则之前，被基础规则覆盖，
    导致窄屏三卡仍挤成三列。这里在样式表末尾补一条，保证堆叠生效。 */
 @media(max-width:900px){.side{grid-template-columns:1fr}}
+
+/* ── 双视图：企业岗位 / 零工·灵活用工 ── */
+body.gig .chart-card,body.gig .side{display:none}
+body:not(.gig) #gigView{display:none}
+#segView{margin-top:12px}
+#gigView .card{padding:14px 16px}
+.gignote{margin-top:10px;font-size:12px;color:var(--sub);line-height:1.85}
+.gignote b{color:var(--accent)}
+.giglegend{display:flex;flex-wrap:wrap;gap:16px;margin-top:8px;font-size:11.5px;color:var(--sub)}
+.giglegend i{display:inline-block;width:9px;height:9px;margin-right:5px;vertical-align:middle;border-radius:1px}
 </style>
 </head>
 <body>
@@ -157,6 +167,10 @@ footer{max-width:1180px;margin:22px auto 0;padding:0 20px;font-size:11.5px;color
   <h1>职场行业岗位<em>全景图</em></h1>
   <p class="sub"><b>2020 个岗位</b>的薪酬 × 强度 × AI 暴露度　·　按产业 / 行业 / 城市分层　·　数据来自公开薪酬报告，仅供参考</p>
   <p class="sub" style="margin-top:5px;font-size:12px;color:#a0968e">纵轴对数刻度　·　行业按「4 产业 / 12 行业大类」归并　·　城市分超一线 / 准一线及以下　·　AI 与强度为推算值</p>
+  <div class="seg" id="segView">
+    <button data-v="emp" class="on">企业岗位 · 2020 条</button>
+    <button data-v="gig">零工 · 灵活用工 · 96 条</button>
+  </div>
 </header>
 
 <div class="wrap">
@@ -197,6 +211,19 @@ footer{max-width:1180px;margin:22px auto 0;padding:0 20px;font-size:11.5px;color
       <div id="rank"></div>
     </div>
   </aside>
+
+  <div id="gigView">
+    <section class="card">
+      <div class="chips" id="gigchips" style="margin:0 0 6px"></div>
+      <svg id="gigplot" viewBox="0 0 720 560" preserveAspectRatio="xMidYMid meet" aria-label="零工与灵活用工分布"></svg>
+      <div class="giglegend">
+        <span><i style="background:#ab1942;opacity:.78"></i>有公开来源（折算 / 招募 / 推算）</span>
+        <span><i style="border:1.2px solid #c9a3ae;background:transparent"></i>暂挂行业均值</span>
+        <span><i style="width:2px;height:10px;background:#c9a3ae"></i>已知风险、薪酬待补（贴底排列）</span>
+      </div>
+      <div class="gignote" id="gignote"></div>
+    </section>
+  </div>
 </div>
 
 <footer>
@@ -709,6 +736,110 @@ S.sel=F[0];
 gEl.classList.add('noanim');
 layout();
 requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim')));
+</script>
+
+<script>
+data.gig={"meta":{"version":"v1","total":96,"sourced":13,"anchored":30,"pending":53,"generated":"2026-12-05","unit":"hourly_lo / hourly_hi 为到手时薪（元/小时）","note":"薪酬口径以 basis 标注：折算=官方月均÷174 小时；招募=平台招募页；推算=月收入倒推；待补=暂无可靠来源。AI 值全部为推算，非实测。","sources":["国家统计局《2025 年农民工监测调查报告》(2026-04)","上海市人社局 2025 年最低工资调整公告（小时 25 元）","北京市人社局 2025-09 调整（小时 27.7 元）","京东家政招募页 2025-05（北京 43/上海 40/杭州 38/郑州 34）","美团研究院 2025 上半年（高频骑手月均 6949–10201 元）","界面新闻 2025-12（美团均价 9.5 元/单）"]},"cats":[{"id":"A","name":"即时配送与同城跑腿"},{"id":"B","name":"出行与运输"},{"id":"C","name":"家政与养老照护"},{"id":"D","name":"餐饮与零售非全日制"},{"id":"E","name":"内容创作与平台分成"},{"id":"F","name":"手艺与上门服务"},{"id":"G","name":"专业服务零工"},{"id":"H","name":"平台型个体经营"},{"id":"I","name":"劳务派遣与外包"},{"id":"J","name":"农业与建筑季节工"},{"id":"K","name":"教育与知识付费"},{"id":"L","name":"新兴平台零工"}],"gigs":[{"id":"A1","name":"外卖骑手（众包）","cat":"A","pay_mode":"按单","platform":true,"hourly_lo":27,"hourly_hi":39,"basis":"推算","source":"美团研究院 2025H1（高频骑手月均 6949–10201 元）","as_of":"2025-12","ai":12,"conf":"半实测","note":"月均÷26天÷10小时；兼职众包反而更高，只跑高峰"},{"id":"A2","name":"外卖骑手（专送/站点）","cat":"A","pay_mode":"底薪+单量","platform":true,"hourly_lo":28,"hourly_hi":38,"basis":"行业均值","source":"统计局 2025 农民工监测·交通仓储邮政 5795 元/月","as_of":"2025-04","ai":12,"conf":"待补","note":"站点制含底薪与冲单奖励，波动小于众包"},{"id":"A3","name":"同城急送员（闪送/达达）","cat":"A","pay_mode":"按单","platform":true,"hourly_lo":28,"hourly_hi":38,"basis":"行业均值","source":"统计局 2025 农民工监测·交通仓储邮政 5795 元/月","as_of":"2025-04","ai":15,"conf":"待补","note":"单均高于外卖，单量不稳定"},{"id":"A4","name":"跑腿代办（代买/代排队）","cat":"A","pay_mode":"按单","platform":true,"hourly_lo":28,"hourly_hi":38,"basis":"行业均值","source":"统计局 2025 农民工监测·交通仓储邮政 5795 元/月","as_of":"2025-04","ai":10,"conf":"待补","note":""},{"id":"A5","name":"生鲜配送员（叮咚/美团买菜）","cat":"A","pay_mode":"底薪+单量","platform":true,"hourly_lo":28,"hourly_hi":38,"basis":"行业均值","source":"统计局 2025 农民工监测·交通仓储邮政 5795 元/月","as_of":"2025-04","ai":18,"conf":"待补","note":"前置仓模式，单量集中"},{"id":"A6","name":"快递收派员","cat":"A","pay_mode":"底薪+派件提成","platform":true,"hourly_lo":28,"hourly_hi":38,"basis":"折算","source":"统计局 2025 农民工监测·交通仓储邮政 5795 元/月","as_of":"2025-04","ai":20,"conf":"半实测","note":"5795÷174 小时=33.3 元；区间含提成差"},{"id":"A7","name":"快递分拣员（夜班）","cat":"A","pay_mode":"时薪/计件","platform":false,"hourly_lo":28,"hourly_hi":38,"basis":"行业均值","source":"统计局 2025 农民工监测·交通仓储邮政 5795 元/月","as_of":"2025-04","ai":50,"conf":"待补","note":"自动分拣设备替代中，风险偏高"},{"id":"A8","name":"快递驿站店主","cat":"A","pay_mode":"派件分成","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":15,"conf":"待补","note":"扣除房租与人工后所得，波动极大"},{"id":"A9","name":"同城货运司机（货拉拉）","cat":"A","pay_mode":"按单抽成","platform":true,"hourly_lo":28,"hourly_hi":38,"basis":"行业均值","source":"统计局 2025 农民工监测·交通仓储邮政 5795 元/月","as_of":"2025-04","ai":25,"conf":"待补","note":"车损油费自理，净收入低于流水"},{"id":"A10","name":"搬家工/搬运工","cat":"A","pay_mode":"按次/按小时","platform":false,"hourly_lo":28,"hourly_hi":38,"basis":"行业均值","source":"统计局 2025 农民工监测·交通仓储邮政 5795 元/月","as_of":"2025-04","ai":10,"conf":"待补","note":""},{"id":"B1","name":"网约车司机（自有车）","cat":"B","pay_mode":"流水抽成","platform":true,"hourly_lo":30,"hourly_hi":45,"basis":"折算","source":"统计局 2025 农民工监测·交通仓储邮政 5795 元/月","as_of":"2025-04","ai":22,"conf":"半实测","note":"5795÷174=33.3 元；扣除油/电与折旧后更低"},{"id":"B2","name":"网约车司机（租赁车/对公）","cat":"B","pay_mode":"流水-租金-抽成","platform":true,"hourly_lo":28,"hourly_hi":38,"basis":"行业均值","source":"统计局 2025 农民工监测·交通仓储邮政 5795 元/月","as_of":"2025-04","ai":22,"conf":"待补","note":"租金是固定成本，淡季经常倒贴"},{"id":"B3","name":"代驾司机","cat":"B","pay_mode":"按单分成","platform":true,"hourly_lo":28,"hourly_hi":38,"basis":"行业均值","source":"统计局 2025 农民工监测·交通仓储邮政 5795 元/月","as_of":"2025-04","ai":15,"conf":"待补","note":"集中于夜间与周末"},{"id":"B4","name":"顺风车车主（非全职）","cat":"B","pay_mode":"分摊油费","platform":true,"hourly_lo":28,"hourly_hi":38,"basis":"行业均值","source":"统计局 2025 农民工监测·交通仓储邮政 5795 元/月","as_of":"2025-04","ai":20,"conf":"待补","note":"非典型就业，仅作参照"},{"id":"B5","name":"出租车司机（承包）","cat":"B","pay_mode":"份子钱+流水","platform":false,"hourly_lo":28,"hourly_hi":38,"basis":"行业均值","source":"统计局 2025 农民工监测·交通仓储邮政 5795 元/月","as_of":"2025-04","ai":20,"conf":"待补","note":""},{"id":"B6","name":"机场接送/包车司机","cat":"B","pay_mode":"包车议价","platform":false,"hourly_lo":28,"hourly_hi":38,"basis":"行业均值","source":"统计局 2025 农民工监测·交通仓储邮政 5795 元/月","as_of":"2025-04","ai":20,"conf":"待补","note":""},{"id":"C1","name":"钟点工/小时保洁","cat":"C","pay_mode":"时薪","platform":true,"hourly_lo":38,"hourly_hi":45,"basis":"招募","source":"京东家政招募页（北京 43/上海 40/杭州 38/郑州 34）","as_of":"2025-05","ai":8,"conf":"半实测","note":"用户端支付 45–60 元，平台抽成后到手 38–45"},{"id":"C2","name":"住家保姆","cat":"C","pay_mode":"包月","platform":true,"hourly_lo":16,"hourly_hi":30,"basis":"折算","source":"家政市场报价（月 5000–8000）","as_of":"2025-06","ai":8,"conf":"待补","note":"住家隐含工时极长（10–12 小时/天），折时薪反而低"},{"id":"C3","name":"白班保姆","cat":"C","pay_mode":"包月","platform":true,"hourly_lo":18,"hourly_hi":32,"basis":"折算","source":"家政市场报价（月 4000–6500）","as_of":"2025-06","ai":8,"conf":"待补","note":"8–10 小时/天，双休"},{"id":"C4","name":"月嫂","cat":"C","pay_mode":"按单（26/42 天）","platform":true,"hourly_lo":20,"hourly_hi":27,"basis":"行业均值","source":"统计局 2025 农民工监测·居民服务修理 4130 元/月","as_of":"2025-04","ai":6,"conf":"待补","note":"单笔 8000–20000，折算取决于档期密度"},{"id":"C5","name":"育儿嫂","cat":"C","pay_mode":"包月","platform":true,"hourly_lo":20,"hourly_hi":27,"basis":"行业均值","source":"统计局 2025 农民工监测·居民服务修理 4130 元/月","as_of":"2025-04","ai":8,"conf":"待补","note":""},{"id":"C6","name":"养老护理员（住家）","cat":"C","pay_mode":"包月","platform":true,"hourly_lo":20,"hourly_hi":27,"basis":"行业均值","source":"统计局 2025 农民工监测·居民服务修理 4130 元/月","as_of":"2025-04","ai":10,"conf":"待补","note":""},{"id":"C7","name":"医院护工（一对一陪护）","cat":"C","pay_mode":"按天","platform":true,"hourly_lo":20,"hourly_hi":27,"basis":"行业均值","source":"统计局 2025 农民工监测·居民服务修理 4130 元/月","as_of":"2025-04","ai":10,"conf":"待补","note":"200–400 元/天，按 12 小时计"},{"id":"C8","name":"整理收纳师","cat":"C","pay_mode":"按小时/按空间","platform":true,"hourly_lo":20,"hourly_hi":27,"basis":"行业均值","source":"统计局 2025 农民工监测·居民服务修理 4130 元/月","as_of":"2025-04","ai":12,"conf":"待补","note":""},{"id":"C9","name":"家电清洗师","cat":"C","pay_mode":"按台","platform":true,"hourly_lo":20,"hourly_hi":27,"basis":"行业均值","source":"统计局 2025 农民工监测·居民服务修理 4130 元/月","as_of":"2025-04","ai":12,"conf":"待补","note":"按台计费，单台 30–60 分钟"},{"id":"C10","name":"家庭厨师/上门做饭","cat":"C","pay_mode":"按次","platform":true,"hourly_lo":20,"hourly_hi":27,"basis":"行业均值","source":"统计局 2025 农民工监测·居民服务修理 4130 元/月","as_of":"2025-04","ai":10,"conf":"待补","note":""},{"id":"C11","name":"宠物上门喂养/遛狗","cat":"C","pay_mode":"按次","platform":true,"hourly_lo":20,"hourly_hi":27,"basis":"行业均值","source":"统计局 2025 农民工监测·居民服务修理 4130 元/月","as_of":"2025-04","ai":10,"conf":"待补","note":""},{"id":"D1","name":"快餐店服务员（肯德基/麦当劳）","cat":"D","pay_mode":"时薪","platform":false,"hourly_lo":22,"hourly_hi":26,"basis":"折算","source":"上海小时最低 25 元；平台招聘价 22–26 元","as_of":"2025-09","ai":32,"conf":"半实测","note":"法定下限是硬约束；自助点单机正在压缩岗位数"},{"id":"D2","name":"咖啡店店员（星巴克/瑞幸）","cat":"D","pay_mode":"时薪","platform":false,"hourly_lo":21,"hourly_hi":28,"basis":"行业均值","source":"统计局 2025 农民工监测·住宿餐饮 4208 元/月","as_of":"2025-04","ai":25,"conf":"待补","note":""},{"id":"D3","name":"奶茶店店员","cat":"D","pay_mode":"时薪","platform":false,"hourly_lo":21,"hourly_hi":28,"basis":"行业均值","source":"统计局 2025 农民工监测·住宿餐饮 4208 元/月","as_of":"2025-04","ai":30,"conf":"待补","note":""},{"id":"D4","name":"餐厅传菜/后厨帮工","cat":"D","pay_mode":"时薪","platform":false,"hourly_lo":20,"hourly_hi":26,"basis":"折算","source":"统计局·住宿餐饮 4208 元/月","as_of":"2025-04","ai":25,"conf":"半实测","note":"4208÷174=24.2 元"},{"id":"D5","name":"超市理货员","cat":"D","pay_mode":"时薪","platform":false,"hourly_lo":22,"hourly_hi":28,"basis":"折算","source":"统计局·批发零售 4382 元/月","as_of":"2025-04","ai":35,"conf":"半实测","note":"4382÷174=25.2 元"},{"id":"D6","name":"便利店店员（夜班）","cat":"D","pay_mode":"时薪+夜班补贴","platform":false,"hourly_lo":21,"hourly_hi":29,"basis":"行业均值","source":"统计局 2025 农民工监测·批发零售 4382 元/月","as_of":"2025-04","ai":30,"conf":"待补","note":""},{"id":"D7","name":"促销员/试吃员（周末）","cat":"D","pay_mode":"日结","platform":false,"hourly_lo":21,"hourly_hi":29,"basis":"行业均值","source":"统计局 2025 农民工监测·批发零售 4382 元/月","as_of":"2025-04","ai":20,"conf":"待补","note":""},{"id":"D8","name":"商场导购（提成制）","cat":"D","pay_mode":"底薪+提成","platform":false,"hourly_lo":21,"hourly_hi":29,"basis":"行业均值","source":"统计局 2025 农民工监测·批发零售 4382 元/月","as_of":"2025-04","ai":15,"conf":"待补","note":""},{"id":"D9","name":"婚宴/宴会小时工","cat":"D","pay_mode":"日结","platform":false,"hourly_lo":21,"hourly_hi":28,"basis":"行业均值","source":"统计局 2025 农民工监测·住宿餐饮 4208 元/月","as_of":"2025-04","ai":18,"conf":"待补","note":""},{"id":"E1","name":"直播带货主播（机构签约）","cat":"E","pay_mode":"底薪+GMV 分成","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":35,"conf":"待补","note":"头部与长尾差两个数量级，中位数意义有限"},{"id":"E2","name":"直播带货主播（个人）","cat":"E","pay_mode":"纯分成","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":35,"conf":"待补","note":""},{"id":"E3","name":"短视频博主","cat":"E","pay_mode":"广告+平台分成","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":40,"conf":"待补","note":""},{"id":"E4","name":"公众号/图文作者","cat":"E","pay_mode":"广告+打赏","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":55,"conf":"待补","note":"写作类是 AI 冲击最大的类别"},{"id":"E5","name":"B 站 UP 主","cat":"E","pay_mode":"创作激励+商单","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":45,"conf":"待补","note":""},{"id":"E6","name":"小红书博主","cat":"E","pay_mode":"商单","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":42,"conf":"待补","note":""},{"id":"E7","name":"网文作者","cat":"E","pay_mode":"订阅分成","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":50,"conf":"待补","note":""},{"id":"E8","name":"配音/有声书录制","cat":"E","pay_mode":"按小时/按成品","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":65,"conf":"待补","note":"AI 语音合成冲击最直接"},{"id":"E9","name":"摄影师/约拍","cat":"E","pay_mode":"按次","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":30,"conf":"待补","note":""},{"id":"E10","name":"剪辑师（接单）","cat":"E","pay_mode":"按条","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":60,"conf":"待补","note":""},{"id":"E11","name":"插画/平面设计接单","cat":"E","pay_mode":"按稿","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":58,"conf":"待补","note":""},{"id":"E12","name":"翻译接单","cat":"E","pay_mode":"按千字","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":72,"conf":"待补","note":"机器翻译冲击最直接"},{"id":"F1","name":"家电维修师傅","cat":"F","pay_mode":"按次+配件","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":18,"conf":"待补","note":""},{"id":"F2","name":"空调安装/移机","cat":"F","pay_mode":"按台","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":15,"conf":"待补","note":"旺季溢价明显"},{"id":"F3","name":"开锁师傅","cat":"F","pay_mode":"按次","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":10,"conf":"待补","note":""},{"id":"F4","name":"管道疏通","cat":"F","pay_mode":"按次","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":10,"conf":"待补","note":""},{"id":"F5","name":"水电安装工","cat":"F","pay_mode":"按点/按天","platform":false,"hourly_lo":29,"hourly_hi":39,"basis":"行业均值","source":"统计局 2025 农民工监测·建筑 5880 元/月","as_of":"2025-04","ai":12,"conf":"待补","note":""},{"id":"F6","name":"木工/瓦工/油漆工","cat":"F","pay_mode":"按平方或按天","platform":false,"hourly_lo":33,"hourly_hi":50,"basis":"折算","source":"统计局·建筑 5880 元/月","as_of":"2025-04","ai":8,"conf":"半实测","note":"5880÷174=33.8 元"},{"id":"F7","name":"家具安装工","cat":"F","pay_mode":"按单","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":20,"conf":"待补","note":""},{"id":"F8","name":"手机维修","cat":"F","pay_mode":"按台","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":25,"conf":"待补","note":""},{"id":"F9","name":"汽车美容/上门洗车","cat":"F","pay_mode":"按次","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":30,"conf":"待补","note":""},{"id":"F10","name":"裁缝/改衣","cat":"F","pay_mode":"按件","platform":false,"hourly_lo":29,"hourly_hi":39,"basis":"行业均值","source":"统计局 2025 农民工监测·建筑 5880 元/月","as_of":"2025-04","ai":20,"conf":"待补","note":""},{"id":"G1","name":"独立顾问（管理/HR/IT）","cat":"G","pay_mode":"按项目/按天","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":40,"conf":"待补","note":"按天计，折算时薪取决于有效计费小时"},{"id":"G2","name":"培训师/讲师","cat":"G","pay_mode":"按天课酬","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":38,"conf":"待补","note":""},{"id":"G3","name":"猎头顾问","cat":"G","pay_mode":"底薪+佣金","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":42,"conf":"待补","note":""},{"id":"G4","name":"保险代理人","cat":"G","pay_mode":"纯佣金","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":35,"conf":"待补","note":""},{"id":"G5","name":"房产经纪人","cat":"G","pay_mode":"底薪+佣金","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":30,"conf":"待补","note":""},{"id":"G6","name":"律师（提成/挂靠）","cat":"G","pay_mode":"案件分成","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":45,"conf":"待补","note":""},{"id":"G7","name":"代账会计（个体）","cat":"G","pay_mode":"按户包月","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":68,"conf":"待补","note":""},{"id":"G8","name":"心理咨询师","cat":"G","pay_mode":"按次（50 分钟）","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":25,"conf":"待补","note":""},{"id":"G9","name":"健身教练（私教）","cat":"G","pay_mode":"课时提成","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":20,"conf":"待补","note":""},{"id":"G10","name":"医美咨询师","cat":"G","pay_mode":"底薪+提成","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":28,"conf":"待补","note":""},{"id":"H1","name":"网店店主（淘宝/拼多多）","cat":"H","pay_mode":"差价","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":45,"conf":"待补","note":""},{"id":"H2","name":"微商/社群团购团长","cat":"H","pay_mode":"差价+佣金","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":40,"conf":"待补","note":""},{"id":"H3","name":"社区团购自提点","cat":"H","pay_mode":"件佣金","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":35,"conf":"待补","note":""},{"id":"H4","name":"二手职业卖家（闲鱼）","cat":"H","pay_mode":"差价","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":38,"conf":"待补","note":""},{"id":"H5","name":"跨境电商卖家","cat":"H","pay_mode":"差价","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":42,"conf":"待补","note":""},{"id":"H6","name":"档口/直播基地主播","cat":"H","pay_mode":"分成","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":35,"conf":"待补","note":""},{"id":"I1","name":"派遣制文员/前台","cat":"I","pay_mode":"月薪（派遣公司发）","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":55,"conf":"待补","note":""},{"id":"I2","name":"外包客服（呼叫中心）","cat":"I","pay_mode":"月薪","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":70,"conf":"待补","note":"AI 客服替代最快的一类"},{"id":"I3","name":"外包测试/数据标注","cat":"I","pay_mode":"月薪或计件","platform":false,"hourly_lo":25,"hourly_hi":34,"basis":"行业均值","source":"统计局 2025 农民工监测·制造 5126 元/月","as_of":"2025-04","ai":65,"conf":"待补","note":""},{"id":"I4","name":"工厂小时工/季节工","cat":"I","pay_mode":"时薪","platform":false,"hourly_lo":25,"hourly_hi":32,"basis":"折算","source":"统计局·制造业 5126 元/月","as_of":"2025-04","ai":40,"conf":"半实测","note":"5126÷174=29.5 元；自动化产线替代中"},{"id":"I5","name":"保安（外包）","cat":"I","pay_mode":"月薪","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":35,"conf":"待补","note":""},{"id":"I6","name":"保洁（外包）","cat":"I","pay_mode":"月薪","platform":false,"hourly_lo":18,"hourly_hi":26,"basis":"折算","source":"统计局·居民服务修理 4130 元/月","as_of":"2025-04","ai":12,"conf":"半实测","note":"4130÷174=23.7 元"},{"id":"I7","name":"食堂/后勤外包","cat":"I","pay_mode":"月薪","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":25,"conf":"待补","note":""},{"id":"J1","name":"采茶工","cat":"J","pay_mode":"按斤","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":10,"conf":"待补","note":"季节性极强"},{"id":"J2","name":"摘果/分拣季节工","cat":"J","pay_mode":"按斤或按天","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":15,"conf":"待补","note":""},{"id":"J3","name":"建筑小工/杂工","cat":"J","pay_mode":"按天（日结）","platform":false,"hourly_lo":30,"hourly_hi":40,"basis":"折算","source":"统计局·建筑 5880 元/月","as_of":"2025-04","ai":8,"conf":"半实测","note":"5880÷174=33.8 元"},{"id":"J4","name":"装修队工人","cat":"J","pay_mode":"按平方","platform":false,"hourly_lo":29,"hourly_hi":39,"basis":"行业均值","source":"统计局 2025 农民工监测·建筑 5880 元/月","as_of":"2025-04","ai":10,"conf":"待补","note":""},{"id":"J5","name":"农忙帮工","cat":"J","pay_mode":"按天","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":8,"conf":"待补","note":""},{"id":"K1","name":"家教（大学生/在职）","cat":"K","pay_mode":"按小时","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":45,"conf":"待补","note":""},{"id":"K2","name":"网课讲师","cat":"K","pay_mode":"分成或买断","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":50,"conf":"待补","note":""},{"id":"K3","name":"考研/考公辅导","cat":"K","pay_mode":"按课时或按班","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":35,"conf":"待补","note":""},{"id":"K4","name":"才艺培训老师（琴棋书画）","cat":"K","pay_mode":"课时费分成","platform":false,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":25,"conf":"待补","note":""},{"id":"K5","name":"陪练（体育/乐器）","cat":"K","pay_mode":"按小时","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":28,"conf":"待补","note":""},{"id":"L1","name":"AI 数据标注员（众包）","cat":"L","pay_mode":"计件","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":55,"conf":"待补","note":"AI 自己开始能做标注，风险高"},{"id":"L2","name":"AI 训练师/标注质检（众包）","cat":"L","pay_mode":"计件或时薪","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":58,"conf":"待补","note":""},{"id":"L3","name":"无人机飞手（接单）","cat":"L","pay_mode":"按架次","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":18,"conf":"待补","note":""},{"id":"L4","name":"上门美甲/美睫","cat":"L","pay_mode":"按次","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":12,"conf":"待补","note":""},{"id":"L5","name":"上门按摩/推拿","cat":"L","pay_mode":"按次","platform":true,"hourly_lo":null,"hourly_hi":null,"basis":"待补","source":"—","as_of":"—","ai":10,"conf":"待补","note":""}]};
+/* ── 零工 · 灵活用工视图（与企业岗位视图互斥，靠 body.gig 切换） ── */
+(function(){
+  const G=(data.gig&&data.gig.gigs)||[];
+  const CATS=(data.gig&&data.gig.cats)||[];
+  const META=(data.gig&&data.gig.meta)||{};
+  const el=document.getElementById('gigplot');
+  if(!el||!G.length) return;
+  const chips=document.getElementById('gigchips');
+  const note=document.getElementById('gignote');
+  const NS='http://www.w3.org/2000/svg';
+  const LADDER=[10,12,15,20,25,30,35,40,50,60,80,100,150,200,300,500,800,1200,1600];
+  let sel='all', rzT=null;
+
+  const counts={};
+  G.forEach(g=>{counts[g.cat]=(counts[g.cat]||0)+1;});
+  function mkChip(k,label,n){
+    const b=document.createElement('button');
+    b.className='chip'+(k===sel?' on':'');
+    b.dataset.k=k;
+    b.innerHTML=label+'<em style="font-style:normal;opacity:.55;font-size:10.5px;margin-left:4px">'+(n||'')+'</em>';
+    b.onclick=()=>{sel=k;[...chips.children].forEach(c=>c.classList.toggle('on',c.dataset.k===k));draw();};
+    chips.appendChild(b);
+  }
+  mkChip('all','全部',G.length);
+  CATS.forEach(c=>mkChip(c.id,c.name,counts[c.id]||0));
+
+  function draw(){
+    const box=el.parentElement.clientWidth-32;
+    const W=Math.max(300,Math.min(860,Math.round(box)));
+    const H=Math.round(W*0.68);
+    el.setAttribute('viewBox','0 0 '+W+' '+H);
+    el.innerHTML='';
+    const L=46,R=16,T=16,B=46,pw=W-L-R,ph=H-T-B;
+    // 纵轴按当前可见数据自动定域（对数），否则早期数据只有 20–50，上面全是空白
+    const vis=G.filter(g=>(sel==='all'||g.cat===sel)&&g.hourly_lo!=null);
+    const vals=vis.flatMap(g=>[g.hourly_lo,g.hourly_hi]);
+    const lo0=vals.length?Math.min.apply(null,vals):15;
+    const hi0=vals.length?Math.max.apply(null,vals):60;
+    const cand=Array.isArray(LADDER)?LADDER:[];
+    const YMIN=cand.filter(v=>v<=lo0).pop()||Math.max(5,lo0*0.8);
+    const YMAX=cand.filter(v=>v>=hi0)[0]||hi0*1.2;
+    const add=(t,a,txt)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;el.appendChild(e);return e;};
+    const gx=v=>L+Math.max(0,Math.min(100,v))/100*pw;
+    const gy=v=>{const c=Math.max(YMIN,Math.min(YMAX,v));
+      return T+ph-(Math.log(c)-Math.log(YMIN))/(Math.log(YMAX)-Math.log(YMIN))*ph;};
+
+    cand.filter(v=>v>=YMIN&&v<=YMAX).forEach(v=>{
+      add('line',{x1:L,y1:gy(v),x2:L+pw,y2:gy(v),stroke:'#e8dfda','stroke-width':1});
+      add('text',{x:L-8,y:gy(v)+4,'text-anchor':'end',class:'axis-t'},v);
+    });
+    [0,25,50,75,100].forEach(v=>{
+      add('line',{x1:gx(v),y1:T,x2:gx(v),y2:T+ph,stroke:'#f4eeea','stroke-width':1});
+      add('text',{x:gx(v),y:T+ph+18,'text-anchor':'middle',class:'axis-t'},v+'%');
+    });
+    add('text',{x:L+pw/2,y:H-10,'text-anchor':'middle',class:'axis-t'},'AI 替代风险度（粗估）→');
+    add('text',{x:13,y:T+ph/2,'text-anchor':'middle',class:'axis-t',
+      transform:'rotate(-90 13 '+(T+ph/2)+')'},'到手时薪（元/时）→');
+
+    const list=G.filter(g=>(sel==='all'||g.cat===sel)&&g.hourly_lo!=null);
+    // 待补薪酬的岗位：只知风险度、不知时薪，在底部画短竖线，避免「右上角一片空白」被误读成没有高风险零工
+    G.filter(g=>(sel==='all'||g.cat===sel)&&g.hourly_lo==null).forEach(g=>{
+      const x=gx(g.ai);
+      const m=add('line',{x1:x,y1:T+ph-7,x2:x,y2:T+ph,stroke:'#c9a3ae','stroke-width':2,'stroke-opacity':.75});
+      const t=document.createElementNS(NS,'title');
+      t.textContent=g.name+'｜薪酬待补｜风险 '+g.ai;
+      m.appendChild(t);
+    });
+    list.forEach(g=>{
+      const mid=(g.hourly_lo+g.hourly_hi)/2;
+      const solid=g.basis!=='行业均值';
+      const r=add('rect',{x:gx(g.ai)-4.2,y:gy(mid)-4.2,width:8.4,height:8.4,rx:1,
+        fill:solid?'#ab1942':'none',stroke:solid?'#ab1942':'#c9a3ae','stroke-width':1.2,
+        'fill-opacity':solid?0.78:0});
+      r.style.cursor='pointer';
+      const t=document.createElementNS(NS,'title');
+      t.textContent=g.name+'｜'+g.hourly_lo+'–'+g.hourly_hi+' 元/时｜风险 '+g.ai+'｜'+g.basis;
+      r.appendChild(t);
+    });
+
+    const shown=list.length;
+    note.innerHTML='当前显示 <b>'+shown+'</b> 条；全库 '+G.length+' 条中，'+
+      '有公开来源 <b>'+(META.sourced||0)+'</b> 条、暂挂行业均值 <b>'+(META.anchored||0)+
+      '</b> 条、待补 <b>'+(META.pending||0)+'</b> 条（待补的不画点）。<br>'+
+      '纵轴为<b>到手时薪</b>（对数刻度，'+YMIN+'–'+YMAX+' 元），不是用户支付价；两者差 10–25% 的平台抽成。'+
+      'AI 替代风险度为粗估，非实测。';
+  }
+
+  draw();
+  window.addEventListener('resize',()=>{clearTimeout(rzT);rzT=setTimeout(draw,160);});
+
+  const seg=document.getElementById('segView');
+  if(seg) seg.addEventListener('click',e=>{
+    const b=e.target.closest('button');
+    if(!b) return;
+    [...seg.children].forEach(x=>x.classList.remove('on'));
+    b.classList.add('on');
+    document.body.classList.toggle('gig', b.dataset.v==='gig');
+    if(b.dataset.v==='gig') draw();
+  });
+})();
 </script>
 <script>
 /* 嵌入宿主页时上报真实高度：宿主不必写死 iframe 高度，改数据也不会错位。
