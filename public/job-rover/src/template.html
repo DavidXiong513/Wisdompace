@@ -165,7 +165,7 @@ body:not(.gig) #gigView{display:none}
 <script>if(/[?&]embed=1/.test(location.search))document.body.classList.add('embed');</script>
 <header>
   <h1>职场行业岗位<em>全景图</em></h1>
-  <p class="sub"><b>2020 个岗位</b>的薪酬 × 强度 × AI 暴露度　·　按产业 / 行业 / 城市分层　·　数据来自公开薪酬报告，仅供参考</p>
+  <p class="sub"><b>2020 个岗位</b>的薪酬 × 强度 × AI 替代风险　·　按产业 / 行业 / 城市分层　·　数据来自公开薪酬报告，仅供参考</p>
   <p class="sub" style="margin-top:5px;font-size:12px;color:#a0968e">纵轴对数刻度　·　行业按「4 产业 / 12 行业大类」归并　·　城市分超一线 / 准一线及以下　·　AI 与强度为推算值</p>
   <div class="seg" id="segView">
     <button data-v="emp" class="on">企业岗位 · 2020 条</button>
@@ -177,7 +177,7 @@ body:not(.gig) #gigView{display:none}
   <section class="card chart-card">
     <div class="toolbar">
       <div class="seg" id="segAxis">
-        <button data-k="ai" class="on">AI 暴露度</button>
+        <button data-k="ai" class="on">AI 替代风险</button>
         <button data-k="busy">工作强度</button>
         <button data-k="hourly">时薪</button>
       </div>
@@ -229,7 +229,9 @@ body:not(.gig) #gigView{display:none}
 <footer>
   <details>
     <summary>数据口径（点开看）</summary>
-    <p><b>年薪与 AI 暴露度</b>：读自《你的工作有多悬？2026 版 · 58 个国内职业 × Anthropic 经济指数》。其纵轴为对数刻度（¥5/15/30/50 万），本页按像素反解后取整；横轴为 Anthropic 2026 观测暴露度（0–75%，<b>不是失业率</b>），衡量工作内容被大模型直接触及的比例。</p>
+    <p><b>AI 替代风险（粗估）</b>：衡量的是「岗位任务被 AI 完成的比例」，<b>不是失业概率</b>。数值为按职业门类基准 × 岗位层级系数 × 语义词乘数推算的近似值，同一门类的岗位 x 值相同。</p>
+    <p>为什么不能叫「失业率」：普华永道《2025 全球人工智能就业晴雨表》基于六大洲近十亿条招聘广告发现，高暴露岗位 2019–2024 年就业仍增长 38%，AI 技能薪资溢价从 25% 升至 56%。<b>暴露不等于被替代</b>——还要看采用成本、组织惯性与议价能力。</p>
+    <p><b>年薪与纵轴</b>：读自《你的工作有多悬？2026 版 · 58 个国内职业 × Anthropic 经济指数》。其纵轴为对数刻度（¥5/15/30/50 万），本页按像素反解后取整；该图横轴为 Anthropic 2026 观测暴露度（0–75%），本页据此换算出 0–100 的风险分值。</p>
     <p><b>工作强度</b>：读自《当代打工人工作性价比分析 · 牛马含金量指数》的「工作忙←→工作闲」横轴；该图未覆盖的岗位按行业通识补齐。</p>
     <p><b>产业归类</b>：依照《社会职场—产业&amp;行业 VS 职业之分类大全》的四产业口径。</p>
     <p><b>时薪公式</b>：年工时 = 1800 + 12 × 工作强度；时薪 = 年薪 ÷ 年工时。三张原图均为示意图，本页数值为按刻度反解后的近似值，用于比较相对关系，不作为统计结论引用。</p>
@@ -336,7 +338,7 @@ function drawAxes(){
   add('rect',{x:X(qx),y:T,width:L+pw-X(qx),height:Y(qy)-T,fill:'#ab1942','fill-opacity':.05});
   add('rect',{x:X(qx),y:Y(qy),width:L+pw-X(qx),height:T+ph-Y(qy),fill:'#ab1942','fill-opacity':.10});
 
-  (S.axis==='ai'?[0,10,20,30,40,55,70]:
+  (S.axis==='ai'?[0,20,40,60,80,100]:
    S.axis==='busy'?[40,50,60,70,80,90,100]:[0,50,100,150,200]).forEach(v=>{
     if(v<PS.xmin||v>PS.xmax) return;
     add('line',{x1:X(v),y1:T,x2:X(v),y2:T+ph,stroke:'#e8dfda','stroke-width':1});
@@ -374,7 +376,7 @@ function drawAxes(){
   }
 
   add('text',{x:L+pw/2,y:H-9,'text-anchor':'middle',class:'axis-t'},
-    S.axis==='ai'?'AI 暴露度（Anthropic 2026 观测，0–75%）→':
+    S.axis==='ai'?'AI 替代风险（粗估，0–100）→':
     (S.axis==='busy'?'工作强度（越高越忙）→':'估算时薪（元/小时）→'));
   add('text',{x:14,y:T+ph/2,'text-anchor':'middle',class:'axis-t',
     transform:`rotate(-90 14 ${T+ph/2})`},'年薪（万元）→');
@@ -384,7 +386,7 @@ function drawAxes(){
 function layout(){
   setBox();
   const k=S.axis;
-  PS = k==='ai' ? {xmin:0,xmax:75} : (k==='busy' ? {xmin:38,xmax:100} : {xmin:0,xmax:240});
+  PS = k==='ai' ? {xmin:0,xmax:100} : (k==='busy' ? {xmin:38,xmax:100} : {xmin:0,xmax:240});
   drawAxes();
   // 搜索时只给分数最高的 3 个匹配点标名，否则几十个标签会叠成一团
   const topMatch=new Set(S.search
@@ -480,8 +482,8 @@ function layout(){
 function drawDetail(){
   const d=document.getElementById('detail'), f=S.sel;
   if(!f){
-    d.innerHTML=`<div class="hint">👆 <b>点任意一个圆点</b>，看它的年薪、时薪、AI 暴露度和所处象限。<br><br>
-      横轴可以在「AI 暴露度」和「工作强度」之间切换——同一批人，两种问法。<br><br>
+    d.innerHTML=`<div class="hint">👆 <b>点任意一个圆点</b>，看它的年薪、时薪、AI 替代风险和所处象限。<br><br>
+      横轴可以在「AI 替代风险」和「工作强度」之间切换——同一批人，两种问法。风险值是<b>粗估</b>，衡量任务可被 AI 完成的比例，不是失业概率。<br><br>
       这 397 个岗位的中位时薪是 <b>${MED} 元/时</b>，先找找自己的岗位站在哪儿。</div>`;
     return;
   }
@@ -492,7 +494,7 @@ function drawDetail(){
     <div class="grid">
       <div><div class="k">年薪（中位）</div><div class="v">${f.sal}<small>万</small></div></div>
       <div><div class="k">估算时薪</div><div class="v" style="color:${f.hourly>=MED?'#ab1942':'#7a6f68'}">${f.hourly.toFixed(0)}<small>元/时</small></div></div>
-      <div><div class="k">AI 暴露度</div><div class="v">${f.ai}<small>%</small></div></div>
+      <div><div class="k">AI 替代风险</div><div class="v">${f.ai}<small>/100</small></div></div>
       <div><div class="k">工作强度</div><div class="v">${f.busy}<small>/100</small></div></div>
     </div>
     <div style="margin-top:8px;font-size:12px;color:#8a7f77">薪酬带宽 ${f.lo} – ${f.hi} 万（报告低/高值）</div>
@@ -798,7 +800,7 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
       add('line',{x1:gx(v),y1:T,x2:gx(v),y2:T+ph,stroke:'#f4eeea','stroke-width':1});
       add('text',{x:gx(v),y:T+ph+18,'text-anchor':'middle',class:'axis-t'},v+'%');
     });
-    add('text',{x:L+pw/2,y:H-10,'text-anchor':'middle',class:'axis-t'},'AI 替代风险度（粗估）→');
+    add('text',{x:L+pw/2,y:H-10,'text-anchor':'middle',class:'axis-t'},'AI 替代风险（粗估，0–100）→');
     add('text',{x:13,y:T+ph/2,'text-anchor':'middle',class:'axis-t',
       transform:'rotate(-90 13 '+(T+ph/2)+')'},'到手时薪（元/时）→');
 
@@ -827,8 +829,9 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
     note.innerHTML='当前显示 <b>'+shown+'</b> 条；全库 '+G.length+' 条中，'+
       '有公开来源 <b>'+(META.sourced||0)+'</b> 条、暂挂行业均值 <b>'+(META.anchored||0)+
       '</b> 条、待补 <b>'+(META.pending||0)+'</b> 条（待补的不画点）。<br>'+
-      '纵轴为<b>到手时薪</b>（对数刻度，'+YMIN+'–'+YMAX+' 元），不是用户支付价；两者差 10–25% 的平台抽成。'+
-      'AI 替代风险度为粗估，非实测。';
+      '纵轴为<b>到手时薪</b>（对数刻度，'+YMIN+'–'+YMAX+' 元），不是用户支付价；两者差 10–25% 的平台抽成。<br>'+
+      '横轴为<b>AI 替代风险（粗估）</b>：衡量岗位任务被 AI 完成的比例，<b>不是失业概率</b>。'+
+      'PwC 2025 晴雨表显示高暴露岗位 2019–2024 就业仍增 38%——暴露不等于被替代。';
   }
 
   draw();
