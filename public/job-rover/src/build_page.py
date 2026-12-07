@@ -64,10 +64,10 @@ def main():
     html = html.replace('/*__GIG__*/', 'data.gig=' + gig_json + ';')
     open(OUT, 'w', encoding='utf-8').write(html)
 
-    print(f'岗位 {len(rows)} 条｜字段 {len(COLS)} 列｜payload {len(payload)/1024:.1f} KB')
+    print(f'岗位 {len(rows)} 条｜字段 {len(COLS)} 列｜payload {len(payload.encode("utf-8"))/1024:.1f} KB')
     if gig_json != 'null':
         print(f"零工 {len(gig.get('gigs', []))} 条（有来源 {gig['meta'].get('sourced', 0)} / 行业均值 {gig['meta'].get('anchored', 0)} / 待补 {gig['meta'].get('pending', 0)}）")
-    print(f'输出 {OUT}（{len(html)/1024:.0f} KB，自包含单文件）')
+    print(f'输出 {OUT}（{len(html.encode("utf-8"))/1024:.0f} KB，自包含单文件）')
 
 
 if __name__ == '__main__':

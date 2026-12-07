@@ -391,7 +391,7 @@ function layout(){
   // 搜索时只给分数最高的 3 个匹配点标名，否则几十个标签会叠成一团
   const topMatch=new Set(S.search
     ? F.map((f,i)=>({i,s:score(f.n,S.search,f.al)})).filter(o=>o.s>0)
-        .sort((a,b)=>b.s-a.s).slice(0,1).map(o=>o.i)
+        .sort((a,b)=>b.s-a.s).slice(0,3).map(o=>o.i)
     : []);
   const pos=[];
   F.forEach((f,i)=>{
@@ -483,8 +483,8 @@ function drawDetail(){
   const d=document.getElementById('detail'), f=S.sel;
   if(!f){
     d.innerHTML=`<div class="hint">👆 <b>点任意一个圆点</b>，看它的年薪、时薪、AI 替代风险和所处象限。<br><br>
-      横轴可以在「AI 替代风险」和「工作强度」之间切换——同一批人，两种问法。风险值是<b>粗估</b>，衡量任务可被 AI 完成的比例，不是失业概率。<br><br>
-      这 397 个岗位的中位时薪是 <b>${MED} 元/时</b>，先找找自己的岗位站在哪儿。</div>`;
+      横轴可切换「AI 替代风险」「工作强度」和「估算时薪」——同一批岗位，三种观察角度。风险值是<b>粗估</b>，衡量任务可被 AI 完成的比例，不是失业概率。<br><br>
+      这 ${F.length} 个岗位的中位时薪是 <b>${MED} 元/时</b>，先找找自己的岗位站在哪儿。</div>`;
     return;
   }
   const better=F.filter(x=>x.hourly<f.hourly).length;
