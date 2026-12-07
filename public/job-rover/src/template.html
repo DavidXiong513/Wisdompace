@@ -854,7 +854,9 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
 (function(){
   var last=-1, timer=null;
   function report(){
-    var h=Math.max(document.documentElement.scrollHeight, document.body.scrollHeight);
+    /* 只能用 body 的高度：documentElement.scrollHeight 会被当前视口高度托底，
+       内容变矮时仍报旧值，宿主永远缩不回去（切到零工视图后会留一大片空白）。 */
+    var h=Math.max(document.body.scrollHeight, Math.ceil(document.body.getBoundingClientRect().height));
     if(h===last) return;
     last=h;
     try{ parent.postMessage({type:'job-rover:height', height:h}, '*'); }catch(e){}
