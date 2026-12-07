@@ -169,7 +169,7 @@ body:not(.gig) #gigView{display:none}
   <p class="sub" style="margin-top:5px;font-size:12px;color:#a0968e">纵轴对数刻度　·　行业按「4 产业 / 12 行业大类」归并　·　城市分超一线 / 准一线及以下　·　AI 与强度为推算值</p>
   <div class="seg" id="segView">
     <button data-v="emp" class="on">企业岗位 · 2020 条</button>
-    <button data-v="gig">零工 · 灵活用工 · 96 条</button>
+    <button data-v="gig">零工 · 自由职业 · 96</button>
   </div>
 </header>
 
@@ -826,7 +826,8 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
     });
 
     const shown=list.length;
-    note.innerHTML='当前显示 <b>'+shown+'</b> 条；全库 '+G.length+' 条中，'+
+    note.innerHTML='涵盖三类：<b>零工</b>（按单 / 按时计酬）、<b>灵活用工</b>（含劳务派遣与外包）、<b>自由职业与自雇</b>（按项目或分成）。<br>'+
+      '当前显示 <b>'+shown+'</b> 条；全库 '+G.length+' 条中，'+
       '有公开来源 <b>'+(META.sourced||0)+'</b> 条、暂挂行业均值 <b>'+(META.anchored||0)+
       '</b> 条、待补 <b>'+(META.pending||0)+'</b> 条（待补的不画点）。<br>'+
       '纵轴为<b>到手时薪</b>（对数刻度，'+YMIN+'–'+YMAX+' 元），不是用户支付价；两者差 10–25% 的平台抽成。<br>'+
