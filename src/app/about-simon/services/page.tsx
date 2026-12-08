@@ -140,6 +140,66 @@ const CLIENT_CATEGORIES = [
   },
 ];
 
+/**
+ * 客户评价 —— 全部来自「在行」平台的实名留言（2019–2025，共 44 条 / 9.7 分 / 56 次约聊）
+ *
+ * 呈现原则：
+ * 1. 不展示原始昵称，改为身份化描述：既保护客户隐私，也避免「昵称不像真人」的观感
+ * 2. 保留真实年月——跨 6 年仍在增加，时间跨度本身就是可信度
+ * 3. 每条只留「具体结果 + 一句感受」，砍掉客套
+ * 4. 完整原文由页末外链回到在行：既是合规，也比自证更有力
+ */
+const VOICES = [
+  {
+    who: '2025 年新客户',
+    whoEn: 'New client, 2025',
+    date: '2025.08',
+    text: '有专业工具辅助分析，最终给出可落地执行的办法和方案。',
+    textEn: 'Professional tools supported the analysis, and I left with an actionable plan.',
+  },
+  {
+    who: '初次咨询者',
+    whoEn: 'First-time client',
+    date: '2024.11',
+    text: '见面之前先让我填信息表了解情况，线下用了各种量化工具，最后还超时了半个多小时。',
+    textEn:
+      'He had me fill in a form beforehand, used quantitative tools in person, and we ran over by half an hour.',
+  },
+  {
+    who: '重返职场的宝妈',
+    whoEn: 'A mother returning to work',
+    date: '2024.03',
+    text: '简历改完，面试邀约明显变多，还实现了跨行，最后找到了薪水满意的工作。',
+    textEn:
+      'After the resume rewrite, invitations picked up noticeably. I switched industries and landed an offer I am happy with.',
+  },
+  {
+    who: '裁员咨询',
+    whoEn: 'Layoff consultation',
+    date: '2023.07',
+    text: '站在不同视角全面分析，结合深厚的行业经验和具体的劳动法知识给出建议。',
+    textEn:
+      'He analysed from several angles and grounded his advice in real industry experience and labour law.',
+  },
+  {
+    who: '关键面试咨询',
+    whoEn: 'Key interview prep',
+    date: '2022.04',
+    text: '结合我的简历和岗位 JD，在线实时模拟面试，从画面调试到关键问答逐一演练。',
+    textEn: 'We ran a live mock interview against my CV and the JD — from setup to every hard question.',
+  },
+  {
+    who: '被裁员的互联网从业者',
+    whoEn: 'Laid-off tech worker',
+    date: '2019.05',
+    text: '一个人在上海，家人朋友只能给安慰。是老师及时给到的具体建议，让我很安心。',
+    textEn: 'Alone in Shanghai, my family could only offer comfort. His concrete advice steadied me.',
+  },
+];
+
+/** 在行导师主页 —— 44 条评价原文的出处 */
+const ZAIH_URL = 'https://www.zaih.com/falcon/mentors/2bxahqla7fk';
+
 export default function ServicesPage() {
   const { t, i18n } = useTranslation();
   const isEn = !(i18n.language || 'zh-CN').startsWith('zh');
@@ -358,6 +418,84 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
+
+      {/* ── 客户评价：C 端区块的信任支撑 ──
+          用暖棕深色另起一章，与上下浅色区块形成明暗节奏，读者一眼知道"换话题了"；
+          网格靠 1px 分隔线切分（父层 bg-white/15 + gap-px），不用卡片阴影，更克制。 */}
+      <section id="voices" className="as-section bg-[var(--as-primary-800)]">
+        <div className="as-container">
+          <div className="mb-3 text-center">
+            <h2 className="as-serif text-3xl font-bold text-[var(--as-primary-100)]">
+              <span className="as-heading-line">{isEn ? 'What Clients Say' : '客户怎么说'}</span>
+            </h2>
+          </div>
+
+          {/* 从 44 条留言里提炼出的、可被验证的事实，比任何形容词都有力 */}
+          <p className="as-serif mb-10 text-center text-base font-semibold text-[var(--as-primary-200)] sm:text-lg">
+            {isEn ? 'A one-hour session usually runs two.' : '一小时的服务，通常聊成两小时'}
+          </p>
+
+          <div className="grid gap-px overflow-hidden rounded-2xl bg-white/15 sm:grid-cols-2 lg:grid-cols-3">
+            {VOICES.map(v => (
+              <article
+                key={`${v.date}-${v.who}`}
+                className="flex flex-col bg-[var(--as-primary-800)] p-6"
+              >
+                <span
+                  aria-hidden="true"
+                  className="as-serif text-4xl leading-none text-[var(--as-primary-400)]"
+                >
+                  &ldquo;
+                </span>
+                <p className="as-serif mt-2 flex-1 text-[0.95rem] leading-relaxed text-[var(--as-primary-100)]">
+                  {isEn ? v.textEn : v.text}
+                </p>
+                <div className="mt-5 flex items-center justify-between gap-3 text-xs text-[var(--as-primary-300)]">
+                  <span>{isEn ? v.whoEn : v.who}</span>
+                  <span className="tabular-nums">{v.date}</span>
+                </div>
+              </article>
+            ))}
+          </div>
+
+          <div className="mt-8 flex flex-col items-center justify-between gap-5 sm:flex-row">
+            <div className="flex items-center gap-6 sm:gap-8">
+              <div className="flex items-baseline gap-1.5">
+                <span className="as-serif text-2xl font-bold text-[var(--as-primary-100)]">
+                  9.7
+                </span>
+                <span className="text-sm text-[var(--as-primary-200)]">{isEn ? '/ 10' : '分'}</span>
+              </div>
+              <div className="flex items-baseline gap-1.5">
+                <span className="as-serif text-2xl font-bold text-[var(--as-primary-100)]">
+                  44
+                </span>
+                <span className="text-sm text-[var(--as-primary-200)]">
+                  {isEn ? 'reviews' : '条评价'}
+                </span>
+              </div>
+              <div className="flex items-baseline gap-1.5">
+                <span className="as-serif text-2xl font-bold text-[var(--as-primary-100)]">
+                  56
+                </span>
+                <span className="text-sm text-[var(--as-primary-200)]">
+                  {isEn ? 'sessions' : '次约聊'}
+                </span>
+              </div>
+            </div>
+
+            <a
+              href={ZAIH_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="shrink-0 rounded-full border border-white/25 px-5 py-2 text-sm font-medium text-[var(--as-primary-100)] transition hover:border-white/50 hover:bg-white/10"
+            >
+              {isEn ? 'View all 44 reviews (Chinese) →' : '查看全部 44 条评价 →'}
+            </a>
+          </div>
+        </div>
+      </section>
+
       <section id="story" className="as-section">
         <div className="as-container">
           <div className="mb-8 text-center">
