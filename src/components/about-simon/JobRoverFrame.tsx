@@ -39,7 +39,7 @@ export default function JobRoverFrame({ title }: { title?: string }) {
     <iframe
       ref={frameRef}
       src="/job-rover/jobs_matrix.html?embed=1"
-      title={title ?? '职场行业岗位全景图：2020 个岗位的薪酬与 AI 暴露度坐标'}
+      title={title ?? '职场行业岗位全景图：2020 个岗位的薪酬与 AI 替代风险坐标'}
       className="w-full border-0 bg-white"
       style={{ height }}
       loading="lazy"

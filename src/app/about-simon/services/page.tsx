@@ -418,15 +418,15 @@ export default function ServicesPage() {
             </h2>
             <p className="mt-2 text-sm text-[var(--as-gray-500)]">
               {isEn
-                ? '2,020 roles plotted on AI exposure × annual pay, sliced by sector, industry and city tier.'
-                : '2020 个岗位铺在「AI 暴露度 × 年薪」的坐标上，按产业、行业、城市分层。'}
+                ? '2,020 roles plotted on AI substitution risk × annual pay, sliced by sector, industry and city tier.'
+                : '2020 个岗位铺在「AI 替代风险 × 年薪」的坐标上，按产业、行业、城市分层。'}
             </p>
           </div>
           <div className="mx-auto max-w-[760px] rounded-2xl border border-[var(--as-gray-100)] bg-[var(--as-bg-card)] p-6 text-center shadow-md sm:p-8">
             <div className="flex flex-wrap justify-center gap-2">
               {(isEn
-                ? ['Pay: traceable to reports', 'AI & workload: modelled', 'Sample: salaried roles']
-                : ['薪酬：逐条可回溯', 'AI 与强度：按门类推算', '样本：不含零工外包']
+                ? ['Pay: traceable to reports', 'AI & workload: modelled', 'Sample: 2,020 salaried + 96 gig']
+                : ['薪酬：逐条可回溯', 'AI 与强度：按门类推算', '样本：企业岗位 2020 ＋ 零工 96']
               ).map((chip) => (
                 <span
                   key={chip}

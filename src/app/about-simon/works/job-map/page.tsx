@@ -38,8 +38,8 @@ export default function JobMapPage() {
 
           <p className="hidden min-w-0 flex-1 truncate text-[11.5px] leading-relaxed text-[var(--as-gray-500)] md:block">
             {isEn
-              ? '2,020 roles on AI exposure × annual pay. The chart itself is in Chinese.'
-              : '2020 个岗位的薪酬 × 强度 × AI 暴露度 · 按产业 / 行业 / 城市分层'}
+              ? '2,020 roles on AI substitution risk × annual pay. The chart itself is in Chinese.'
+              : '2020 个岗位的薪酬 × 强度 × AI 替代风险 · 按产业 / 行业 / 城市分层'}
           </p>
 
           <a
@@ -63,14 +63,14 @@ export default function JobMapPage() {
         <p className="mt-3 px-1 text-[11.5px] leading-relaxed text-[var(--as-gray-500)]">
           {isEn ? (
             <>
-              Pay is traceable to public salary reports; AI exposure and workload are modelled by
-              job category, not measured. The sample covers salaried roles in reports, not all
-              employment — the ¥500k median is not China’s average pay.
+              Pay is traceable to public salary reports; AI substitution risk and workload are modelled
+              by job category, not measured. This view covers salaried roles only — gig and freelance
+              work has its own switch inside the tool. The ¥500k median is not China’s average pay.
             </>
           ) : (
             <>
-              薪酬来自公开薪酬报告、逐条可回溯；AI 暴露度与工作强度按职业门类推算，非实测。样本是报告
-              收录的岗位，不含零工与外包——<b className="font-semibold text-[var(--as-gray-600)]">中位 50 万不是中国职场平均薪资</b>。
+              薪酬来自公开薪酬报告、逐条可回溯；AI 替代风险与工作强度按职业门类推算，非实测。这张图只含
+              企业岗位，零工与自由职业在工具内另有视图——<b className="font-semibold text-[var(--as-gray-600)]">中位 50 万不是中国职场平均薪资</b>。
             </>
           )}
         </p>
