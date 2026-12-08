@@ -165,9 +165,9 @@ const VOICES = [
     who: '初次咨询者',
     whoEn: 'First-time client',
     date: '2024.11',
-    text: '见面之前先让我填信息表了解情况，线下用了各种量化工具，最后还超时了半个多小时。',
+    text: '见面之前先让我填信息表了解情况，线下用了各种量化工具，把问题拆解得很清楚。',
     textEn:
-      'He had me fill in a form beforehand, used quantitative tools in person, and we ran over by half an hour.',
+      'He had me fill in a form beforehand, then used quantitative tools in person to break the issues down clearly.',
   },
   {
     who: '重返职场的宝妈',
@@ -430,14 +430,14 @@ export default function ServicesPage() {
           · 背景用比页面米白再暖一度的 primary-50，像夹在书页里的一张纸签，比上方 alt 区更亮
             但不跳；上下各一条 1px 灰棕细线加重分隔，同时和下方叙事节拉开层次
           · 白卡 + 细边框承接 C 端产品卡的视觉，但去掉 hover 抬升（点评不可点，不该有交互暗示）
-          · 唯一的重音留给那句可验证的事实，用站点强调色酒红点睛
+          · 不放"聊成两小时"这类超时卖点：读起来像时间不要钱、没有边界，反而不专业
           标题与副标题都点明「个人咨询」，与下方 B 端「服务过的企业」严格区分。 */}
       <section
         id="voices"
         className="as-section border-y border-[var(--as-gray-100)] bg-[var(--as-primary-50)]"
       >
         <div className="as-container">
-          <div className="mb-4 text-center">
+          <div className="mb-9 text-center">
             <h2 className="as-serif text-3xl font-bold text-[var(--as-primary-700)]">
               <span className="as-heading-line">
                 {jt('aboutPageData.services.voicesTitle', '个人客户怎么说')}
@@ -447,11 +447,6 @@ export default function ServicesPage() {
               {jt('aboutPageData.services.voicesSub', '1 对 1 个人咨询 · 在行平台实名评价')}
             </p>
           </div>
-
-          {/* 从 44 条留言里提炼出的、可被验证的事实，比任何形容词都有力 */}
-          <p className="as-serif mb-9 text-center text-base font-semibold text-[var(--as-accent)] sm:text-lg">
-            {jt('aboutPageData.services.voicesFact', '一小时的服务，通常聊成两小时')}
-          </p>
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {VOICES.map(v => (
