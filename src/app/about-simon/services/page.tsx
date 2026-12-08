@@ -7,11 +7,17 @@ import AboutHero from '@/components/about-simon/AboutHero';
 import ScrollToTopButton from '@/components/about-simon/ScrollToTopButton';
 import SectionNav from '@/components/about-simon/SectionNav';
 
+/**
+ * 章节顺序 = 说服链条，不要随意调换：
+ *   1 组织项目（我能做什么）→ 2 企业客户（谁信我）→ 3 裁员故事（规模背后是人，视角从组织转向个体）
+ *   → 4/5 模型与全景图（两个视角的共同底座）→ 6 个体咨询（为你提供什么）→ 7 客户评价（别人说好）
+ * 背景色靠 as-section / as-section-alt 交替，调顺序时务必保持交替不断档。
+ */
 const SECTIONS = [
-  { id: 'b-services', label: '组织项目' },
-  { id: 'c-products', label: '个体咨询' },
-  { id: 'story', label: '裁员故事' },
-  { id: 'clients', label: '企业客户' },
+  { id: 'b-services', label: '组织项目', enKey: 'navOrgProjects' },
+  { id: 'clients', label: '企业客户', enKey: 'navClients' },
+  { id: 'story', label: '裁员故事', enKey: 'navStory' },
+  { id: 'c-products', label: '个体咨询', enKey: 'navIndividual' },
 ];
 
 const B_SERVICES = [
@@ -236,13 +242,9 @@ export default function ServicesPage() {
   return (
     <div className="as-with-sidebar">
       <SectionNav
-        sections={SECTIONS.map((s, i) => ({
-          ...s,
-          label: isEn
-            ? t(
-                `aboutContent.services.${['navCoaching', 'navConsulting', 'navWorkshop', 'navProcess'][i]}`
-              )
-            : s.label,
+        sections={SECTIONS.map(s => ({
+          id: s.id,
+          label: isEn ? t(`aboutContent.services.${s.enKey}`) : s.label,
         }))}
       />
       <AboutHero
@@ -283,6 +285,98 @@ export default function ServicesPage() {
                 </ul>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+      <section id="clients" className="as-section-alt">
+        <div className="as-container">
+          <div className="mb-6 text-center">
+            <h2 className="as-serif text-3xl font-bold text-[var(--as-primary-700)]">
+              <span className="as-heading-line">
+                {isEn ? t('aboutPageData.services.sectionClients') : '服务过的企业'}
+              </span>
+            </h2>
+          </div>
+          {/* B 端数据条：只放组织项目的指标。
+              原先混排了「9.7/10 在行评分」「近千位职场个体」两个 C 端指标，
+              会让人误以为这是个人咨询的成果。C 端数据已移到上方「个人客户怎么说」区块。 */}
+          <div className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
+            {[0, 1, 2, 3].map(i => (
+              <div key={i} className="rounded-lg bg-white p-4 text-center shadow-sm">
+                <p className="as-serif text-2xl font-bold text-[var(--as-primary-600)]">
+                  {isEn
+                    ? t(`aboutPageData.services.stats.${i}.value`)
+                    : ['125+', '4 类', '7 大', '近 20 年'][i]}
+                </p>
+                <p className="mt-1 text-xs text-[var(--as-gray-500)]">
+                  {isEn
+                    ? t(`aboutPageData.services.stats.${i}.label`)
+                    : ['服务企业', '企业性质', '覆盖行业', 'HR 实战'][i]}
+                </p>
+              </div>
+            ))}
+          </div>
+          <div className="grid gap-4 sm:grid-cols-2">
+            {CLIENT_CATEGORIES.map((cat, ci) => (
+              <div
+                key={cat.label}
+                className="rounded-lg border border-[var(--as-gray-100)] bg-white p-5"
+              >
+                <div className="flex items-center justify-between">
+                  <h3 className="text-sm font-semibold text-[var(--as-primary-700)]">
+                    {isEn ? t(`aboutPageData.services.clientsCategories.${ci}`) : cat.label}
+                  </h3>
+                  <span className="text-lg font-bold text-[var(--as-primary-400)]">
+                    {cat.count}
+                  </span>
+                </div>
+                <p className="mt-2 text-sm text-[var(--as-gray-500)]">{cat.clients}</p>
+              </div>
+            ))}
+          </div>
+          <div className="mt-4 text-center text-xs text-[var(--as-gray-400)]">
+            {isEn
+              ? t('aboutPageData.services.clientsLabel')
+              : '覆盖行业：互联网电商 · 旅游OTA · 酒店 · 汽车制造 · 医疗器械 · 制药 · 半导体'}
+          </div>
+        </div>
+      </section>
+      <section id="story" className="as-section">
+        <div className="as-container">
+          <div className="mb-8 text-center">
+            <span className="text-5xl">💔</span>
+            <h2 className="as-serif mt-3 text-3xl font-bold text-[var(--as-primary-700)]">
+              {isEn ? t('aboutPageData.services.storyTitle') : '5000+ 裁员背后的故事'}
+            </h2>
+          </div>
+          <div className="mx-auto max-w-4xl space-y-4">
+            <p className="text-sm leading-relaxed text-[var(--as-gray-600)]">
+              {isEn
+                ? t('aboutPageData.services.storyP1')
+                : '5000不是一个冰冷的数字。它是5000个深夜的电话，5000次艰难的对话，5000个人生的转折点。每个数字背后，都是一张具体的脸、一个家庭、一段正在经历暴风雨的人生。'}
+            </p>
+            <p className="text-sm leading-relaxed text-[var(--as-gray-600)]">
+              {isEn
+                ? t('aboutPageData.services.storyP2')
+                : '说到底，公司打工的本质，是组织与个体之间的一场共赢平衡——你贡献能力与时间，公司给予平台与回报。但当业务调整、战略转向，或者你自己的价值主张变了，这个平衡就会被打破。主动跳槽也好，被动裁撤也罢，本质都是一回事：平衡没了，就该重新选择了。'}
+            </p>
+            <p className="text-sm leading-relaxed text-[var(--as-gray-600)]">
+              {isEn
+                ? t('aboutPageData.services.storyP3')
+                : '我见过下午刚拿优秀员工奖、晚上就被裁的95后——不是她不够好，只是业务线被砍了。我见过在这家公司干了18年的老HR，亲手拟完自己的离职协议后，在车里坐了整整两个小时。我也见过被裁后反而松了一口气的中年人：他说"我早就想走了，只是一直没有勇气"。'}
+            </p>
+            <p className="text-sm leading-relaxed text-[var(--as-gray-600)]">
+              {isEn
+                ? t('aboutPageData.services.storyP4')
+                : '我能做的，不是在"冷酷"和"温情"之间做选择——因为这件事本身就充满矛盾的张力。我尽量做到的是：让离开的人有尊严，让留下的人不恐惧，让每一次平衡被打破时，双方都能体面转身。'}
+            </p>
+            <p className="as-serif mt-6 text-center text-base font-semibold text-[var(--as-primary-600)]">
+              「
+              {isEn
+                ? t('aboutPageData.services.storyQuote')
+                : '裁员是组织的新陈代谢，但每一个被代谢的人，都值得被看见。'}
+              」
+            </p>
           </div>
         </div>
       </section>
@@ -509,98 +603,6 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section id="story" className="as-section">
-        <div className="as-container">
-          <div className="mb-8 text-center">
-            <span className="text-5xl">💔</span>
-            <h2 className="as-serif mt-3 text-3xl font-bold text-[var(--as-primary-700)]">
-              {isEn ? t('aboutPageData.services.storyTitle') : '5000+ 裁员背后的故事'}
-            </h2>
-          </div>
-          <div className="mx-auto max-w-4xl space-y-4">
-            <p className="text-sm leading-relaxed text-[var(--as-gray-600)]">
-              {isEn
-                ? t('aboutPageData.services.storyP1')
-                : '5000不是一个冰冷的数字。它是5000个深夜的电话，5000次艰难的对话，5000个人生的转折点。每个数字背后，都是一张具体的脸、一个家庭、一段正在经历暴风雨的人生。'}
-            </p>
-            <p className="text-sm leading-relaxed text-[var(--as-gray-600)]">
-              {isEn
-                ? t('aboutPageData.services.storyP2')
-                : '说到底，公司打工的本质，是组织与个体之间的一场共赢平衡——你贡献能力与时间，公司给予平台与回报。但当业务调整、战略转向，或者你自己的价值主张变了，这个平衡就会被打破。主动跳槽也好，被动裁撤也罢，本质都是一回事：平衡没了，就该重新选择了。'}
-            </p>
-            <p className="text-sm leading-relaxed text-[var(--as-gray-600)]">
-              {isEn
-                ? t('aboutPageData.services.storyP3')
-                : '我见过下午刚拿优秀员工奖、晚上就被裁的95后——不是她不够好，只是业务线被砍了。我见过在这家公司干了18年的老HR，亲手拟完自己的离职协议后，在车里坐了整整两个小时。我也见过被裁后反而松了一口气的中年人：他说"我早就想走了，只是一直没有勇气"。'}
-            </p>
-            <p className="text-sm leading-relaxed text-[var(--as-gray-600)]">
-              {isEn
-                ? t('aboutPageData.services.storyP4')
-                : '我能做的，不是在"冷酷"和"温情"之间做选择——因为这件事本身就充满矛盾的张力。我尽量做到的是：让离开的人有尊严，让留下的人不恐惧，让每一次平衡被打破时，双方都能体面转身。'}
-            </p>
-            <p className="as-serif mt-6 text-center text-base font-semibold text-[var(--as-primary-600)]">
-              「
-              {isEn
-                ? t('aboutPageData.services.storyQuote')
-                : '裁员是组织的新陈代谢，但每一个被代谢的人，都值得被看见。'}
-              」
-            </p>
-          </div>
-        </div>
-      </section>
-      <section id="clients" className="as-section-alt">
-        <div className="as-container">
-          <div className="mb-6 text-center">
-            <h2 className="as-serif text-3xl font-bold text-[var(--as-primary-700)]">
-              <span className="as-heading-line">
-                {isEn ? t('aboutPageData.services.sectionClients') : '服务过的企业'}
-              </span>
-            </h2>
-          </div>
-          {/* B 端数据条：只放组织项目的指标。
-              原先混排了「9.7/10 在行评分」「近千位职场个体」两个 C 端指标，
-              会让人误以为这是个人咨询的成果。C 端数据已移到上方「个人客户怎么说」区块。 */}
-          <div className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
-            {[0, 1, 2, 3].map(i => (
-              <div key={i} className="rounded-lg bg-white p-4 text-center shadow-sm">
-                <p className="as-serif text-2xl font-bold text-[var(--as-primary-600)]">
-                  {isEn
-                    ? t(`aboutPageData.services.stats.${i}.value`)
-                    : ['125+', '4 类', '7 大', '近 20 年'][i]}
-                </p>
-                <p className="mt-1 text-xs text-[var(--as-gray-500)]">
-                  {isEn
-                    ? t(`aboutPageData.services.stats.${i}.label`)
-                    : ['服务企业', '企业性质', '覆盖行业', 'HR 实战'][i]}
-                </p>
-              </div>
-            ))}
-          </div>
-          <div className="grid gap-4 sm:grid-cols-2">
-            {CLIENT_CATEGORIES.map((cat, ci) => (
-              <div
-                key={cat.label}
-                className="rounded-lg border border-[var(--as-gray-100)] bg-white p-5"
-              >
-                <div className="flex items-center justify-between">
-                  <h3 className="text-sm font-semibold text-[var(--as-primary-700)]">
-                    {isEn ? t(`aboutPageData.services.clientsCategories.${ci}`) : cat.label}
-                  </h3>
-                  <span className="text-lg font-bold text-[var(--as-primary-400)]">
-                    {cat.count}
-                  </span>
-                </div>
-                <p className="mt-2 text-sm text-[var(--as-gray-500)]">{cat.clients}</p>
-              </div>
-            ))}
-          </div>
-          <div className="mt-4 text-center text-xs text-[var(--as-gray-400)]">
-            {isEn
-              ? t('aboutPageData.services.clientsLabel')
-              : '覆盖行业：互联网电商 · 旅游OTA · 酒店 · 汽车制造 · 医疗器械 · 制药 · 半导体'}
-          </div>
-        </div>
-      </section>
       <section className="as-section">
         <div className="text-center">
           <p className="text-[var(--as-gray-500)]">

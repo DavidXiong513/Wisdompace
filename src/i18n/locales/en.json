@@ -457,10 +457,10 @@
       "navQuotes": "Memorable Quotes"
     },
     "services": {
-      "navCoaching": "Coaching Services",
-      "navConsulting": "Consulting Services",
-      "navWorkshop": "Workshops & Training",
-      "navProcess": "Service Process"
+      "navOrgProjects": "Organizational Projects",
+      "navClients": "Enterprise Clients",
+      "navStory": "Layoff Stories",
+      "navIndividual": "Individual Consulting"
     },
     "content": {
       "navAll": "All Works",
