@@ -424,43 +424,51 @@ export default function ServicesPage() {
       </section>
 
       {/* ── 客户评价（C 端专属）──
-          用暖棕深色另起一章，与上下浅色区块形成明暗节奏，读者一眼知道"换话题了"；
-          网格靠 1px 分隔线切分（父层 bg-white/15 + gap-px），不用卡片阴影，更克制。
+          设计说明：最初试过用暖棕深色块做"另起一章"，但与整站「米底 + 白卡 + 细边框」
+          的纸质书卷语言冲突，读者会看到一块贴上去的色块。
+          现在改回站点既有语言：
+          · 背景用比页面米白再暖一度的 primary-50，像夹在书页里的一张纸签，比上方 alt 区更亮
+            但不跳；上下各一条 1px 灰棕细线加重分隔，同时和下方叙事节拉开层次
+          · 白卡 + 细边框承接 C 端产品卡的视觉，但去掉 hover 抬升（点评不可点，不该有交互暗示）
+          · 唯一的重音留给那句可验证的事实，用站点强调色酒红点睛
           标题与副标题都点明「个人咨询」，与下方 B 端「服务过的企业」严格区分。 */}
-      <section id="voices" className="as-section bg-[var(--as-primary-800)]">
+      <section
+        id="voices"
+        className="as-section border-y border-[var(--as-gray-100)] bg-[var(--as-primary-50)]"
+      >
         <div className="as-container">
           <div className="mb-4 text-center">
-            <h2 className="as-serif text-3xl font-bold text-[var(--as-primary-100)]">
+            <h2 className="as-serif text-3xl font-bold text-[var(--as-primary-700)]">
               <span className="as-heading-line">
                 {jt('aboutPageData.services.voicesTitle', '个人客户怎么说')}
               </span>
             </h2>
-            <p className="mt-4 text-xs tracking-wide text-[var(--as-primary-300)]">
+            <p className="mt-4 text-xs tracking-wide text-[var(--as-gray-500)]">
               {jt('aboutPageData.services.voicesSub', '1 对 1 个人咨询 · 在行平台实名评价')}
             </p>
           </div>
 
           {/* 从 44 条留言里提炼出的、可被验证的事实，比任何形容词都有力 */}
-          <p className="as-serif mb-10 text-center text-base font-semibold text-[var(--as-primary-200)] sm:text-lg">
+          <p className="as-serif mb-9 text-center text-base font-semibold text-[var(--as-accent)] sm:text-lg">
             {jt('aboutPageData.services.voicesFact', '一小时的服务，通常聊成两小时')}
           </p>
 
-          <div className="grid gap-px overflow-hidden rounded-2xl bg-white/15 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {VOICES.map(v => (
               <article
                 key={`${v.date}-${v.who}`}
-                className="flex flex-col bg-[var(--as-primary-800)] p-6"
+                className="flex flex-col rounded-lg border border-[var(--as-gray-100)] bg-[var(--as-bg-card)] p-5 shadow-[var(--as-shadow-sm)]"
               >
                 <span
                   aria-hidden="true"
-                  className="as-serif text-4xl leading-none text-[var(--as-primary-400)]"
+                  className="as-serif text-4xl leading-none text-[var(--as-primary-200)]"
                 >
                   &ldquo;
                 </span>
-                <p className="as-serif mt-2 flex-1 text-[0.95rem] leading-relaxed text-[var(--as-primary-100)]">
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-[var(--as-gray-700)]">
                   {isEn ? v.textEn : v.text}
                 </p>
-                <div className="mt-5 flex items-center justify-between gap-3 text-xs text-[var(--as-primary-300)]">
+                <div className="mt-4 flex items-center justify-between gap-3 border-t border-[var(--as-gray-100)] pt-3 text-xs text-[var(--as-gray-500)]">
                   <span>{isEn ? v.whoEn : v.who}</span>
                   <span className="tabular-nums">{v.date}</span>
                 </div>
@@ -471,24 +479,24 @@ export default function ServicesPage() {
           <div className="mt-8 flex flex-col items-center justify-between gap-5 sm:flex-row">
             <div className="flex items-center gap-6 sm:gap-8">
               <div className="flex items-baseline gap-1.5">
-                <span className="as-serif text-2xl font-bold text-[var(--as-primary-100)]">
+                <span className="as-serif text-2xl font-bold text-[var(--as-primary-700)]">
                   9.7
                 </span>
-                <span className="text-sm text-[var(--as-primary-200)]">{isEn ? '/ 10' : '分'}</span>
+                <span className="text-sm text-[var(--as-gray-500)]">{isEn ? '/ 10' : '分'}</span>
               </div>
               <div className="flex items-baseline gap-1.5">
-                <span className="as-serif text-2xl font-bold text-[var(--as-primary-100)]">
+                <span className="as-serif text-2xl font-bold text-[var(--as-primary-700)]">
                   44
                 </span>
-                <span className="text-sm text-[var(--as-primary-200)]">
+                <span className="text-sm text-[var(--as-gray-500)]">
                   {isEn ? 'reviews' : '条评价'}
                 </span>
               </div>
               <div className="flex items-baseline gap-1.5">
-                <span className="as-serif text-2xl font-bold text-[var(--as-primary-100)]">
+                <span className="as-serif text-2xl font-bold text-[var(--as-primary-700)]">
                   56
                 </span>
-                <span className="text-sm text-[var(--as-primary-200)]">
+                <span className="text-sm text-[var(--as-gray-500)]">
                   {isEn ? 'sessions' : '次约聊'}
                 </span>
               </div>
@@ -498,7 +506,7 @@ export default function ServicesPage() {
               href={ZAIH_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="shrink-0 rounded-full border border-white/25 px-5 py-2 text-sm font-medium text-[var(--as-primary-100)] transition hover:border-white/50 hover:bg-white/10"
+              className="shrink-0 rounded-full border border-[var(--as-primary-300)] px-5 py-2 text-sm font-medium text-[var(--as-primary-700)] transition hover:border-[var(--as-primary-500)] hover:bg-[var(--as-primary-50)]"
             >
               {jt('aboutPageData.services.voicesLink', '查看全部 44 条评价 →')}
             </a>
