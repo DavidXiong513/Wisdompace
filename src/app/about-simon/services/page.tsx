@@ -141,19 +141,23 @@ const CLIENT_CATEGORIES = [
 ];
 
 /**
- * 客户评价 —— 全部来自「在行」平台的实名留言（2019–2025，共 44 条 / 9.7 分 / 56 次约聊）
+ * 客户评价 —— 全部来自「在行」平台的实名留言（2019–2026，共 44 条 / 9.7 分 / 56 次约聊）
+ *
+ * 注意：这里只放 C 端（1 对 1 个人咨询）的客户反馈。
+ * B 端企业项目的信任支撑在下方「服务过的企业」区块（客户名单 + 数量），两者刻意分开呈现，
+ * 避免读者把个人咨询的口碑误读成组织项目的交付能力。
  *
  * 呈现原则：
  * 1. 不展示原始昵称，改为身份化描述：既保护客户隐私，也避免「昵称不像真人」的观感
- * 2. 保留真实年月——跨 6 年仍在增加，时间跨度本身就是可信度
+ * 2. 保留真实年月——跨 7 年仍在增加，时间跨度本身就是可信度
  * 3. 每条只留「具体结果 + 一句感受」，砍掉客套
  * 4. 完整原文由页末外链回到在行：既是合规，也比自证更有力
  */
 const VOICES = [
   {
-    who: '2025 年新客户',
-    whoEn: 'New client, 2025',
-    date: '2025.08',
+    who: '2026 年新客户',
+    whoEn: 'New client, 2026',
+    date: '2026.08',
     text: '有专业工具辅助分析，最终给出可落地执行的办法和方案。',
     textEn: 'Professional tools supported the analysis, and I left with an actionable plan.',
   },
@@ -419,20 +423,26 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      {/* ── 客户评价：C 端区块的信任支撑 ──
+      {/* ── 客户评价（C 端专属）──
           用暖棕深色另起一章，与上下浅色区块形成明暗节奏，读者一眼知道"换话题了"；
-          网格靠 1px 分隔线切分（父层 bg-white/15 + gap-px），不用卡片阴影，更克制。 */}
+          网格靠 1px 分隔线切分（父层 bg-white/15 + gap-px），不用卡片阴影，更克制。
+          标题与副标题都点明「个人咨询」，与下方 B 端「服务过的企业」严格区分。 */}
       <section id="voices" className="as-section bg-[var(--as-primary-800)]">
         <div className="as-container">
-          <div className="mb-3 text-center">
+          <div className="mb-4 text-center">
             <h2 className="as-serif text-3xl font-bold text-[var(--as-primary-100)]">
-              <span className="as-heading-line">{isEn ? 'What Clients Say' : '客户怎么说'}</span>
+              <span className="as-heading-line">
+                {jt('aboutPageData.services.voicesTitle', '个人客户怎么说')}
+              </span>
             </h2>
+            <p className="mt-4 text-xs tracking-wide text-[var(--as-primary-300)]">
+              {jt('aboutPageData.services.voicesSub', '1 对 1 个人咨询 · 在行平台实名评价')}
+            </p>
           </div>
 
           {/* 从 44 条留言里提炼出的、可被验证的事实，比任何形容词都有力 */}
           <p className="as-serif mb-10 text-center text-base font-semibold text-[var(--as-primary-200)] sm:text-lg">
-            {isEn ? 'A one-hour session usually runs two.' : '一小时的服务，通常聊成两小时'}
+            {jt('aboutPageData.services.voicesFact', '一小时的服务，通常聊成两小时')}
           </p>
 
           <div className="grid gap-px overflow-hidden rounded-2xl bg-white/15 sm:grid-cols-2 lg:grid-cols-3">
@@ -490,7 +500,7 @@ export default function ServicesPage() {
               rel="noopener noreferrer"
               className="shrink-0 rounded-full border border-white/25 px-5 py-2 text-sm font-medium text-[var(--as-primary-100)] transition hover:border-white/50 hover:bg-white/10"
             >
-              {isEn ? 'View all 44 reviews (Chinese) →' : '查看全部 44 条评价 →'}
+              {jt('aboutPageData.services.voicesLink', '查看全部 44 条评价 →')}
             </a>
           </div>
         </div>
@@ -544,18 +554,21 @@ export default function ServicesPage() {
               </span>
             </h2>
           </div>
+          {/* B 端数据条：只放组织项目的指标。
+              原先混排了「9.7/10 在行评分」「近千位职场个体」两个 C 端指标，
+              会让人误以为这是个人咨询的成果。C 端数据已移到上方「个人客户怎么说」区块。 */}
           <div className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
             {[0, 1, 2, 3].map(i => (
               <div key={i} className="rounded-lg bg-white p-4 text-center shadow-sm">
                 <p className="as-serif text-2xl font-bold text-[var(--as-primary-600)]">
                   {isEn
                     ? t(`aboutPageData.services.stats.${i}.value`)
-                    : ['9.7/10', '125+', '近千位', '985×2'][i]}
+                    : ['125+', '4 类', '7 大', '近 20 年'][i]}
                 </p>
                 <p className="mt-1 text-xs text-[var(--as-gray-500)]">
                   {isEn
                     ? t(`aboutPageData.services.stats.${i}.label`)
-                    : ['在行评分', '服务企业', '职场个体', '教育背景'][i]}
+                    : ['服务企业', '企业性质', '覆盖行业', 'HR 实战'][i]}
                 </p>
               </div>
             ))}
