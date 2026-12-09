@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+﻿# -*- coding: utf-8 -*-
 """把 jobs_v7.json 注入模板，生成最终的 jobs_matrix.html
 
 之前这一步是手敲 Python 命令做的，每次改数据都要重敲一遍，容易漏字段。
@@ -15,7 +15,7 @@ sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))   # …/jobs/src
 JOB = os.path.dirname(HERE)                          # …/jobs
 TPL = os.path.join(HERE, 'template.html')
-DATA = os.path.join(JOB, 'data', 'jobs_v7.json')
+DATA = os.path.join(JOB, 'data', 'jobs_v8.json')
 OUT = os.path.join(JOB, 'jobs_matrix.html')
 
 # 与模板 F 映射严格对应：

@@ -425,8 +425,8 @@ export default function ServicesPage() {
           <div className="mx-auto max-w-[760px] rounded-2xl border border-[var(--as-gray-100)] bg-[var(--as-bg-card)] p-6 text-center shadow-md sm:p-8">
             <div className="flex flex-wrap justify-center gap-2">
               {(isEn
-                ? ['Pay: traceable to reports', 'AI & workload: modelled', 'Sample: 2,020 salaried + 96 gig']
-                : ['薪酬：逐条可回溯', 'AI 与强度：按门类推算', '样本：企业岗位 2020 ＋ 零工 96']
+                ? ['Pay: traceable to reports', 'AI: 849 roles coded', 'Sample: 2,020 salaried + 96 gig']
+                : ['薪酬：逐条可回溯', 'AI：849 个岗位名一岗一码', '样本：企业岗位 2020 ＋ 零工 96']
               ).map((chip) => (
                 <span
                   key={chip}

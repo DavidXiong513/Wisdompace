@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import Link from 'next/link';
 import { useTranslation } from 'react-i18next';
@@ -63,13 +63,14 @@ export default function JobMapPage() {
         <p className="mt-3 px-1 text-[11.5px] leading-relaxed text-[var(--as-gray-500)]">
           {isEn ? (
             <>
-              Pay is traceable to public salary reports; AI substitution risk and workload are modelled
-              by job category, not measured. This view covers salaried roles only — gig and freelance
+              Pay is traceable to public salary reports; AI substitution risk is coded job by job across 15 standard
+              activities (849 roles); workload is modelled by category. This view covers salaried roles only — gig and freelance
               work has its own switch inside the tool. The ¥500k median is not China’s average pay.
             </>
           ) : (
             <>
-              薪酬来自公开薪酬报告、逐条可回溯；AI 替代风险与工作强度按职业门类推算，非实测。这张图只含
+              薪酬来自公开薪酬报告、逐条可回溯；AI 替代风险按 15 类标准活动逐岗编码（849 个岗位名一岗一码），
+              工作强度为门类推算。这张图只含
               企业岗位，零工与自由职业在工具内另有视图——<b className="font-semibold text-[var(--as-gray-600)]">中位 50 万不是中国职场平均薪资</b>。
             </>
           )}
