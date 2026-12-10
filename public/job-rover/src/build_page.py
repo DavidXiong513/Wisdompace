@@ -55,6 +55,13 @@ def main():
     else:
         gig_json = 'null'
 
+    pub_path = os.path.join(JOB, 'data', 'acts_public_v1.json')
+    if os.path.exists(pub_path):
+        pub = json.load(open(pub_path, encoding='utf-8'))
+        pub_json = json.dumps(pub, ensure_ascii=False, separators=(',', ':'))
+    else:
+        pub_json = 'null'
+
     tpl = open(TPL, encoding='utf-8').read()
     if '/*__DATA__*/' not in tpl:
         raise SystemExit('模板里找不到 /*__DATA__*/ 占位符')
@@ -62,11 +69,16 @@ def main():
         raise SystemExit('模板里找不到 /*__GIG__*/ 占位符')
     html = tpl.replace('/*__DATA__*/', 'const data=' + payload + ';')
     html = html.replace('/*__GIG__*/', 'data.gig=' + gig_json + ';')
+    if '/*__PUB__*/' not in tpl:
+        raise SystemExit('模板里找不到 /*__PUB__*/ 占位符')
+    html = html.replace('/*__PUB__*/', 'data.pub=' + pub_json + ';')
     open(OUT, 'w', encoding='utf-8').write(html)
 
     print(f'岗位 {len(rows)} 条｜字段 {len(COLS)} 列｜payload {len(payload.encode("utf-8"))/1024:.1f} KB')
     if gig_json != 'null':
         print(f"零工 {len(gig.get('gigs', []))} 条（有来源 {gig['meta'].get('sourced', 0)} / 行业均值 {gig['meta'].get('anchored', 0)} / 待补 {gig['meta'].get('pending', 0)}）")
+    if pub_json != 'null':
+        print(f"体制内 {len(pub.get('jobs', []))} 条试点，未合并进主数据集")
     print(f'输出 {OUT}（{len(html.encode("utf-8"))/1024:.0f} KB，自包含单文件）')
 
 
