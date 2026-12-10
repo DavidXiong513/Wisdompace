@@ -183,7 +183,7 @@ body.gig #pubView,body.pub #gigView{display:none}
   <div class="seg" id="segView">
     <button data-v="emp" class="on">企业岗位 · 2020 条</button>
     <button data-v="gig">零工 · 自由职业 · 96</button>
-    <button data-v="pub">体制内 · 30</button>
+    <button data-v="pub">体制内 · 43</button>
   </div>
 </header>
 
@@ -248,6 +248,7 @@ body.gig #pubView,body.pub #gigView{display:none}
       <div class="giglegend">
         <span><i style="background:#8a6d3b"></i>公务员序列</span>
         <span><i style="background:#3f7d78"></i>事业单位序列</span>
+        <span><i style="background:#9c6b6b"></i>村级岗位（补贴制，不随地区档变）</span>
         <span>条长＝AI 替代风险（0–100）　右侧＝税前现金年薪</span>
       </div>
       <div class="gignote" id="pubnote"></div>
@@ -904,8 +905,9 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
     const el=document.getElementById('pubplot'); if(!el||!PUB||!pubKey) return;
     const k=PUB.meta.region_factor[pubKey];
     el.innerHTML=PUB.jobs.map(j=>{
-      const col=j.seq==='公务员'?'#8a6d3b':'#3f7d78';
-      const pay=(j.salary*k).toFixed(0), net=(j.salary_net*k).toFixed(0);
+      const col=j.seq==='公务员'?'#8a6d3b':(j.seq==='村级'?'#9c6b6b':'#3f7d78');
+      const pay=(j.fixed?j.salary:j.salary*k).toFixed(1).replace('.0','');
+      const net=(j.fixed?j.salary_net:j.salary_net*k).toFixed(1).replace('.0','');
       return '<div class="pubrow" title="'+j.norm+'｜'+j.seq+'｜线上 '+j.online_pct+'% × SOP '+j.sop_pct
         +'%｜到手 '+net+' 万"><span class="nm">'+j.norm+'</span>'
         +'<span class="track"><i style="width:'+Math.max(1.5,j.ai)+'%;background:'+col+'"></i></span>'
@@ -926,7 +928,9 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
     const n=document.getElementById('pubnote');
     if(n) n.innerHTML='<b>口径</b>：一线城市税前年度总现金（含个人五险一金与个税），到手 = 税前 × 0.705。'
       +'地区档只改薪酬，不改风险分。<br><b>误差约 ±20%</b>：基本工资取自全国统一标准表（可核），'
-      +'津补贴与绩效取区间中位，地区差异可达 2–2.5 倍。<br><b>地区档</b>：京沪深＝京沪深市区；江浙粤＝苏州/南京/杭州/宁波/广州/佛山/东莞/珠海等；省会＝普通省会；三四线＝地级市及以下。<br>这 30 条'
+      +'津补贴与绩效取区间中位，地区差异可达 2–2.5 倍。<br><b>地区档</b>：京沪深＝京沪深市区；江浙粤＝苏州/南京/杭州/宁波/广州/佛山/东莞/珠海等；省会＝普通省会；三四线＝地级市及以下。'
+      +'<br><b>村级岗位</b>（村支书、村两委、网格员）按补贴制发放，显示本地区实际值，不乘地区系数；'
+      +'依据晋黔甘等省公开的村级报酬标准（主干不低于农村居民人均可支配收入 2.5–3 倍，且有 3.6–5 万的下限）。<br>这 43 条'
       +'<b>不与上面 2020 条企业岗位混算</b>——体制内按职级分岗、企业按职能分岗，两种分类逻辑不能并列。';
   }
   initPub();

@@ -2,7 +2,7 @@
  "meta": {
   "version": "public_v1",
   "generated": "2026-12-10",
-  "total": 30,
+  "total": 43,
   "salary_basis": "一线城市 税前年度总现金（含个人五险一金与个税，不含单位缴纳部分）",
   "salary_formula": "基本工资（岗位/职务+薪级/级别，全国统一表）+ 津补贴（地区差）+ 绩效（单位差）",
   "salary_to_net": "到手 = 税前 × 0.705（个人社保 14.5% + 公积金 12% + 个税约 3%）",
@@ -14,7 +14,7 @@
   },
   "salary_confidence": "基本工资可核；津补贴与绩效取区间中位，整体误差约 ±20%",
   "ai_basis": "同一套活动字典（15 类活动）",
-  "ai_median": 30,
+  "ai_median": 28,
   "ai_range": [
    2,
    75
@@ -26,6 +26,7 @@
    "norm": "图书馆员／档案馆员",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 15,
    "salary_net": 10.6,
    "salary_region": {
@@ -60,6 +61,7 @@
    "norm": "税务征管岗",
    "cat": "体制内",
    "seq": "公务员",
+   "fixed": false,
    "salary": 22,
    "salary_net": 15.5,
    "salary_region": {
@@ -95,9 +97,80 @@
    ]
   },
   {
+   "norm": "村文书／村会计",
+   "cat": "体制内",
+   "seq": "村级",
+   "fixed": true,
+   "salary": 3.6,
+   "salary_net": 3.3,
+   "salary_region": {
+    "京沪深": 3.6,
+    "江浙粤": 3.1,
+    "省会": 2.4,
+    "三四线": 1.7
+   },
+   "online_pct": 80,
+   "sop_pct": 75,
+   "ai": 60,
+   "acts": [
+    [
+     "录入",
+     4
+    ],
+    [
+     "核算",
+     2
+    ],
+    [
+     "撰写",
+     2
+    ],
+    [
+     "现场",
+     1
+    ],
+    [
+     "沟通协调",
+     1
+    ]
+   ]
+  },
+  {
+   "norm": "社区网格员",
+   "cat": "体制内",
+   "seq": "村级",
+   "fixed": true,
+   "salary": 4.5,
+   "salary_net": 4.1,
+   "salary_region": {
+    "京沪深": 4.5,
+    "江浙粤": 3.8,
+    "省会": 3.1,
+    "三四线": 2.1
+   },
+   "online_pct": 50,
+   "sop_pct": 100,
+   "ai": 50,
+   "acts": [
+    [
+     "录入",
+     5
+    ],
+    [
+     "现场",
+     3
+    ],
+    [
+     "沟通协调",
+     2
+    ]
+   ]
+  },
+  {
    "norm": "一级科员",
    "cat": "体制内",
    "seq": "公务员",
+   "fixed": false,
    "salary": 21,
    "salary_net": 14.8,
    "salary_region": {
@@ -136,6 +209,7 @@
    "norm": "事业单位管理岗（九级职员）",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 16,
    "salary_net": 11.3,
    "salary_region": {
@@ -174,6 +248,7 @@
    "norm": "法官",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 34,
    "salary_net": 23.9,
    "salary_region": {
@@ -208,6 +283,7 @@
    "norm": "检察官",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 32,
    "salary_net": 22.5,
    "salary_region": {
@@ -242,6 +318,7 @@
    "norm": "四级主任科员（副科级）",
    "cat": "体制内",
    "seq": "公务员",
+   "fixed": false,
    "salary": 24,
    "salary_net": 16.9,
    "salary_region": {
@@ -280,6 +357,7 @@
    "norm": "文化馆／博物馆馆员",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 14,
    "salary_net": 9.9,
    "salary_region": {
@@ -318,6 +396,7 @@
    "norm": "二级主任科员（正科级）",
    "cat": "体制内",
    "seq": "公务员",
+   "fixed": false,
    "salary": 28,
    "salary_net": 19.7,
    "salary_region": {
@@ -360,6 +439,7 @@
    "norm": "行政执法岗（市场监管／城管）",
    "cat": "体制内",
    "seq": "公务员",
+   "fixed": false,
    "salary": 19,
    "salary_net": 13.4,
    "salary_region": {
@@ -398,6 +478,7 @@
    "norm": "高校讲师",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 27,
    "salary_net": 19.0,
    "salary_region": {
@@ -432,6 +513,7 @@
    "norm": "党校教员",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 24,
    "salary_net": 16.9,
    "salary_region": {
@@ -470,6 +552,7 @@
    "norm": "社区工作者（社工）",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 10,
    "salary_net": 7.0,
    "salary_region": {
@@ -501,9 +584,49 @@
    ]
   },
   {
+   "norm": "乡镇文化站员",
+   "cat": "体制内",
+   "seq": "事业单位",
+   "fixed": false,
+   "salary": 11,
+   "salary_net": 7.7,
+   "salary_region": {
+    "京沪深": 11.0,
+    "江浙粤": 9.3,
+    "省会": 7.5,
+    "三四线": 5.2
+   },
+   "online_pct": 50,
+   "sop_pct": 65,
+   "ai": 32,
+   "acts": [
+    [
+     "演示",
+     2
+    ],
+    [
+     "现场",
+     3
+    ],
+    [
+     "沟通协调",
+     2
+    ],
+    [
+     "录入",
+     2
+    ],
+    [
+     "撰写",
+     1
+    ]
+   ]
+  },
+  {
    "norm": "高校副教授",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 34,
    "salary_net": 23.9,
    "salary_region": {
@@ -542,6 +665,7 @@
    "norm": "主治医师",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 30,
    "salary_net": 21.1,
    "salary_region": {
@@ -573,9 +697,84 @@
    ]
   },
   {
+   "norm": "乡镇一级科员",
+   "cat": "体制内",
+   "seq": "公务员",
+   "fixed": false,
+   "salary": 16,
+   "salary_net": 11.3,
+   "salary_region": {
+    "京沪深": 16.0,
+    "江浙粤": 13.6,
+    "省会": 10.9,
+    "三四线": 7.5
+   },
+   "online_pct": 60,
+   "sop_pct": 50,
+   "ai": 30,
+   "acts": [
+    [
+     "撰写",
+     4
+    ],
+    [
+     "系统操作",
+     2
+    ],
+    [
+     "现场",
+     2
+    ],
+    [
+     "沟通协调",
+     1
+    ],
+    [
+     "会议",
+     1
+    ]
+   ]
+  },
+  {
+   "norm": "乡镇卫生院医师",
+   "cat": "体制内",
+   "seq": "事业单位",
+   "fixed": false,
+   "salary": 17,
+   "salary_net": 12.0,
+   "salary_region": {
+    "京沪深": 17.0,
+    "江浙粤": 14.4,
+    "省会": 11.6,
+    "三四线": 8.0
+   },
+   "online_pct": 30,
+   "sop_pct": 100,
+   "ai": 30,
+   "acts": [
+    [
+     "现场",
+     4
+    ],
+    [
+     "录入",
+     3
+    ],
+    [
+     "判断决策",
+     2
+    ],
+    [
+     "沟通协调",
+     1
+    ]
+   ]
+  },
+  {
    "norm": "科研院所研究员",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 36,
    "salary_net": 25.4,
    "salary_region": {
@@ -607,9 +806,49 @@
    ]
   },
   {
+   "norm": "选调生（驻村锻炼）",
+   "cat": "体制内",
+   "seq": "公务员",
+   "fixed": false,
+   "salary": 21,
+   "salary_net": 14.8,
+   "salary_region": {
+    "京沪深": 21.0,
+    "江浙粤": 17.8,
+    "省会": 14.3,
+    "三四线": 9.9
+   },
+   "online_pct": 50,
+   "sop_pct": 55,
+   "ai": 28,
+   "acts": [
+    [
+     "撰写",
+     3
+    ],
+    [
+     "录入",
+     2
+    ],
+    [
+     "现场",
+     2
+    ],
+    [
+     "沟通协调",
+     2
+    ],
+    [
+     "会议",
+     1
+    ]
+   ]
+  },
+  {
    "norm": "中小学二级教师",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 17,
    "salary_net": 12.0,
    "salary_region": {
@@ -648,6 +887,7 @@
    "norm": "中小学一级教师",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 21,
    "salary_net": 14.8,
    "salary_region": {
@@ -686,6 +926,7 @@
    "norm": "公安民警",
    "cat": "体制内",
    "seq": "公务员",
+   "fixed": false,
    "salary": 26,
    "salary_net": 18.3,
    "salary_region": {
@@ -717,9 +958,88 @@
    ]
   },
   {
+   "norm": "乡镇副科级",
+   "cat": "体制内",
+   "seq": "公务员",
+   "fixed": false,
+   "salary": 20,
+   "salary_net": 14.1,
+   "salary_region": {
+    "京沪深": 20.0,
+    "江浙粤": 17.0,
+    "省会": 13.6,
+    "三四线": 9.4
+   },
+   "online_pct": 40,
+   "sop_pct": 62,
+   "ai": 25,
+   "acts": [
+    [
+     "撰写",
+     2
+    ],
+    [
+     "系统操作",
+     2
+    ],
+    [
+     "现场",
+     2
+    ],
+    [
+     "会议",
+     2
+    ],
+    [
+     "沟通协调",
+     1
+    ],
+    [
+     "判断决策",
+     1
+    ]
+   ]
+  },
+  {
+   "norm": "村两委委员",
+   "cat": "体制内",
+   "seq": "村级",
+   "fixed": true,
+   "salary": 3,
+   "salary_net": 2.8,
+   "salary_region": {
+    "京沪深": 3.0,
+    "江浙粤": 2.5,
+    "省会": 2.0,
+    "三四线": 1.4
+   },
+   "online_pct": 40,
+   "sop_pct": 62,
+   "ai": 25,
+   "acts": [
+    [
+     "现场",
+     3
+    ],
+    [
+     "沟通协调",
+     3
+    ],
+    [
+     "录入",
+     2
+    ],
+    [
+     "撰写",
+     2
+    ]
+   ]
+  },
+  {
    "norm": "高校辅导员",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 18,
    "salary_net": 12.7,
    "salary_region": {
@@ -758,6 +1078,7 @@
    "norm": "正高级教师",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 36,
    "salary_net": 25.4,
    "salary_region": {
@@ -796,6 +1117,7 @@
    "norm": "教研员",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 24,
    "salary_net": 16.9,
    "salary_region": {
@@ -834,6 +1156,7 @@
    "norm": "副主任医师",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 38,
    "salary_net": 26.8,
    "salary_region": {
@@ -872,6 +1195,7 @@
    "norm": "副处级",
    "cat": "体制内",
    "seq": "公务员",
+   "fixed": false,
    "salary": 36,
    "salary_net": 25.4,
    "salary_region": {
@@ -910,6 +1234,7 @@
    "norm": "正处级",
    "cat": "体制内",
    "seq": "公务员",
+   "fixed": false,
    "salary": 44,
    "salary_net": 31.0,
    "salary_region": {
@@ -948,6 +1273,7 @@
    "norm": "高校教授",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 44,
    "salary_net": 31.0,
    "salary_region": {
@@ -986,6 +1312,7 @@
    "norm": "中小学高级教师",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 27,
    "salary_net": 19.0,
    "salary_region": {
@@ -1025,9 +1352,53 @@
    ]
   },
   {
+   "norm": "乡镇正科级",
+   "cat": "体制内",
+   "seq": "公务员",
+   "fixed": false,
+   "salary": 25,
+   "salary_net": 17.6,
+   "salary_region": {
+    "京沪深": 25.0,
+    "江浙粤": 21.2,
+    "省会": 17.0,
+    "三四线": 11.8
+   },
+   "online_pct": 30,
+   "sop_pct": 58,
+   "ai": 18,
+   "acts": [
+    [
+     "判断决策",
+     2
+    ],
+    [
+     "会议",
+     2
+    ],
+    [
+     "沟通协调",
+     2
+    ],
+    [
+     "审核",
+     2
+    ],
+    [
+     "撰写",
+     1
+    ],
+    [
+     "现场",
+     1
+    ]
+   ]
+  },
+  {
    "norm": "厅局级副职",
    "cat": "体制内",
    "seq": "公务员",
+   "fixed": false,
    "salary": 57,
    "salary_net": 40.1,
    "salary_region": {
@@ -1063,9 +1434,80 @@
    ]
   },
   {
+   "norm": "乡镇农技推广员",
+   "cat": "体制内",
+   "seq": "事业单位",
+   "fixed": false,
+   "salary": 14,
+   "salary_net": 9.9,
+   "salary_region": {
+    "京沪深": 14.0,
+    "江浙粤": 11.9,
+    "省会": 9.5,
+    "三四线": 6.6
+   },
+   "online_pct": 40,
+   "sop_pct": 25,
+   "ai": 10,
+   "acts": [
+    [
+     "现场",
+     4
+    ],
+    [
+     "撰写",
+     2
+    ],
+    [
+     "分析",
+     2
+    ],
+    [
+     "沟通协调",
+     2
+    ]
+   ]
+  },
+  {
+   "norm": "村党支部书记（一肩挑）",
+   "cat": "体制内",
+   "seq": "村级",
+   "fixed": true,
+   "salary": 6,
+   "salary_net": 5.5,
+   "salary_region": {
+    "京沪深": 6.0,
+    "江浙粤": 5.1,
+    "省会": 4.1,
+    "三四线": 2.8
+   },
+   "online_pct": 10,
+   "sop_pct": 100,
+   "ai": 10,
+   "acts": [
+    [
+     "现场",
+     4
+    ],
+    [
+     "沟通协调",
+     3
+    ],
+    [
+     "判断决策",
+     2
+    ],
+    [
+     "录入",
+     1
+    ]
+   ]
+  },
+  {
    "norm": "厅局级正职",
    "cat": "体制内",
    "seq": "公务员",
+   "fixed": false,
    "salary": 71,
    "salary_net": 50.0,
    "salary_region": {
@@ -1100,6 +1542,7 @@
    "norm": "主任医师",
    "cat": "体制内",
    "seq": "事业单位",
+   "fixed": false,
    "salary": 52,
    "salary_net": 36.6,
    "salary_region": {
@@ -1130,6 +1573,80 @@
     ],
     [
      "沟通协调",
+     1
+    ]
+   ]
+  },
+  {
+   "norm": "驻村干部／第一书记",
+   "cat": "体制内",
+   "seq": "公务员",
+   "fixed": false,
+   "salary": 21,
+   "salary_net": 14.8,
+   "salary_region": {
+    "京沪深": 21.0,
+    "江浙粤": 17.8,
+    "省会": 14.3,
+    "三四线": 9.9
+   },
+   "online_pct": 10,
+   "sop_pct": 25,
+   "ai": 2,
+   "acts": [
+    [
+     "判断决策",
+     2
+    ],
+    [
+     "会议",
+     2
+    ],
+    [
+     "沟通协调",
+     3
+    ],
+    [
+     "现场",
+     2
+    ],
+    [
+     "撰写",
+     1
+    ]
+   ]
+  },
+  {
+   "norm": "村委会主任（非一肩挑）",
+   "cat": "体制内",
+   "seq": "村级",
+   "fixed": true,
+   "salary": 4.5,
+   "salary_net": 4.1,
+   "salary_region": {
+    "京沪深": 4.5,
+    "江浙粤": 3.8,
+    "省会": 3.1,
+    "三四线": 2.1
+   },
+   "online_pct": 10,
+   "sop_pct": 25,
+   "ai": 2,
+   "acts": [
+    [
+     "现场",
+     4
+    ],
+    [
+     "沟通协调",
+     3
+    ],
+    [
+     "判断决策",
+     2
+    ],
+    [
+     "撰写",
      1
     ]
    ]
