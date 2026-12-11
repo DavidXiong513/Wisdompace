@@ -31,7 +31,7 @@
   "ai_median": 25,
   "ai_range": [
    2,
-   82
+   87
   ],
   "scored": 2020
  },
@@ -947,7 +947,7 @@
    "salary": 45.0,
    "sal_lo": 35.0,
    "sal_hi": 55.0,
-   "ai": 55,
+   "ai": 61,
    "busy": 80,
    "src": "co",
    "hourly": 163.0,
@@ -959,7 +959,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 70,
-   "sop_pct": 79
+   "sop_pct": 87
   },
   {
    "name": "质量稽查/控制经理",
@@ -972,7 +972,7 @@
    "salary": 30.0,
    "sal_lo": 20.0,
    "sal_hi": 40.0,
-   "ai": 55,
+   "ai": 61,
    "busy": 80,
    "src": "co",
    "hourly": 108.7,
@@ -984,7 +984,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 70,
-   "sop_pct": 79
+   "sop_pct": 87
   },
   {
    "name": "工厂经理/厂长",
@@ -1297,7 +1297,7 @@
    "salary": 80.0,
    "sal_lo": 60.0,
    "sal_hi": 120.0,
-   "ai": 62,
+   "ai": 67,
    "busy": 80,
    "src": "co",
    "hourly": 289.9,
@@ -1309,7 +1309,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 70,
-   "sop_pct": 89
+   "sop_pct": 96
   },
   {
    "name": "质检经理",
@@ -1322,7 +1322,7 @@
    "salary": 60.0,
    "sal_lo": 48.0,
    "sal_hi": 95.0,
-   "ai": 62,
+   "ai": 67,
    "busy": 80,
    "src": "co",
    "hourly": 217.4,
@@ -1334,7 +1334,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 70,
-   "sop_pct": 89
+   "sop_pct": 96
   },
   {
    "name": "验证经理",
@@ -2747,7 +2747,7 @@
    "salary": 55.0,
    "sal_lo": 40.0,
    "sal_hi": 75.0,
-   "ai": 40,
+   "ai": 34,
    "busy": 80,
    "src": "co",
    "hourly": 199.3,
@@ -2759,7 +2759,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 70,
-   "sop_pct": 57
+   "sop_pct": 49
   },
   {
    "name": "合规总监",
@@ -2772,7 +2772,7 @@
    "salary": 35.0,
    "sal_lo": 29.0,
    "sal_hi": 42.0,
-   "ai": 40,
+   "ai": 34,
    "busy": 80,
    "src": "co",
    "hourly": 126.8,
@@ -2784,7 +2784,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 70,
-   "sop_pct": 57
+   "sop_pct": 49
   },
   {
    "name": "总经理",
@@ -4097,7 +4097,7 @@
    "salary": 120.0,
    "sal_lo": 85.0,
    "sal_hi": 150.0,
-   "ai": 40,
+   "ai": 34,
    "busy": 80,
    "src": "co",
    "hourly": 434.8,
@@ -4109,7 +4109,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 70,
-   "sop_pct": 57
+   "sop_pct": 49
   },
   {
    "name": "合规总监",
@@ -4122,7 +4122,7 @@
    "salary": 62.0,
    "sal_lo": 53.0,
    "sal_hi": 70.0,
-   "ai": 40,
+   "ai": 34,
    "busy": 80,
    "src": "co",
    "hourly": 224.6,
@@ -4134,7 +4134,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 70,
-   "sop_pct": 57
+   "sop_pct": 49
   },
   {
    "name": "合规经理",
@@ -4147,7 +4147,7 @@
    "salary": 58.0,
    "sal_lo": 38.0,
    "sal_hi": 80.0,
-   "ai": 48,
+   "ai": 38,
    "busy": 80,
    "src": "co",
    "hourly": 210.1,
@@ -4159,7 +4159,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 80,
-   "sop_pct": 59
+   "sop_pct": 48
   },
   {
    "name": "合规经理",
@@ -4172,7 +4172,7 @@
    "salary": 30.0,
    "sal_lo": 25.0,
    "sal_hi": 40.0,
-   "ai": 48,
+   "ai": 38,
    "busy": 80,
    "src": "co",
    "hourly": 108.7,
@@ -4184,7 +4184,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 80,
-   "sop_pct": 59
+   "sop_pct": 48
   },
   {
    "name": "首席执行官",
@@ -5697,7 +5697,7 @@
    "salary": 39.0,
    "sal_lo": 26.0,
    "sal_hi": 46.0,
-   "ai": 62,
+   "ai": 67,
    "busy": 80,
    "src": "co",
    "hourly": 141.3,
@@ -5709,7 +5709,7 @@
    "quad": "高薪且稳",
    "ai_old": 1,
    "online_pct": 70,
-   "sop_pct": 89
+   "sop_pct": 96
   },
   {
    "name": "检验科主任",
@@ -5722,7 +5722,7 @@
    "salary": 25.0,
    "sal_lo": 16.0,
    "sal_hi": 38.0,
-   "ai": 62,
+   "ai": 67,
    "busy": 80,
    "src": "co",
    "hourly": 90.6,
@@ -5734,7 +5734,7 @@
    "quad": "高薪且稳",
    "ai_old": 1,
    "online_pct": 70,
-   "sop_pct": 89
+   "sop_pct": 96
   },
   {
    "name": "影像科主任",
@@ -5747,7 +5747,7 @@
    "salary": 34.0,
    "sal_lo": 24.0,
    "sal_hi": 45.0,
-   "ai": 60,
+   "ai": 48,
    "busy": 80,
    "src": "co",
    "hourly": 123.2,
@@ -5759,7 +5759,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 70,
-   "sop_pct": 86
+   "sop_pct": 69
   },
   {
    "name": "影像科主任",
@@ -5772,7 +5772,7 @@
    "salary": 23.0,
    "sal_lo": 15.0,
    "sal_hi": 36.0,
-   "ai": 60,
+   "ai": 48,
    "busy": 80,
    "src": "co",
    "hourly": 83.3,
@@ -5784,7 +5784,7 @@
    "quad": "暂时稳",
    "ai_old": 2,
    "online_pct": 70,
-   "sop_pct": 86
+   "sop_pct": 69
   },
   {
    "name": "病理科主任",
@@ -5797,7 +5797,7 @@
    "salary": 35.0,
    "sal_lo": 20.0,
    "sal_hi": 45.0,
-   "ai": 56,
+   "ai": 42,
    "busy": 80,
    "src": "co",
    "hourly": 126.8,
@@ -5809,7 +5809,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 67,
-   "sop_pct": 83
+   "sop_pct": 63
   },
   {
    "name": "病理科主任",
@@ -5822,7 +5822,7 @@
    "salary": 25.0,
    "sal_lo": 15.0,
    "sal_hi": 38.0,
-   "ai": 56,
+   "ai": 42,
    "busy": 80,
    "src": "co",
    "hourly": 90.6,
@@ -5834,7 +5834,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 67,
-   "sop_pct": 83
+   "sop_pct": 63
   },
   {
    "name": "医务科主任",
@@ -5947,7 +5947,7 @@
    "salary": 45.0,
    "sal_lo": 30.0,
    "sal_hi": 60.0,
-   "ai": 82,
+   "ai": 87,
    "busy": 80,
    "src": "co",
    "hourly": 163.0,
@@ -5959,7 +5959,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 90,
-   "sop_pct": 92
+   "sop_pct": 97
   },
   {
    "name": "病案主任",
@@ -5972,7 +5972,7 @@
    "salary": 35.0,
    "sal_lo": 25.0,
    "sal_hi": 45.0,
-   "ai": 82,
+   "ai": 87,
    "busy": 80,
    "src": "co",
    "hourly": 126.8,
@@ -5984,7 +5984,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 90,
-   "sop_pct": 92
+   "sop_pct": 97
   },
   {
    "name": "医保主任",
@@ -5997,7 +5997,7 @@
    "salary": 45.0,
    "sal_lo": 30.0,
    "sal_hi": 60.0,
-   "ai": 80,
+   "ai": 86,
    "busy": 80,
    "src": "co",
    "hourly": 163.0,
@@ -6009,7 +6009,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 90,
-   "sop_pct": 89
+   "sop_pct": 96
   },
   {
    "name": "医保主任",
@@ -6022,7 +6022,7 @@
    "salary": 35.0,
    "sal_lo": 25.0,
    "sal_hi": 45.0,
-   "ai": 80,
+   "ai": 86,
    "busy": 80,
    "src": "co",
    "hourly": 126.8,
@@ -6034,7 +6034,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 90,
-   "sop_pct": 89
+   "sop_pct": 96
   },
   {
    "name": "质控主任",
@@ -7347,7 +7347,7 @@
    "salary": 80.0,
    "sal_lo": 60.0,
    "sal_hi": 150.0,
-   "ai": 30,
+   "ai": 21,
    "busy": 86,
    "src": "co",
    "hourly": 282.5,
@@ -7359,7 +7359,7 @@
    "quad": "高薪高危",
    "ai_old": 57,
    "online_pct": 60,
-   "sop_pct": 50
+   "sop_pct": 35
   },
   {
    "name": "保荐代表人",
@@ -7372,7 +7372,7 @@
    "salary": 60.0,
    "sal_lo": 50.0,
    "sal_hi": 80.0,
-   "ai": 30,
+   "ai": 21,
    "busy": 86,
    "src": "co",
    "hourly": 211.9,
@@ -7384,7 +7384,7 @@
    "quad": "高薪高危",
    "ai_old": 57,
    "online_pct": 60,
-   "sop_pct": 50
+   "sop_pct": 35
   },
   {
    "name": "投行项目负责人",
@@ -7397,7 +7397,7 @@
    "salary": 60.0,
    "sal_lo": 30.0,
    "sal_hi": 100.0,
-   "ai": 30,
+   "ai": 21,
    "busy": 94,
    "src": "co",
    "hourly": 204.9,
@@ -7409,7 +7409,7 @@
    "quad": "高薪且稳",
    "ai_old": 48,
    "online_pct": 60,
-   "sop_pct": 50
+   "sop_pct": 35
   },
   {
    "name": "投行项目负责人",
@@ -7422,7 +7422,7 @@
    "salary": 40.0,
    "sal_lo": 25.0,
    "sal_hi": 60.0,
-   "ai": 30,
+   "ai": 21,
    "busy": 94,
    "src": "co",
    "hourly": 136.6,
@@ -7434,7 +7434,7 @@
    "quad": "高薪且稳",
    "ai_old": 48,
    "online_pct": 60,
-   "sop_pct": 50
+   "sop_pct": 35
   },
   {
    "name": "债权/股权团队负责人",
@@ -7497,7 +7497,7 @@
    "salary": 50.0,
    "sal_lo": 30.0,
    "sal_hi": 60.0,
-   "ai": 40,
+   "ai": 28,
    "busy": 86,
    "src": "co",
    "hourly": 176.6,
@@ -7509,7 +7509,7 @@
    "quad": "高薪高危",
    "ai_old": 57,
    "online_pct": 80,
-   "sop_pct": 50
+   "sop_pct": 35
   },
   {
    "name": "投行质控（债）",
@@ -7522,7 +7522,7 @@
    "salary": 35.0,
    "sal_lo": 20.0,
    "sal_hi": 42.0,
-   "ai": 40,
+   "ai": 28,
    "busy": 86,
    "src": "co",
    "hourly": 123.6,
@@ -7534,7 +7534,7 @@
    "quad": "高薪高危",
    "ai_old": 57,
    "online_pct": 80,
-   "sop_pct": 50
+   "sop_pct": 35
   },
   {
    "name": "基金经理",
@@ -7947,7 +7947,7 @@
    "salary": 35.0,
    "sal_lo": 20.0,
    "sal_hi": 47.0,
-   "ai": 58,
+   "ai": 48,
    "busy": 86,
    "src": "co",
    "hourly": 123.6,
@@ -7959,7 +7959,7 @@
    "quad": "高薪高危",
    "ai_old": 57,
    "online_pct": 80,
-   "sop_pct": 72
+   "sop_pct": 61
   },
   {
    "name": "风险管理岗",
@@ -7972,7 +7972,7 @@
    "salary": 27.0,
    "sal_lo": 13.0,
    "sal_hi": 35.0,
-   "ai": 58,
+   "ai": 48,
    "busy": 86,
    "src": "co",
    "hourly": 95.3,
@@ -7984,7 +7984,7 @@
    "quad": "高薪高危",
    "ai_old": 57,
    "online_pct": 80,
-   "sop_pct": 72
+   "sop_pct": 61
   },
   {
    "name": "法务总监",
@@ -7997,7 +7997,7 @@
    "salary": 60.0,
    "sal_lo": 1.0,
    "sal_hi": 95.0,
-   "ai": 42,
+   "ai": 34,
    "busy": 94,
    "src": "co",
    "hourly": 204.9,
@@ -8009,7 +8009,7 @@
    "quad": "高薪且稳",
    "ai_old": 48,
    "online_pct": 70,
-   "sop_pct": 61
+   "sop_pct": 48
   },
   {
    "name": "法务总监",
@@ -8022,7 +8022,7 @@
    "salary": 44.1,
    "sal_lo": 120.0,
    "sal_hi": 63.0,
-   "ai": 42,
+   "ai": 34,
    "busy": 94,
    "src": "co",
    "hourly": 150.6,
@@ -8034,7 +8034,7 @@
    "quad": "高薪且稳",
    "ai_old": 48,
    "online_pct": 70,
-   "sop_pct": 61
+   "sop_pct": 48
   },
   {
    "name": "法务经理",
@@ -8047,7 +8047,7 @@
    "salary": 45.0,
    "sal_lo": 30.0,
    "sal_hi": 54.0,
-   "ai": 42,
+   "ai": 34,
    "busy": 94,
    "src": "co",
    "hourly": 153.7,
@@ -8059,7 +8059,7 @@
    "quad": "高薪且稳",
    "ai_old": 48,
    "online_pct": 70,
-   "sop_pct": 61
+   "sop_pct": 48
   },
   {
    "name": "法务经理",
@@ -8072,7 +8072,7 @@
    "salary": 40.0,
    "sal_lo": 30.0,
    "sal_hi": 50.0,
-   "ai": 42,
+   "ai": 34,
    "busy": 94,
    "src": "co",
    "hourly": 136.6,
@@ -8084,7 +8084,7 @@
    "quad": "高薪且稳",
    "ai_old": 48,
    "online_pct": 70,
-   "sop_pct": 61
+   "sop_pct": 48
   },
   {
    "name": "法务岗",
@@ -8097,7 +8097,7 @@
    "salary": 30.0,
    "sal_lo": 15.0,
    "sal_hi": 40.0,
-   "ai": 42,
+   "ai": 34,
    "busy": 86,
    "src": "co",
    "hourly": 105.9,
@@ -8109,7 +8109,7 @@
    "quad": "高薪高危",
    "ai_old": 57,
    "online_pct": 70,
-   "sop_pct": 61
+   "sop_pct": 48
   },
   {
    "name": "法务岗",
@@ -8122,7 +8122,7 @@
    "salary": 27.0,
    "sal_lo": 13.0,
    "sal_hi": 35.0,
-   "ai": 42,
+   "ai": 34,
    "busy": 86,
    "src": "co",
    "hourly": 95.3,
@@ -8134,7 +8134,7 @@
    "quad": "高薪高危",
    "ai_old": 57,
    "online_pct": 70,
-   "sop_pct": 61
+   "sop_pct": 48
   },
   {
    "name": "授信审批总经理",
@@ -8147,7 +8147,7 @@
    "salary": 80.0,
    "sal_lo": 60.0,
    "sal_hi": 120.0,
-   "ai": 50,
+   "ai": 41,
    "busy": 94,
    "src": "co",
    "hourly": 273.2,
@@ -8159,7 +8159,7 @@
    "quad": "高薪且稳",
    "ai_old": 48,
    "online_pct": 80,
-   "sop_pct": 62
+   "sop_pct": 51
   },
   {
    "name": "授信审批总经理",
@@ -8172,7 +8172,7 @@
    "salary": 50.0,
    "sal_lo": 40.0,
    "sal_hi": 80.0,
-   "ai": 50,
+   "ai": 41,
    "busy": 94,
    "src": "co",
    "hourly": 170.8,
@@ -8184,7 +8184,7 @@
    "quad": "高薪且稳",
    "ai_old": 48,
    "online_pct": 80,
-   "sop_pct": 62
+   "sop_pct": 51
   },
   {
    "name": "授信审批主管",
@@ -8197,7 +8197,7 @@
    "salary": 50.0,
    "sal_lo": 40.0,
    "sal_hi": 60.0,
-   "ai": 55,
+   "ai": 43,
    "busy": 94,
    "src": "co",
    "hourly": 170.8,
@@ -8209,7 +8209,7 @@
    "quad": "高薪且稳",
    "ai_old": 48,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 54
   },
   {
    "name": "授信审批主管",
@@ -8222,7 +8222,7 @@
    "salary": 30.0,
    "sal_lo": 25.0,
    "sal_hi": 50.0,
-   "ai": 55,
+   "ai": 43,
    "busy": 94,
    "src": "co",
    "hourly": 102.5,
@@ -8234,7 +8234,7 @@
    "quad": "高薪且稳",
    "ai_old": 48,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 54
   },
   {
    "name": "授信审批岗",
@@ -8247,7 +8247,7 @@
    "salary": 25.0,
    "sal_lo": 20.0,
    "sal_hi": 30.0,
-   "ai": 55,
+   "ai": 43,
    "busy": 86,
    "src": "co",
    "hourly": 88.3,
@@ -8259,7 +8259,7 @@
    "quad": "高薪高危",
    "ai_old": 57,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 54
   },
   {
    "name": "授信审批岗",
@@ -8272,7 +8272,7 @@
    "salary": 20.0,
    "sal_lo": 15.0,
    "sal_hi": 25.0,
-   "ai": 55,
+   "ai": 43,
    "busy": 86,
    "src": "co",
    "hourly": 70.6,
@@ -8284,7 +8284,7 @@
    "quad": "低薪高危",
    "ai_old": 57,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 54
   },
   {
    "name": "资产监控与处置总经理",
@@ -8897,7 +8897,7 @@
    "salary": 30.0,
    "sal_lo": 20.0,
    "sal_hi": 40.0,
-   "ai": 68,
+   "ai": 72,
    "busy": 86,
    "src": "co",
    "hourly": 105.9,
@@ -8909,7 +8909,7 @@
    "quad": "高薪高危",
    "ai_old": 57,
    "online_pct": 90,
-   "sop_pct": 75
+   "sop_pct": 80
   },
   {
    "name": "测试",
@@ -8922,7 +8922,7 @@
    "salary": 25.0,
    "sal_lo": 15.0,
    "sal_hi": 35.0,
-   "ai": 68,
+   "ai": 72,
    "busy": 86,
    "src": "co",
    "hourly": 88.3,
@@ -8934,7 +8934,7 @@
    "quad": "高薪高危",
    "ai_old": 57,
    "online_pct": 90,
-   "sop_pct": 75
+   "sop_pct": 80
   },
   {
    "name": "高层管理",
@@ -16997,7 +16997,7 @@
    "salary": 85.0,
    "sal_lo": 65.0,
    "sal_hi": 130.0,
-   "ai": 65,
+   "ai": 68,
    "busy": 78,
    "src": "co",
    "hourly": 310.7,
@@ -17009,7 +17009,7 @@
    "quad": "高薪且稳",
    "ai_old": 41,
    "online_pct": 80,
-   "sop_pct": 81
+   "sop_pct": 85
   },
   {
    "name": "薪酬福利总监",
@@ -17022,7 +17022,7 @@
    "salary": 60.0,
    "sal_lo": 40.0,
    "sal_hi": 80.0,
-   "ai": 65,
+   "ai": 68,
    "busy": 78,
    "src": "co",
    "hourly": 219.3,
@@ -17034,7 +17034,7 @@
    "quad": "高薪且稳",
    "ai_old": 41,
    "online_pct": 80,
-   "sop_pct": 81
+   "sop_pct": 85
   },
   {
    "name": "薪资福利经理",
@@ -17047,7 +17047,7 @@
    "salary": 60.0,
    "sal_lo": 40.0,
    "sal_hi": 90.0,
-   "ai": 65,
+   "ai": 68,
    "busy": 78,
    "src": "co",
    "hourly": 219.3,
@@ -17059,7 +17059,7 @@
    "quad": "高薪且稳",
    "ai_old": 41,
    "online_pct": 80,
-   "sop_pct": 81
+   "sop_pct": 85
   },
   {
    "name": "薪资福利经理",
@@ -17072,7 +17072,7 @@
    "salary": 35.0,
    "sal_lo": 20.0,
    "sal_hi": 56.0,
-   "ai": 65,
+   "ai": 68,
    "busy": 78,
    "src": "co",
    "hourly": 127.9,
@@ -17084,7 +17084,7 @@
    "quad": "高薪且稳",
    "ai_old": 41,
    "online_pct": 80,
-   "sop_pct": 81
+   "sop_pct": 85
   },
   {
    "name": "培训总监",
@@ -17497,7 +17497,7 @@
    "salary": 50.0,
    "sal_lo": 30.0,
    "sal_hi": 60.0,
-   "ai": 55,
+   "ai": 59,
    "busy": 90,
    "src": "co",
    "hourly": 173.6,
@@ -17509,7 +17509,7 @@
    "quad": "高薪且稳",
    "ai_old": 27,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 73
   },
   {
    "name": "财务经理",
@@ -17522,7 +17522,7 @@
    "salary": 30.0,
    "sal_lo": 20.0,
    "sal_hi": 40.0,
-   "ai": 55,
+   "ai": 59,
    "busy": 90,
    "src": "co",
    "hourly": 104.2,
@@ -17534,7 +17534,7 @@
    "quad": "高薪且稳",
    "ai_old": 27,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 73
   },
   {
    "name": "财务分析经理",
@@ -17597,7 +17597,7 @@
    "salary": 40.0,
    "sal_lo": 20.0,
    "sal_hi": 60.0,
-   "ai": 56,
+   "ai": 61,
    "busy": 90,
    "src": "co",
    "hourly": 138.9,
@@ -17609,7 +17609,7 @@
    "quad": "高薪且稳",
    "ai_old": 27,
    "online_pct": 80,
-   "sop_pct": 70
+   "sop_pct": 76
   },
   {
    "name": "会计经理",
@@ -17622,7 +17622,7 @@
    "salary": 15.0,
    "sal_lo": 10.0,
    "sal_hi": 25.0,
-   "ai": 56,
+   "ai": 61,
    "busy": 90,
    "src": "co",
    "hourly": 52.1,
@@ -17634,7 +17634,7 @@
    "quad": "暂时稳",
    "ai_old": 27,
    "online_pct": 80,
-   "sop_pct": 70
+   "sop_pct": 76
   },
   {
    "name": "审计总监",
@@ -17697,7 +17697,7 @@
    "salary": 40.0,
    "sal_lo": 30.0,
    "sal_hi": 60.0,
-   "ai": 48,
+   "ai": 38,
    "busy": 90,
    "src": "co",
    "hourly": 138.9,
@@ -17709,7 +17709,7 @@
    "quad": "高薪且稳",
    "ai_old": 27,
    "online_pct": 70,
-   "sop_pct": 68
+   "sop_pct": 55
   },
   {
    "name": "审计经理",
@@ -17722,7 +17722,7 @@
    "salary": 24.0,
    "sal_lo": 12.0,
    "sal_hi": 36.0,
-   "ai": 48,
+   "ai": 38,
    "busy": 90,
    "src": "co",
    "hourly": 83.3,
@@ -17734,7 +17734,7 @@
    "quad": "高薪且稳",
    "ai_old": 27,
    "online_pct": 70,
-   "sop_pct": 68
+   "sop_pct": 55
   },
   {
    "name": "投资总监",
@@ -17947,7 +17947,7 @@
    "salary": 45.0,
    "sal_lo": 30.0,
    "sal_hi": 60.0,
-   "ai": 62,
+   "ai": 66,
    "busy": 90,
    "src": "co",
    "hourly": 156.2,
@@ -17959,7 +17959,7 @@
    "quad": "高薪且稳",
    "ai_old": 27,
    "online_pct": 80,
-   "sop_pct": 78
+   "sop_pct": 82
   },
   {
    "name": "税务经理",
@@ -17972,7 +17972,7 @@
    "salary": 25.0,
    "sal_lo": 15.0,
    "sal_hi": 30.0,
-   "ai": 62,
+   "ai": 66,
    "busy": 90,
    "src": "co",
    "hourly": 86.8,
@@ -17984,7 +17984,7 @@
    "quad": "高薪且稳",
    "ai_old": 27,
    "online_pct": 80,
-   "sop_pct": 78
+   "sop_pct": 82
   },
   {
    "name": "资金总监",
@@ -18047,7 +18047,7 @@
    "salary": 80.0,
    "sal_lo": 50.0,
    "sal_hi": 120.0,
-   "ai": 52,
+   "ai": 56,
    "busy": 90,
    "src": "co",
    "hourly": 277.8,
@@ -18059,7 +18059,7 @@
    "quad": "高薪且稳",
    "ai_old": 27,
    "online_pct": 65,
-   "sop_pct": 81
+   "sop_pct": 85
   },
   {
    "name": "财务共享中心负责人",
@@ -18072,7 +18072,7 @@
    "salary": 42.0,
    "sal_lo": 36.0,
    "sal_hi": 60.0,
-   "ai": 52,
+   "ai": 56,
    "busy": 90,
    "src": "co",
    "hourly": 145.8,
@@ -18084,7 +18084,7 @@
    "quad": "高薪且稳",
    "ai_old": 27,
    "online_pct": 65,
-   "sop_pct": 81
+   "sop_pct": 85
   },
   {
    "name": "总经理",
@@ -20197,7 +20197,7 @@
    "salary": 50.0,
    "sal_lo": 30.0,
    "sal_hi": 60.0,
-   "ai": 65,
+   "ai": 68,
    "busy": 86,
    "src": "co",
    "hourly": 176.6,
@@ -20209,7 +20209,7 @@
    "quad": "高薪且稳",
    "ai_old": 21,
    "online_pct": 70,
-   "sop_pct": 93
+   "sop_pct": 97
   },
   {
    "name": "进口/出口经理",
@@ -20222,7 +20222,7 @@
    "salary": 30.0,
    "sal_lo": 20.0,
    "sal_hi": 35.0,
-   "ai": 65,
+   "ai": 68,
    "busy": 86,
    "src": "co",
    "hourly": 105.9,
@@ -20234,7 +20234,7 @@
    "quad": "高薪且稳",
    "ai_old": 21,
    "online_pct": 70,
-   "sop_pct": 93
+   "sop_pct": 97
   },
   {
    "name": "关务总监",
@@ -21447,7 +21447,7 @@
    "salary": 55.0,
    "sal_lo": 40.0,
    "sal_hi": 75.0,
-   "ai": 48,
+   "ai": 38,
    "busy": 80,
    "src": "co",
    "hourly": 199.3,
@@ -21459,7 +21459,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 80,
-   "sop_pct": 59
+   "sop_pct": 48
   },
   {
    "name": "合规经理",
@@ -21472,7 +21472,7 @@
    "salary": 35.0,
    "sal_lo": 29.0,
    "sal_hi": 42.0,
-   "ai": 48,
+   "ai": 38,
    "busy": 80,
    "src": "co",
    "hourly": 126.8,
@@ -21484,7 +21484,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 80,
-   "sop_pct": 59
+   "sop_pct": 48
   },
   {
    "name": "总经理",
@@ -22247,7 +22247,7 @@
    "salary": 120.0,
    "sal_lo": 88.0,
    "sal_hi": 148.0,
-   "ai": 40,
+   "ai": 34,
    "busy": 80,
    "src": "co",
    "hourly": 434.8,
@@ -22259,7 +22259,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 70,
-   "sop_pct": 57
+   "sop_pct": 49
   },
   {
    "name": "合规总监",
@@ -22272,7 +22272,7 @@
    "salary": 62.0,
    "sal_lo": 53.0,
    "sal_hi": 70.0,
-   "ai": 40,
+   "ai": 34,
    "busy": 80,
    "src": "co",
    "hourly": 224.6,
@@ -22284,7 +22284,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 70,
-   "sop_pct": 57
+   "sop_pct": 49
   },
   {
    "name": "合规经理",
@@ -22297,7 +22297,7 @@
    "salary": 57.0,
    "sal_lo": 38.0,
    "sal_hi": 77.0,
-   "ai": 48,
+   "ai": 38,
    "busy": 80,
    "src": "co",
    "hourly": 206.5,
@@ -22309,7 +22309,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 80,
-   "sop_pct": 59
+   "sop_pct": 48
   },
   {
    "name": "合规经理",
@@ -22322,7 +22322,7 @@
    "salary": 30.0,
    "sal_lo": 25.0,
    "sal_hi": 40.0,
-   "ai": 48,
+   "ai": 38,
    "busy": 80,
    "src": "co",
    "hourly": 108.7,
@@ -22334,7 +22334,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 80,
-   "sop_pct": 59
+   "sop_pct": 48
   },
   {
    "name": "首席医务官",
@@ -23347,7 +23347,7 @@
    "salary": 84.0,
    "sal_lo": 56.0,
    "sal_hi": 120.0,
-   "ai": 62,
+   "ai": 67,
    "busy": 80,
    "src": "co",
    "hourly": 304.3,
@@ -23359,7 +23359,7 @@
    "quad": "高薪且稳",
    "ai_old": 1,
    "online_pct": 70,
-   "sop_pct": 89
+   "sop_pct": 96
   },
   {
    "name": "医学检验中心主任",
@@ -23372,7 +23372,7 @@
    "salary": 54.0,
    "sal_lo": 45.0,
    "sal_hi": 72.0,
-   "ai": 62,
+   "ai": 67,
    "busy": 80,
    "src": "co",
    "hourly": 195.7,
@@ -23384,7 +23384,7 @@
    "quad": "高薪且稳",
    "ai_old": 1,
    "online_pct": 70,
-   "sop_pct": 89
+   "sop_pct": 96
   },
   {
    "name": "技术应用总监",
@@ -24897,7 +24897,7 @@
    "salary": 60.0,
    "sal_lo": 45.0,
    "sal_hi": 75.0,
-   "ai": 45,
+   "ai": 33,
    "busy": 78,
    "src": "co",
    "hourly": 219.3,
@@ -24909,7 +24909,7 @@
    "quad": "高薪高危",
    "ai_old": 57,
    "online_pct": 80,
-   "sop_pct": 56
+   "sop_pct": 41
   },
   {
    "name": "内审副总裁助理",
@@ -24922,7 +24922,7 @@
    "salary": 36.0,
    "sal_lo": 27.0,
    "sal_hi": 45.0,
-   "ai": 45,
+   "ai": 33,
    "busy": 78,
    "src": "co",
    "hourly": 131.6,
@@ -24934,7 +24934,7 @@
    "quad": "高薪高危",
    "ai_old": 57,
    "online_pct": 80,
-   "sop_pct": 56
+   "sop_pct": 41
   },
   {
    "name": "管理报告副总裁助理",
@@ -26197,7 +26197,7 @@
    "salary": 45.0,
    "sal_lo": 30.0,
    "sal_hi": 60.0,
-   "ai": 45,
+   "ai": 33,
    "busy": 78,
    "src": "co",
    "hourly": 164.5,
@@ -26209,7 +26209,7 @@
    "quad": "高薪高危",
    "ai_old": 57,
    "online_pct": 80,
-   "sop_pct": 56
+   "sop_pct": 41
   },
   {
    "name": "内审副总裁助理",
@@ -26222,7 +26222,7 @@
    "salary": 45.0,
    "sal_lo": 21.0,
    "sal_hi": 56.0,
-   "ai": 45,
+   "ai": 33,
    "busy": 78,
    "src": "co",
    "hourly": 164.5,
@@ -26234,7 +26234,7 @@
    "quad": "高薪高危",
    "ai_old": 57,
    "online_pct": 80,
-   "sop_pct": 56
+   "sop_pct": 41
   },
   {
    "name": "合规副总裁",
@@ -29297,7 +29297,7 @@
    "salary": 50.0,
    "sal_lo": 35.0,
    "sal_hi": 60.0,
-   "ai": 68,
+   "ai": 72,
    "busy": 72,
    "src": "co",
    "hourly": 187.7,
@@ -29309,7 +29309,7 @@
    "quad": "高薪且稳",
    "ai_old": 26,
    "online_pct": 90,
-   "sop_pct": 75
+   "sop_pct": 80
   },
   {
    "name": "ADAS测试经理",
@@ -29322,7 +29322,7 @@
    "salary": 40.0,
    "sal_lo": 25.0,
    "sal_hi": 50.0,
-   "ai": 68,
+   "ai": 72,
    "busy": 72,
    "src": "co",
    "hourly": 150.2,
@@ -29334,7 +29334,7 @@
    "quad": "高薪且稳",
    "ai_old": 26,
    "online_pct": 90,
-   "sop_pct": 75
+   "sop_pct": 80
   },
   {
    "name": "ADAS算法经理",
@@ -36497,7 +36497,7 @@
    "salary": 72.0,
    "sal_lo": 60.0,
    "sal_hi": 150.0,
-   "ai": 30,
+   "ai": 24,
    "busy": 72,
    "src": "co",
    "hourly": 270.3,
@@ -36509,7 +36509,7 @@
    "quad": "高薪且稳",
    "ai_old": 26,
    "online_pct": 60,
-   "sop_pct": 50
+   "sop_pct": 40
   },
   {
    "name": "法务总监",
@@ -36522,7 +36522,7 @@
    "salary": 55.0,
    "sal_lo": 40.0,
    "sal_hi": 72.0,
-   "ai": 30,
+   "ai": 24,
    "busy": 72,
    "src": "co",
    "hourly": 206.5,
@@ -36534,7 +36534,7 @@
    "quad": "高薪且稳",
    "ai_old": 26,
    "online_pct": 60,
-   "sop_pct": 50
+   "sop_pct": 40
   },
   {
    "name": "风控总监",
@@ -40847,7 +40847,7 @@
    "salary": 90.0,
    "sal_lo": 50.0,
    "sal_hi": 200.0,
-   "ai": 52,
+   "ai": 56,
    "busy": 90,
    "src": "co",
    "hourly": 312.5,
@@ -40859,7 +40859,7 @@
    "quad": "高薪且稳",
    "ai_old": 27,
    "online_pct": 65,
-   "sop_pct": 81
+   "sop_pct": 85
   },
   {
    "name": "财务共享服务中心负责人",
@@ -40872,7 +40872,7 @@
    "salary": 60.0,
    "sal_lo": 40.0,
    "sal_hi": 80.0,
-   "ai": 52,
+   "ai": 56,
    "busy": 90,
    "src": "co",
    "hourly": 208.3,
@@ -40884,7 +40884,7 @@
    "quad": "高薪且稳",
    "ai_old": 27,
    "online_pct": 65,
-   "sop_pct": 81
+   "sop_pct": 85
   },
   {
    "name": "首席架构师",
@@ -42322,7 +42322,7 @@
    "salary": 14.4,
    "sal_lo": 10.8,
    "sal_hi": 18.0,
-   "ai": 55,
+   "ai": 58,
    "busy": 64,
    "src": "rs",
    "hourly": 56.1,
@@ -42334,7 +42334,7 @@
    "quad": "暂时稳",
    "ai_old": 30,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 72
   },
   {
    "name": "技术服务",
@@ -42372,7 +42372,7 @@
    "salary": 9.6,
    "sal_lo": 6.0,
    "sal_hi": 14.4,
-   "ai": 55,
+   "ai": 58,
    "busy": 64,
    "src": "rs",
    "hourly": 37.4,
@@ -42384,7 +42384,7 @@
    "quad": "暂时稳",
    "ai_old": 30,
    "online_pct": 60,
-   "sop_pct": 92
+   "sop_pct": 97
   },
   {
    "name": "工厂管理总监",
@@ -42572,7 +42572,7 @@
    "salary": 30.0,
    "sal_lo": 19.2,
    "sal_hi": 50.4,
-   "ai": 55,
+   "ai": 58,
    "busy": 64,
    "src": "rs",
    "hourly": 116.8,
@@ -42584,7 +42584,7 @@
    "quad": "高薪且稳",
    "ai_old": 30,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 72
   },
   {
    "name": "验证工程师",
@@ -42747,7 +42747,7 @@
    "salary": 14.4,
    "sal_lo": 10.8,
    "sal_hi": 18.0,
-   "ai": 55,
+   "ai": 58,
    "busy": 64,
    "src": "rs",
    "hourly": 56.1,
@@ -42759,7 +42759,7 @@
    "quad": "暂时稳",
    "ai_old": 30,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 72
   },
   {
    "name": "技术服务",
@@ -42797,7 +42797,7 @@
    "salary": 9.6,
    "sal_lo": 6.0,
    "sal_hi": 14.4,
-   "ai": 55,
+   "ai": 58,
    "busy": 64,
    "src": "rs",
    "hourly": 37.4,
@@ -42809,7 +42809,7 @@
    "quad": "暂时稳",
    "ai_old": 30,
    "online_pct": 60,
-   "sop_pct": 92
+   "sop_pct": 97
   },
   {
    "name": "工厂管理总监",
@@ -42997,7 +42997,7 @@
    "salary": 30.0,
    "sal_lo": 19.2,
    "sal_hi": 50.4,
-   "ai": 55,
+   "ai": 58,
    "busy": 64,
    "src": "rs",
    "hourly": 116.8,
@@ -43009,7 +43009,7 @@
    "quad": "高薪且稳",
    "ai_old": 30,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 72
   },
   {
    "name": "验证工程师",
@@ -43172,7 +43172,7 @@
    "salary": 14.4,
    "sal_lo": 10.8,
    "sal_hi": 18.0,
-   "ai": 55,
+   "ai": 58,
    "busy": 64,
    "src": "rs",
    "hourly": 56.1,
@@ -43184,7 +43184,7 @@
    "quad": "暂时稳",
    "ai_old": 30,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 72
   },
   {
    "name": "技术服务",
@@ -43222,7 +43222,7 @@
    "salary": 9.6,
    "sal_lo": 6.0,
    "sal_hi": 14.4,
-   "ai": 55,
+   "ai": 58,
    "busy": 64,
    "src": "rs",
    "hourly": 37.4,
@@ -43234,7 +43234,7 @@
    "quad": "暂时稳",
    "ai_old": 30,
    "online_pct": 60,
-   "sop_pct": 92
+   "sop_pct": 97
   },
   {
    "name": "工厂GM（负责P&L）",
@@ -43722,7 +43722,7 @@
    "salary": 21.6,
    "sal_lo": 14.4,
    "sal_hi": 38.4,
-   "ai": 55,
+   "ai": 58,
    "busy": 64,
    "src": "rs",
    "hourly": 84.1,
@@ -43734,7 +43734,7 @@
    "quad": "暂时稳",
    "ai_old": 30,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 72
   },
   {
    "name": "产品开发工程师",
@@ -43847,7 +43847,7 @@
    "salary": 9.6,
    "sal_lo": 6.0,
    "sal_hi": 14.4,
-   "ai": 55,
+   "ai": 58,
    "busy": 64,
    "src": "rs",
    "hourly": 37.4,
@@ -43859,7 +43859,7 @@
    "quad": "暂时稳",
    "ai_old": 30,
    "online_pct": 60,
-   "sop_pct": 92
+   "sop_pct": 97
   },
   {
    "name": "工厂总经理",
@@ -44297,7 +44297,7 @@
    "salary": 13.2,
    "sal_lo": 9.6,
    "sal_hi": 16.8,
-   "ai": 55,
+   "ai": 58,
    "busy": 64,
    "src": "rs",
    "hourly": 51.4,
@@ -44309,7 +44309,7 @@
    "quad": "暂时稳",
    "ai_old": 30,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 72
   },
   {
    "name": "技术服务",
@@ -44347,7 +44347,7 @@
    "salary": 8.4,
    "sal_lo": 4.8,
    "sal_hi": 13.2,
-   "ai": 55,
+   "ai": 58,
    "busy": 64,
    "src": "rs",
    "hourly": 32.7,
@@ -44359,7 +44359,7 @@
    "quad": "暂时稳",
    "ai_old": 30,
    "online_pct": 60,
-   "sop_pct": 92
+   "sop_pct": 97
   },
   {
    "name": "工厂总经理",
@@ -44872,7 +44872,7 @@
    "salary": 13.2,
    "sal_lo": 9.6,
    "sal_hi": 16.8,
-   "ai": 55,
+   "ai": 58,
    "busy": 64,
    "src": "rs",
    "hourly": 51.4,
@@ -44884,7 +44884,7 @@
    "quad": "暂时稳",
    "ai_old": 30,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 72
   },
   {
    "name": "技术服务",
@@ -44922,7 +44922,7 @@
    "salary": 8.4,
    "sal_lo": 4.8,
    "sal_hi": 13.2,
-   "ai": 55,
+   "ai": 58,
    "busy": 64,
    "src": "rs",
    "hourly": 32.7,
@@ -44934,7 +44934,7 @@
    "quad": "暂时稳",
    "ai_old": 30,
    "online_pct": 60,
-   "sop_pct": 92
+   "sop_pct": 97
   },
   {
    "name": "注册总监",
@@ -45872,7 +45872,7 @@
    "salary": 8.4,
    "sal_lo": 6.0,
    "sal_hi": 9.6,
-   "ai": 68,
+   "ai": 52,
    "busy": 72,
    "src": "rs",
    "hourly": 31.5,
@@ -45884,7 +45884,7 @@
    "quad": "暂时稳",
    "ai_old": 2,
    "online_pct": 80,
-   "sop_pct": 84
+   "sop_pct": 66
   },
   {
    "name": "工艺开发",
@@ -46022,7 +46022,7 @@
    "salary": 7.2,
    "sal_lo": 4.8,
    "sal_hi": 8.4,
-   "ai": 68,
+   "ai": 52,
    "busy": 72,
    "src": "rs",
    "hourly": 27.0,
@@ -46034,7 +46034,7 @@
    "quad": "暂时稳",
    "ai_old": 2,
    "online_pct": 80,
-   "sop_pct": 84
+   "sop_pct": 66
   },
   {
    "name": "医药代表",
@@ -46122,7 +46122,7 @@
    "salary": 45.6,
    "sal_lo": 36.0,
    "sal_hi": 60.0,
-   "ai": 25,
+   "ai": 19,
    "busy": 80,
    "src": "rs",
    "hourly": 165.2,
@@ -46134,7 +46134,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 60,
-   "sop_pct": 42
+   "sop_pct": 32
   },
   {
    "name": "诊断医学经理",
@@ -46147,7 +46147,7 @@
    "salary": 24.0,
    "sal_lo": 18.0,
    "sal_hi": 30.0,
-   "ai": 32,
+   "ai": 24,
    "busy": 80,
    "src": "rs",
    "hourly": 87.0,
@@ -46159,7 +46159,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 70,
-   "sop_pct": 46
+   "sop_pct": 34
   },
   {
    "name": "首席投资官",
@@ -46322,7 +46322,7 @@
    "salary": 48.0,
    "sal_lo": 24.0,
    "sal_hi": 96.0,
-   "ai": 50,
+   "ai": 41,
    "busy": 94,
    "src": "rs",
    "hourly": 163.9,
@@ -46334,7 +46334,7 @@
    "quad": "高薪且稳",
    "ai_old": 48,
    "online_pct": 80,
-   "sop_pct": 62
+   "sop_pct": 51
   },
   {
    "name": "投资者关系总监",
@@ -46372,7 +46372,7 @@
    "salary": 42.0,
    "sal_lo": 18.0,
    "sal_hi": 84.0,
-   "ai": 55,
+   "ai": 59,
    "busy": 90,
    "src": "rs",
    "hourly": 145.8,
@@ -46384,7 +46384,7 @@
    "quad": "高薪且稳",
    "ai_old": 27,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 73
   },
   {
    "name": "审计经理",
@@ -46397,7 +46397,7 @@
    "salary": 42.0,
    "sal_lo": 18.0,
    "sal_hi": 78.0,
-   "ai": 48,
+   "ai": 38,
    "busy": 90,
    "src": "rs",
    "hourly": 145.8,
@@ -46409,7 +46409,7 @@
    "quad": "高薪且稳",
    "ai_old": 27,
    "online_pct": 70,
-   "sop_pct": 68
+   "sop_pct": 55
   },
   {
    "name": "财务分析",
@@ -46447,7 +46447,7 @@
    "salary": 8.4,
    "sal_lo": 6.0,
    "sal_hi": 9.6,
-   "ai": 73,
+   "ai": 77,
    "busy": 74,
    "src": "rs",
    "hourly": 31.2,
@@ -46459,7 +46459,7 @@
    "quad": "暂时稳",
    "ai_old": 32,
    "online_pct": 80,
-   "sop_pct": 91
+   "sop_pct": 96
   },
   {
    "name": "出纳",
@@ -46472,7 +46472,7 @@
    "salary": 8.4,
    "sal_lo": 6.0,
    "sal_hi": 9.6,
-   "ai": 75,
+   "ai": 78,
    "busy": 86,
    "src": "rs",
    "hourly": 29.7,
@@ -46484,7 +46484,7 @@
    "quad": "低薪高危",
    "ai_old": 57,
    "online_pct": 80,
-   "sop_pct": 94
+   "sop_pct": 98
   },
   {
    "name": "首席风险官",
@@ -46722,7 +46722,7 @@
    "salary": 42.0,
    "sal_lo": 31.2,
    "sal_hi": 51.6,
-   "ai": 55,
+   "ai": 59,
    "busy": 90,
    "src": "rs",
    "hourly": 145.8,
@@ -46734,7 +46734,7 @@
    "quad": "高薪且稳",
    "ai_old": 27,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 73
   },
   {
    "name": "财务经理",
@@ -46747,7 +46747,7 @@
    "salary": 14.4,
    "sal_lo": 12.0,
    "sal_hi": 18.0,
-   "ai": 55,
+   "ai": 59,
    "busy": 90,
    "src": "rs",
    "hourly": 50.0,
@@ -46759,7 +46759,7 @@
    "quad": "暂时稳",
    "ai_old": 27,
    "online_pct": 80,
-   "sop_pct": 69
+   "sop_pct": 73
   },
   {
    "name": "财务分析",
@@ -46797,7 +46797,7 @@
    "salary": 8.4,
    "sal_lo": 6.0,
    "sal_hi": 9.6,
-   "ai": 73,
+   "ai": 77,
    "busy": 74,
    "src": "rs",
    "hourly": 31.2,
@@ -46809,7 +46809,7 @@
    "quad": "暂时稳",
    "ai_old": 32,
    "online_pct": 80,
-   "sop_pct": 91
+   "sop_pct": 96
   },
   {
    "name": "出纳",
@@ -46822,7 +46822,7 @@
    "salary": 8.4,
    "sal_lo": 6.0,
    "sal_hi": 9.6,
-   "ai": 75,
+   "ai": 78,
    "busy": 86,
    "src": "rs",
    "hourly": 29.7,
@@ -46834,7 +46834,7 @@
    "quad": "低薪高危",
    "ai_old": 57,
    "online_pct": 80,
-   "sop_pct": 94
+   "sop_pct": 98
   },
   {
    "name": "首席投资官",
@@ -46922,7 +46922,7 @@
    "salary": 96.0,
    "sal_lo": 60.0,
    "sal_hi": 120.0,
-   "ai": 40,
+   "ai": 34,
    "busy": 88,
    "src": "rs",
    "hourly": 336.1,
@@ -46934,7 +46934,7 @@
    "quad": "高薪且稳",
    "ai_old": 19,
    "online_pct": 70,
-   "sop_pct": 57
+   "sop_pct": 49
   },
   {
    "name": "风险管理总监",
@@ -49097,7 +49097,7 @@
    "salary": 66.0,
    "sal_lo": 48.0,
    "sal_hi": 102.0,
-   "ai": 68,
+   "ai": 69,
    "busy": 86,
    "src": "rs",
    "hourly": 233.1,
@@ -49109,7 +49109,7 @@
    "quad": "高薪且稳",
    "ai_old": 42,
    "online_pct": 70,
-   "sop_pct": 96
+   "sop_pct": 99
   },
   {
    "name": "IT基础设施经理",
@@ -49147,7 +49147,7 @@
    "salary": 57.6,
    "sal_lo": 48.0,
    "sal_hi": 84.0,
-   "ai": 68,
+   "ai": 69,
    "busy": 78,
    "src": "rs",
    "hourly": 210.5,
@@ -49159,7 +49159,7 @@
    "quad": "高薪且稳",
    "ai_old": 49,
    "online_pct": 70,
-   "sop_pct": 96
+   "sop_pct": 99
   },
   {
    "name": "商业智能分析师/顾问（数据可视化报告）",
@@ -49297,7 +49297,7 @@
    "salary": 18.0,
    "sal_lo": 14.4,
    "sal_hi": 21.6,
-   "ai": 68,
+   "ai": 72,
    "busy": 78,
    "src": "rs",
    "hourly": 65.8,
@@ -49309,7 +49309,7 @@
    "quad": "暂时稳",
    "ai_old": 49,
    "online_pct": 90,
-   "sop_pct": 75
+   "sop_pct": 80
   },
   {
    "name": "IT总监/负责人",
@@ -49572,7 +49572,7 @@
    "salary": 18.0,
    "sal_lo": 14.4,
    "sal_hi": 21.6,
-   "ai": 68,
+   "ai": 72,
    "busy": 78,
    "src": "rs",
    "hourly": 65.8,
@@ -49584,7 +49584,7 @@
    "quad": "暂时稳",
    "ai_old": 49,
    "online_pct": 90,
-   "sop_pct": 75
+   "sop_pct": 80
   },
   {
    "name": "IT总监/负责人",
@@ -49797,7 +49797,7 @@
    "salary": 30.0,
    "sal_lo": 18.0,
    "sal_hi": 42.0,
-   "ai": 68,
+   "ai": 72,
    "busy": 78,
    "src": "rs",
    "hourly": 109.6,
@@ -49809,7 +49809,7 @@
    "quad": "高薪且稳",
    "ai_old": 49,
    "online_pct": 90,
-   "sop_pct": 75
+   "sop_pct": 80
   },
   {
    "name": "UI设计师",
@@ -49872,7 +49872,7 @@
    "salary": 42.0,
    "sal_lo": 24.0,
    "sal_hi": 66.0,
-   "ai": 68,
+   "ai": 72,
    "busy": 78,
    "src": "rs",
    "hourly": 153.5,
@@ -49884,7 +49884,7 @@
    "quad": "高薪且稳",
    "ai_old": 49,
    "online_pct": 90,
-   "sop_pct": 75
+   "sop_pct": 80
   },
   {
    "name": "IT总监/负责人",
@@ -49947,7 +49947,7 @@
    "salary": 60.0,
    "sal_lo": 24.0,
    "sal_hi": 84.0,
-   "ai": 68,
+   "ai": 69,
    "busy": 78,
    "src": "rs",
    "hourly": 219.3,
@@ -49959,7 +49959,7 @@
    "quad": "高薪且稳",
    "ai_old": 49,
    "online_pct": 70,
-   "sop_pct": 96
+   "sop_pct": 99
   },
   {
    "name": "移动端开发",
@@ -50047,7 +50047,7 @@
    "salary": 38.4,
    "sal_lo": 25.2,
    "sal_hi": 50.4,
-   "ai": 68,
+   "ai": 72,
    "busy": 78,
    "src": "rs",
    "hourly": 140.4,
@@ -50059,7 +50059,7 @@
    "quad": "高薪且稳",
    "ai_old": 49,
    "online_pct": 90,
-   "sop_pct": 75
+   "sop_pct": 80
   },
   {
    "name": "软件工程师",
@@ -50097,7 +50097,7 @@
    "salary": 18.0,
    "sal_lo": 14.4,
    "sal_hi": 21.6,
-   "ai": 68,
+   "ai": 72,
    "busy": 78,
    "src": "rs",
    "hourly": 65.8,
@@ -50109,7 +50109,7 @@
    "quad": "暂时稳",
    "ai_old": 49,
    "online_pct": 90,
-   "sop_pct": 75
+   "sop_pct": 80
   },
   {
    "name": "IT总监/负责人",
@@ -50197,7 +50197,7 @@
    "salary": 63.6,
    "sal_lo": 36.0,
    "sal_hi": 84.0,
-   "ai": 68,
+   "ai": 72,
    "busy": 78,
    "src": "rs",
    "hourly": 232.5,
@@ -50209,7 +50209,7 @@
    "quad": "高薪且稳",
    "ai_old": 49,
    "online_pct": 90,
-   "sop_pct": 75
+   "sop_pct": 80
   },
   {
    "name": "IT架构师",
@@ -50297,7 +50297,7 @@
    "salary": 31.2,
    "sal_lo": 24.0,
    "sal_hi": 46.8,
-   "ai": 68,
+   "ai": 72,
    "busy": 78,
    "src": "rs",
    "hourly": 114.0,
@@ -50309,7 +50309,7 @@
    "quad": "高薪且稳",
    "ai_old": 49,
    "online_pct": 90,
-   "sop_pct": 75
+   "sop_pct": 80
   },
   {
    "name": "软件工程师",
@@ -50347,7 +50347,7 @@
    "salary": 16.8,
    "sal_lo": 14.4,
    "sal_hi": 21.6,
-   "ai": 68,
+   "ai": 72,
    "busy": 78,
    "src": "rs",
    "hourly": 61.4,
@@ -50359,7 +50359,7 @@
    "quad": "暂时稳",
    "ai_old": 49,
    "online_pct": 90,
-   "sop_pct": 75
+   "sop_pct": 80
   },
   {
    "name": "业务分析经理",
