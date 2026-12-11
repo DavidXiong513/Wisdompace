@@ -11,7 +11,14 @@
 
 # 线上活动与其默认 SOP 档（0 无法规定结果 / 0.25 可辅助 / 0.5 需人审 / 1 可无人干预）
 ACTIVITY_SOP = {
-    "撰写": 0.25,
+    # 撰写按「产出物」拆四档（2026-12-11）。判据不是岗位，是这几小时写出来的东西长什么样：
+    #   没有先例、结论要自己给 → 创意；可编译可测试 → 代码；
+    #   有固定格式与口径、事实来自内部 → 材料；有原文可依 → 翻译
+    "撰写─创意": 0.25,
+    "撰写─代码": 0.40,
+    "撰写─材料": 0.50,
+    "撰写─翻译": 0.75,
+    "撰写": 0.25,          # 兜底：未分类时按最保守处理
     "核算": 0.75,
     "录入": 1.00,
     "审核": 0.75,
@@ -60,3 +67,52 @@ def validate(activities):
     if bad:
         raise ValueError(f"不在活动字典内的活动：{bad}")
     return True
+
+
+# ──「撰写」四分类：判据不是岗位，是这几小时写出来的东西长什么样 ──
+import re as _re
+
+_R_TRANS = _re.compile(r"翻译|本地化|译审")
+_R_PM = _re.compile(r"产品经理|产品总监")
+_R_IT_CODE = _re.compile(r"研发|开发")
+_R_IT_DOC = _re.compile(r"安全")
+_R_IT_PRE = _re.compile(r"售前|解决方案")
+_R_IT_OPS = _re.compile(r"服务台|桌面|售后|服务交付")
+_R_CODE = _re.compile(
+    r"软件|算法|编程|嵌入式|IC设计|FPGA|SOC|Java|python|前端|后端|架构师|程序|"
+    r"数据工程|AI工程师|深度学习|计算机视觉|区块链|移动端|统计编程"
+)
+_R_DOC = _re.compile(
+    r"财务|会计|税务|审计|法务|合规|注册|法规|质量|专利|董秘|董事会秘书|政工|行政|"
+    r"人事|人力|EHS|环境健康安全|安全经理|安全总监|采购|报关|关务|单证|档案|病案|"
+    r"医保|书记员|精算|风控|内审|出纳|核算|评估|监察|检测|测试|统计|造价|招标|验证"
+)
+
+
+def classify_write(norm, cat=""):
+    """返回 创意 / 代码 / 材料 / 翻译 四者之一。"""
+    if _R_TRANS.search(norm):
+        return "翻译"
+    if _R_PM.search(norm):
+        return "材料"
+    if cat == "IT":
+        if _R_IT_CODE.search(norm):
+            return "代码"
+        if _R_IT_DOC.search(norm):
+            return "材料"
+        if _R_IT_PRE.search(norm):
+            return "创意"
+        if _R_IT_OPS.search(norm):
+            return "材料"
+        return "代码"
+    if _R_CODE.search(norm):
+        return "代码"
+    if _R_DOC.search(norm):
+        return "材料"
+    return "创意"
+
+
+def split_write(activities, norm, cat=""):
+    """把活动清单里的「撰写」替换成「撰写─子类」。时长不动。"""
+    cls = classify_write(norm, cat)
+    return [("撰写─" + cls, h) if a == "撰写" else (a, h) for a, h in activities], cls

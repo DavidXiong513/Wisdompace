@@ -13,7 +13,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from risk_score import risk_score, validate
+from risk_score import risk_score, validate, split_write
 
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "acts_public_v1.json")
 
@@ -90,6 +90,7 @@ ROWS = [
 
 out = []
 for name, seq, gross, acts in ROWS:
+    acts, wcls = split_write(acts, name, "体制内")
     validate(acts)
     ai, on, sop = risk_score(acts)
     fixed = seq == "村级"          # 村级按补贴制发放，直接给本地区实际值，不乘地区系数
