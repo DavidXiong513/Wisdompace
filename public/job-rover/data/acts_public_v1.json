@@ -38,6 +38,7 @@
    "online_pct": 90,
    "sop_pct": 94,
    "ai": 85,
+   "write_class": "材料",
    "acts": [
     [
      "录入",
@@ -73,6 +74,7 @@
    "online_pct": 90,
    "sop_pct": 83,
    "ai": 75,
+   "write_class": "材料",
    "acts": [
     [
      "录入",
@@ -108,6 +110,7 @@
    "online_pct": 80,
    "sop_pct": 91,
    "ai": 73,
+   "write_class": "材料",
    "acts": [
     [
      "系统操作",
@@ -147,6 +150,7 @@
    "online_pct": 80,
    "sop_pct": 81,
    "ai": 65,
+   "write_class": "材料",
    "acts": [
     [
      "撰写─材料",
@@ -182,6 +186,7 @@
    "online_pct": 80,
    "sop_pct": 81,
    "ai": 65,
+   "write_class": "材料",
    "acts": [
     [
      "撰写─材料",
@@ -217,6 +222,7 @@
    "online_pct": 80,
    "sop_pct": 81,
    "ai": 65,
+   "write_class": "材料",
    "acts": [
     [
      "录入",
@@ -256,6 +262,7 @@
    "online_pct": 50,
    "sop_pct": 100,
    "ai": 50,
+   "write_class": "创意",
    "acts": [
     [
      "录入",
@@ -287,6 +294,7 @@
    "online_pct": 80,
    "sop_pct": 59,
    "ai": 48,
+   "write_class": "创意",
    "acts": [
     [
      "撰写─创意",
@@ -326,6 +334,7 @@
    "online_pct": 60,
    "sop_pct": 79,
    "ai": 48,
+   "write_class": "创意",
    "acts": [
     [
      "现场",
@@ -361,6 +370,7 @@
    "online_pct": 90,
    "sop_pct": 53,
    "ai": 48,
+   "write_class": "创意",
    "acts": [
     [
      "审核",
@@ -400,6 +410,7 @@
    "online_pct": 60,
    "sop_pct": 71,
    "ai": 42,
+   "write_class": "创意",
    "acts": [
     [
      "系统操作",
@@ -439,6 +450,7 @@
    "online_pct": 80,
    "sop_pct": 50,
    "ai": 40,
+   "write_class": "创意",
    "acts": [
     [
      "审核",
@@ -474,6 +486,7 @@
    "online_pct": 80,
    "sop_pct": 50,
    "ai": 40,
+   "write_class": "创意",
    "acts": [
     [
      "审核",
@@ -509,6 +522,7 @@
    "online_pct": 80,
    "sop_pct": 50,
    "ai": 40,
+   "write_class": "创意",
    "acts": [
     [
      "审核",
@@ -548,6 +562,7 @@
    "online_pct": 80,
    "sop_pct": 50,
    "ai": 40,
+   "write_class": "创意",
    "acts": [
     [
      "审核",
@@ -587,6 +602,7 @@
    "online_pct": 50,
    "sop_pct": 75,
    "ai": 38,
+   "write_class": "材料",
    "acts": [
     [
      "现场",
@@ -626,6 +642,7 @@
    "online_pct": 60,
    "sop_pct": 58,
    "ai": 35,
+   "write_class": "创意",
    "acts": [
     [
      "撰写─创意",
@@ -665,6 +682,7 @@
    "online_pct": 60,
    "sop_pct": 58,
    "ai": 35,
+   "write_class": "创意",
    "acts": [
     [
      "演示",
@@ -704,6 +722,7 @@
    "online_pct": 50,
    "sop_pct": 65,
    "ai": 32,
+   "write_class": "创意",
    "acts": [
     [
      "撰写─创意",
@@ -747,6 +766,7 @@
    "online_pct": 80,
    "sop_pct": 41,
    "ai": 32,
+   "write_class": "创意",
    "acts": [
     [
      "演示",
@@ -782,6 +802,7 @@
    "online_pct": 80,
    "sop_pct": 41,
    "ai": 32,
+   "write_class": "创意",
    "acts": [
     [
      "演示",
@@ -821,6 +842,7 @@
    "online_pct": 40,
    "sop_pct": 81,
    "ai": 32,
+   "write_class": "创意",
    "acts": [
     [
      "现场",
@@ -856,6 +878,7 @@
    "online_pct": 50,
    "sop_pct": 65,
    "ai": 32,
+   "write_class": "创意",
    "acts": [
     [
      "演示",
@@ -895,6 +918,7 @@
    "online_pct": 90,
    "sop_pct": 33,
    "ai": 30,
+   "write_class": "创意",
    "acts": [
     [
      "撰写─创意",
@@ -934,6 +958,7 @@
    "online_pct": 30,
    "sop_pct": 100,
    "ai": 30,
+   "write_class": "创意",
    "acts": [
     [
      "现场",
@@ -969,6 +994,7 @@
    "online_pct": 60,
    "sop_pct": 50,
    "ai": 30,
+   "write_class": "创意",
    "acts": [
     [
      "撰写─创意",
@@ -1008,6 +1034,7 @@
    "online_pct": 30,
    "sop_pct": 100,
    "ai": 30,
+   "write_class": "创意",
    "acts": [
     [
      "现场",
@@ -1043,6 +1070,7 @@
    "online_pct": 90,
    "sop_pct": 31,
    "ai": 28,
+   "write_class": "创意",
    "acts": [
     [
      "撰写─创意",
@@ -1078,6 +1106,7 @@
    "online_pct": 50,
    "sop_pct": 55,
    "ai": 28,
+   "write_class": "创意",
    "acts": [
     [
      "撰写─创意",
@@ -1117,6 +1146,7 @@
    "online_pct": 60,
    "sop_pct": 46,
    "ai": 27,
+   "write_class": "创意",
    "acts": [
     [
      "现场",
@@ -1156,6 +1186,7 @@
    "online_pct": 60,
    "sop_pct": 46,
    "ai": 27,
+   "write_class": "创意",
    "acts": [
     [
      "现场",
@@ -1195,6 +1226,7 @@
    "online_pct": 40,
    "sop_pct": 62,
    "ai": 25,
+   "write_class": "创意",
    "acts": [
     [
      "现场",
@@ -1230,6 +1262,7 @@
    "online_pct": 40,
    "sop_pct": 62,
    "ai": 25,
+   "write_class": "创意",
    "acts": [
     [
      "撰写─创意",
@@ -1273,6 +1306,7 @@
    "online_pct": 40,
    "sop_pct": 62,
    "ai": 25,
+   "write_class": "创意",
    "acts": [
     [
      "现场",
@@ -1308,6 +1342,7 @@
    "online_pct": 30,
    "sop_pct": 75,
    "ai": 22,
+   "write_class": "创意",
    "acts": [
     [
      "沟通协调",
@@ -1347,6 +1382,7 @@
    "online_pct": 70,
    "sop_pct": 32,
    "ai": 22,
+   "write_class": "创意",
    "acts": [
     [
      "撰写─创意",
@@ -1386,6 +1422,7 @@
    "online_pct": 70,
    "sop_pct": 32,
    "ai": 22,
+   "write_class": "创意",
    "acts": [
     [
      "撰写─创意",
@@ -1425,6 +1462,7 @@
    "online_pct": 30,
    "sop_pct": 75,
    "ai": 22,
+   "write_class": "创意",
    "acts": [
     [
      "现场",
@@ -1464,6 +1502,7 @@
    "online_pct": 40,
    "sop_pct": 50,
    "ai": 20,
+   "write_class": "创意",
    "acts": [
     [
      "撰写─创意",
@@ -1503,6 +1542,7 @@
    "online_pct": 40,
    "sop_pct": 50,
    "ai": 20,
+   "write_class": "创意",
    "acts": [
     [
      "撰写─创意",
@@ -1542,6 +1582,7 @@
    "online_pct": 50,
    "sop_pct": 35,
    "ai": 18,
+   "write_class": "创意",
    "acts": [
     [
      "判断决策",
@@ -1581,6 +1622,7 @@
    "online_pct": 50,
    "sop_pct": 35,
    "ai": 18,
+   "write_class": "创意",
    "acts": [
     [
      "现场",
@@ -1624,6 +1666,7 @@
    "online_pct": 20,
    "sop_pct": 88,
    "ai": 18,
+   "write_class": "创意",
    "acts": [
     [
      "现场",
@@ -1659,6 +1702,7 @@
    "online_pct": 30,
    "sop_pct": 58,
    "ai": 18,
+   "write_class": "创意",
    "acts": [
     [
      "判断决策",
@@ -1702,6 +1746,7 @@
    "online_pct": 20,
    "sop_pct": 50,
    "ai": 10,
+   "write_class": "创意",
    "acts": [
     [
      "判断决策",
@@ -1741,6 +1786,7 @@
    "online_pct": 40,
    "sop_pct": 25,
    "ai": 10,
+   "write_class": "创意",
    "acts": [
     [
      "现场",
@@ -1776,6 +1822,7 @@
    "online_pct": 10,
    "sop_pct": 100,
    "ai": 10,
+   "write_class": "创意",
    "acts": [
     [
      "现场",
@@ -1811,6 +1858,7 @@
    "online_pct": 10,
    "sop_pct": 75,
    "ai": 8,
+   "write_class": "创意",
    "acts": [
     [
      "判断决策",
@@ -1846,6 +1894,7 @@
    "online_pct": 10,
    "sop_pct": 25,
    "ai": 2,
+   "write_class": "创意",
    "acts": [
     [
      "判断决策",
@@ -1885,6 +1934,7 @@
    "online_pct": 10,
    "sop_pct": 25,
    "ai": 2,
+   "write_class": "创意",
    "acts": [
     [
      "判断决策",
@@ -1924,6 +1974,7 @@
    "online_pct": 10,
    "sop_pct": 25,
    "ai": 2,
+   "write_class": "创意",
    "acts": [
     [
      "现场",

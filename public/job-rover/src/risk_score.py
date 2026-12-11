@@ -1,4 +1,4 @@
-"""AI 替代风险打分：活动字典与计算函数（唯一真源）
+﻿"""AI 替代风险打分：活动字典与计算函数（唯一真源）
 
 口径（2026-12-08 定稿，经 20 条 A/B 重测，平均偏差 1.75 分）：
   风险 = 线上占比 × SOP 程度 ÷ 100
@@ -73,7 +73,9 @@ def validate(activities):
 import re as _re
 
 _R_TRANS = _re.compile(r"翻译|本地化|译审")
-_R_PM = _re.compile(r"产品经理|产品总监")
+_R_PD = _re.compile(r"产品总监")
+_R_PM = _re.compile(r"产品经理")
+_R_RM = _re.compile(r"客户经理|客户关系")
 _R_IT_CODE = _re.compile(r"研发|开发")
 _R_IT_DOC = _re.compile(r"安全")
 _R_IT_PRE = _re.compile(r"售前|解决方案")
@@ -93,7 +95,15 @@ def classify_write(norm, cat=""):
     """返回 创意 / 代码 / 材料 / 翻译 四者之一。"""
     if _R_TRANS.search(norm):
         return "翻译"
+    # 产品总监定方向（无先例）→ 创意；产品经理写 PRD（有模板）→ 材料。
+    # 2026-12-11 A/B 分歧裁决：总监按创意，经理按材料。
+    if _R_PD.search(norm):
+        return "创意"
     if _R_PM.search(norm):
+        return "材料"
+    # 客户经理家族：书面产出是结案报告 / 授信材料 / 协议，有模板且事实来自项目 → 材料。
+    # 只改 客户经理 会造成 高级客户经理 与它差 5 分，故整族同判。
+    if _R_RM.search(norm):
         return "材料"
     if cat == "IT":
         if _R_IT_CODE.search(norm):

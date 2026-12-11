@@ -4597,7 +4597,7 @@
    "salary": 95.0,
    "sal_lo": 70.0,
    "sal_hi": 130.0,
-   "ai": 12,
+   "ai": 10,
    "busy": 80,
    "src": "co",
    "hourly": 344.2,
@@ -4609,7 +4609,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 40,
-   "sop_pct": 31
+   "sop_pct": 25
   },
   {
    "name": "产品总监",
@@ -4622,7 +4622,7 @@
    "salary": 80.0,
    "sal_lo": 60.0,
    "sal_hi": 95.0,
-   "ai": 12,
+   "ai": 10,
    "busy": 80,
    "src": "co",
    "hourly": 289.9,
@@ -4634,7 +4634,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 40,
-   "sop_pct": 31
+   "sop_pct": 25
   },
   {
    "name": "产品经理",
@@ -10847,7 +10847,7 @@
    "salary": 80.0,
    "sal_lo": 70.0,
    "sal_hi": 100.0,
-   "ai": 18,
+   "ai": 12,
    "busy": 72,
    "src": "co",
    "hourly": 300.3,
@@ -10859,7 +10859,7 @@
    "quad": "高薪且稳",
    "ai_old": 26,
    "online_pct": 50,
-   "sop_pct": 35
+   "sop_pct": 25
   },
   {
    "name": "APP产品总监",
@@ -10872,7 +10872,7 @@
    "salary": 60.0,
    "sal_lo": 50.0,
    "sal_hi": 70.0,
-   "ai": 18,
+   "ai": 12,
    "busy": 72,
    "src": "co",
    "hourly": 225.2,
@@ -10884,7 +10884,7 @@
    "quad": "高薪且稳",
    "ai_old": 26,
    "online_pct": 50,
-   "sop_pct": 35
+   "sop_pct": 25
   },
   {
    "name": "全国市场总监",
@@ -11297,7 +11297,7 @@
    "salary": 80.0,
    "sal_lo": 60.0,
    "sal_hi": 120.0,
-   "ai": 18,
+   "ai": 12,
    "busy": 72,
    "src": "co",
    "hourly": 300.3,
@@ -11309,7 +11309,7 @@
    "quad": "高薪且稳",
    "ai_old": 26,
    "online_pct": 50,
-   "sop_pct": 35
+   "sop_pct": 25
   },
   {
    "name": "车联网产品总监",
@@ -11322,7 +11322,7 @@
    "salary": 50.0,
    "sal_lo": 40.0,
    "sal_hi": 60.0,
-   "ai": 18,
+   "ai": 12,
    "busy": 72,
    "src": "co",
    "hourly": 187.7,
@@ -11334,7 +11334,7 @@
    "quad": "高薪且稳",
    "ai_old": 26,
    "online_pct": 50,
-   "sop_pct": 35
+   "sop_pct": 25
   },
   {
    "name": "车载娱乐系统总监\\专家",
@@ -11797,7 +11797,7 @@
    "salary": 100.0,
    "sal_lo": 80.0,
    "sal_hi": 120.0,
-   "ai": 18,
+   "ai": 12,
    "busy": 72,
    "src": "co",
    "hourly": 375.4,
@@ -11809,7 +11809,7 @@
    "quad": "高薪且稳",
    "ai_old": 26,
    "online_pct": 50,
-   "sop_pct": 35
+   "sop_pct": 25
   },
   {
    "name": "自动驾驶产品总监",
@@ -11822,7 +11822,7 @@
    "salary": 60.0,
    "sal_lo": 50.0,
    "sal_hi": 80.0,
-   "ai": 18,
+   "ai": 12,
    "busy": 72,
    "src": "co",
    "hourly": 225.2,
@@ -11834,7 +11834,7 @@
    "quad": "高薪且稳",
    "ai_old": 26,
    "online_pct": 50,
-   "sop_pct": 35
+   "sop_pct": 25
   },
   {
    "name": "自动驾驶研发总监",
@@ -18447,7 +18447,7 @@
    "salary": 80.0,
    "sal_lo": 60.0,
    "sal_hi": 100.0,
-   "ai": 12,
+   "ai": 10,
    "busy": 86,
    "src": "co",
    "hourly": 282.5,
@@ -18459,7 +18459,7 @@
    "quad": "高薪且稳",
    "ai_old": 21,
    "online_pct": 40,
-   "sop_pct": 31
+   "sop_pct": 25
   },
   {
    "name": "产品总监",
@@ -18472,7 +18472,7 @@
    "salary": 60.0,
    "sal_lo": 40.0,
    "sal_hi": 80.0,
-   "ai": 12,
+   "ai": 10,
    "busy": 86,
    "src": "co",
    "hourly": 211.9,
@@ -18484,7 +18484,7 @@
    "quad": "高薪且稳",
    "ai_old": 21,
    "online_pct": 40,
-   "sop_pct": 31
+   "sop_pct": 25
   },
   {
    "name": "产品经理",
@@ -23647,7 +23647,7 @@
    "salary": 100.0,
    "sal_lo": 70.0,
    "sal_hi": 124.0,
-   "ai": 12,
+   "ai": 10,
    "busy": 80,
    "src": "co",
    "hourly": 362.3,
@@ -23659,7 +23659,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 40,
-   "sop_pct": 31
+   "sop_pct": 25
   },
   {
    "name": "产品总监",
@@ -23672,7 +23672,7 @@
    "salary": 65.0,
    "sal_lo": 54.0,
    "sal_hi": 76.0,
-   "ai": 12,
+   "ai": 10,
    "busy": 80,
    "src": "co",
    "hourly": 235.5,
@@ -23684,7 +23684,7 @@
    "quad": "高薪且稳",
    "ai_old": 2,
    "online_pct": 40,
-   "sop_pct": 31
+   "sop_pct": 25
   },
   {
    "name": "商务拓展总监",
@@ -28897,7 +28897,7 @@
    "salary": 70.0,
    "sal_lo": 50.0,
    "sal_hi": 90.0,
-   "ai": 18,
+   "ai": 12,
    "busy": 72,
    "src": "co",
    "hourly": 262.8,
@@ -28909,7 +28909,7 @@
    "quad": "高薪且稳",
    "ai_old": 26,
    "online_pct": 50,
-   "sop_pct": 35
+   "sop_pct": 25
   },
   {
    "name": "车联网产品总监",
@@ -28922,7 +28922,7 @@
    "salary": 50.0,
    "sal_lo": 40.0,
    "sal_hi": 60.0,
-   "ai": 18,
+   "ai": 12,
    "busy": 72,
    "src": "co",
    "hourly": 187.7,
@@ -28934,7 +28934,7 @@
    "quad": "高薪且稳",
    "ai_old": 26,
    "online_pct": 50,
-   "sop_pct": 35
+   "sop_pct": 25
   },
   {
    "name": "UI/UE设计师",
@@ -29697,7 +29697,7 @@
    "salary": 80.0,
    "sal_lo": 70.0,
    "sal_hi": 100.0,
-   "ai": 30,
+   "ai": 22,
    "busy": 94,
    "src": "co",
    "hourly": 273.2,
@@ -29709,7 +29709,7 @@
    "quad": "高薪且稳",
    "ai_old": 48,
    "online_pct": 60,
-   "sop_pct": 50
+   "sop_pct": 38
   },
   {
    "name": "产品总监",
@@ -29722,7 +29722,7 @@
    "salary": 70.0,
    "sal_lo": 60.0,
    "sal_hi": 90.0,
-   "ai": 30,
+   "ai": 22,
    "busy": 94,
    "src": "co",
    "hourly": 239.1,
@@ -29734,7 +29734,7 @@
    "quad": "高薪且稳",
    "ai_old": 48,
    "online_pct": 60,
-   "sop_pct": 50
+   "sop_pct": 38
   },
   {
    "name": "产品经理",
@@ -37847,7 +37847,7 @@
    "salary": 16.0,
    "sal_lo": 10.0,
    "sal_hi": 20.0,
-   "ai": 35,
+   "ai": 40,
    "busy": 81,
    "src": "co",
    "hourly": 57.7,
@@ -37859,7 +37859,7 @@
    "quad": "暂时稳",
    "ai_old": 14,
    "online_pct": 60,
-   "sop_pct": 58
+   "sop_pct": 67
   },
   {
    "name": "客户经理",
@@ -37872,7 +37872,7 @@
    "salary": 11.2,
    "sal_lo": 7.0,
    "sal_hi": 14.0,
-   "ai": 35,
+   "ai": 40,
    "busy": 81,
    "src": "co",
    "hourly": 40.4,
@@ -37884,7 +37884,7 @@
    "quad": "暂时稳",
    "ai_old": 14,
    "online_pct": 60,
-   "sop_pct": 58
+   "sop_pct": 67
   },
   {
    "name": "创意群总监",
@@ -38097,7 +38097,7 @@
    "salary": 24.0,
    "sal_lo": 18.0,
    "sal_hi": 30.0,
-   "ai": 35,
+   "ai": 40,
    "busy": 81,
    "src": "co",
    "hourly": 86.6,
@@ -38109,7 +38109,7 @@
    "quad": "高薪且稳",
    "ai_old": 14,
    "online_pct": 60,
-   "sop_pct": 58
+   "sop_pct": 67
   },
   {
    "name": "高级客户经理",
@@ -38122,7 +38122,7 @@
    "salary": 14.0,
    "sal_lo": 10.5,
    "sal_hi": 24.5,
-   "ai": 35,
+   "ai": 40,
    "busy": 81,
    "src": "co",
    "hourly": 50.5,
@@ -38134,7 +38134,7 @@
    "quad": "暂时稳",
    "ai_old": 14,
    "online_pct": 60,
-   "sop_pct": 58
+   "sop_pct": 67
   },
   {
    "name": "媒介总监",
@@ -41347,7 +41347,7 @@
    "salary": 60.0,
    "sal_lo": 40.0,
    "sal_hi": 90.0,
-   "ai": 30,
+   "ai": 22,
    "busy": 86,
    "src": "co",
    "hourly": 211.9,
@@ -41359,7 +41359,7 @@
    "quad": "高薪且稳",
    "ai_old": 42,
    "online_pct": 60,
-   "sop_pct": 50
+   "sop_pct": 38
   },
   {
    "name": "产品总监",
@@ -41372,7 +41372,7 @@
    "salary": 36.0,
    "sal_lo": 24.0,
    "sal_hi": 50.0,
-   "ai": 30,
+   "ai": 22,
    "busy": 86,
    "src": "co",
    "hourly": 127.1,
@@ -41384,7 +41384,7 @@
    "quad": "高薪且稳",
    "ai_old": 42,
    "online_pct": 60,
-   "sop_pct": 50
+   "sop_pct": 38
   },
   {
    "name": "产品经理",
@@ -48297,7 +48297,7 @@
    "salary": 60.0,
    "sal_lo": 36.0,
    "sal_hi": 84.0,
-   "ai": 15,
+   "ai": 10,
    "busy": 81,
    "src": "rs",
    "hourly": 216.5,
@@ -48309,7 +48309,7 @@
    "quad": "高薪且稳",
    "ai_old": 14,
    "online_pct": 40,
-   "sop_pct": 38
+   "sop_pct": 25
   },
   {
    "name": "产品经理",

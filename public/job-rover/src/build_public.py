@@ -99,7 +99,7 @@ for name, seq, gross, acts in ROWS:
         "salary": gross,
         "salary_net": round(gross / GROSS_K, 1) if not fixed else round(gross * 0.92, 1),
         "salary_region": {k: round(gross * v, 1) for k, v in REGION.items()},
-        "online_pct": on, "sop_pct": sop, "ai": ai,
+        "online_pct": on, "sop_pct": sop, "ai": ai, "write_class": wcls,
         "acts": [[a, h] for a, h in acts],
     })
 
