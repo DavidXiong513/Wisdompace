@@ -156,6 +156,10 @@ body:not(.gig) #gigView{display:none}
 body:not(.pub) #pubView{display:none}
 body.gig #pubView,body.pub #gigView{display:none}
 #pubView .card{padding:14px 16px}
+.pubtools{display:flex;gap:10px;align-items:center;margin:0 0 10px}
+.pubtools .search{flex:1}
+.pubcount{font-size:12px;color:var(--sub);white-space:nowrap;font-variant-numeric:tabular-nums}
+.pubempty{padding:26px 0;text-align:center;font-size:13px;color:#a89f97}
 .pubhead,.pubrow{display:grid;grid-template-columns:minmax(92px,38%) 1fr 36px 52px;gap:9px;align-items:center}
 .pubhead{font-size:11px;color:#a89f97;padding:0 0 6px;border-bottom:1px solid #f0eae5;margin-bottom:4px}
 .pubhead .r{text-align:right}.pubhead span:first-child{text-align:right}.seg button{white-space:nowrap}#pubRegion{overflow-x:auto;-webkit-overflow-scrolling:touch}
@@ -242,6 +246,10 @@ body.gig #pubView,body.pub #gigView{display:none}
 
   <div id="pubView">
     <section class="card">
+      <div class="pubtools">
+        <input class="search" id="pubq" placeholder="搜岗位，如「教师」「科员」「村」「医院」" autocomplete="off" spellcheck="false">
+        <span class="pubcount" id="pubcount"></span>
+      </div>
       <div class="seg" id="pubRegion" style="margin:0 0 10px"></div>
       <div class="pubhead"><span>岗位</span><span></span><span class="r">风险</span><span class="r">税前</span></div>
       <div id="pubplot" class="pubrows"></div>
@@ -902,10 +910,31 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
   /* ── 体制内视图：横向条形（30 条按风险排序），可切地区档 ── */
   const PUB=data.pub;
   let pubKey=null;
+  let pubQ='';
+  /* 同义词：让「大学」能搜到「高校讲师」，「老师」能搜到「…教师」。
+     51 行做过滤（企业视图 2020 点只打标签不过滤——那会丢掉上下文）。 */
+  const PUB_ALIAS=[['大学','高校'],['老师','教师'],['中学','中小学'],['小学','中小学'],
+    ['医生','医师'],['大夫','医师'],['医院','医师'],['学校','教师'],
+    ['事业编','事业单位'],['编内','事业单位'],
+    ['村长','村级'],['村干','村级'],['合同','聘任制'],['聘用','聘任制'],['临时','聘任制']];
+  function pubHit(j,q){
+    if(!q) return true;
+    const qs=[q];
+    PUB_ALIAS.forEach(([a,b])=>{ if(q.indexOf(a)>=0) qs.push(q.split(a).join(b)); });
+    const hay=(j.norm+' '+j.seq).toLowerCase();
+    return qs.some(t=>hay.indexOf(t.toLowerCase())>=0);
+  }
   function drawPub(){
     const el=document.getElementById('pubplot'); if(!el||!PUB||!pubKey) return;
     const k=PUB.meta.region_factor[pubKey];
-    el.innerHTML=PUB.jobs.map(j=>{
+    const list=PUB.jobs.filter(j=>pubHit(j,pubQ));
+    const cnt=document.getElementById('pubcount');
+    if(cnt) cnt.textContent = pubQ ? `显示 ${list.length} / ${PUB.jobs.length} 条` : `共 ${PUB.jobs.length} 条`;
+    if(!list.length){
+      el.innerHTML='<div class="pubempty">没有匹配的岗位。试试「教师」「科员」「村」「医」，或清空搜索</div>';
+      return;
+    }
+    el.innerHTML=list.map(j=>{
       const col=j.seq==='公务员'?'#8a6d3b':(j.seq==='村级'?'#9c6b6b':(j.seq==='聘任制'?'#8b8378':'#3f7d78'));
       const pay=(j.fixed?j.salary:j.salary*k).toFixed(1).replace('.0','');
       const net=(j.fixed?j.salary_net:j.salary_net*k).toFixed(1).replace('.0','');
@@ -926,6 +955,8 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
       [...box.children].forEach(x=>x.classList.remove('on'));
       b.classList.add('on'); pubKey=b.dataset.r; drawPub();
     });
+    const qi=document.getElementById('pubq');
+    if(qi) qi.addEventListener('input',()=>{ pubQ=qi.value.trim(); drawPub(); });
     const n=document.getElementById('pubnote');
     if(n) n.innerHTML='<b>口径</b>：一线城市税前年度总现金（含个人五险一金与个税），到手 = 税前 × 0.705。'
       +'地区档只改薪酬，不改风险分。<br><b>误差约 ±20%</b>：基本工资取自全国统一标准表（可核），'
