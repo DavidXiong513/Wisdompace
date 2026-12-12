@@ -232,6 +232,10 @@ body.gig #pubView,body.pub #gigView{display:none}
 
   <div id="gigView">
     <section class="card">
+      <div class="pubtools">
+        <input class="search" id="gigq" placeholder="搜零工，如「骑手」「开车」「保姆」「主播」" autocomplete="off" spellcheck="false">
+        <span class="pubcount" id="gigcount"></span>
+      </div>
       <div class="chips" id="gigchips" style="margin:0 0 6px"></div>
       <svg id="gigplot" viewBox="0 0 720 560" preserveAspectRatio="xMidYMid meet" aria-label="零工与灵活用工分布"></svg>
       <div class="giglegend">
@@ -794,6 +798,18 @@ data.pub={"meta":{"version":"public_v1","generated":"2026-12-10","total":51,"sal
   const NS='http://www.w3.org/2000/svg';
   const LADDER=[3,4,5,6,7,8,10,12,15,20,25,30,35,40,50,60,80,100,120,160,200,300,500,800,1200,1600];
   let sel='all', rzT=null;
+  /* 96 个点、名称长，原本一个名字都读不到（只能悬停，手机没法悬停）。
+     这里做「过滤 + 标注」：过滤后点少，才标得下名字。 */
+  let gq='';
+  const GIG_ALIAS=[['开车','司机'],['打车','网约车'],['外卖','骑手'],['快递','配送'],
+    ['送餐','骑手'],['阿姨','保洁'],['老师','教师'],['摆摊','摊'],['写手','作者']];
+  function gigHit(g){
+    if(!gq) return true;
+    const qs=[gq];
+    GIG_ALIAS.forEach(([a,b])=>{ if(gq.indexOf(a)>=0) qs.push(gq.split(a).join(b)); });
+    const hay=(g.name+' '+(g.cat||'')).toLowerCase();
+    return qs.some(t=>hay.indexOf(t.toLowerCase())>=0);
+  }
 
   const counts={};
   G.forEach(g=>{counts[g.cat]=(counts[g.cat]||0)+1;});
@@ -807,6 +823,9 @@ data.pub={"meta":{"version":"public_v1","generated":"2026-12-10","total":51,"sal
   }
   mkChip('all','全部',G.length);
   CATS.forEach(c=>mkChip(c.id,c.name,counts[c.id]||0));
+
+  const gqi=document.getElementById('gigq');
+  if(gqi) gqi.addEventListener('input',()=>{ gq=gqi.value.trim(); draw(); });
 
   function draw(){
     const box=el.parentElement.clientWidth-32;
@@ -846,9 +865,10 @@ data.pub={"meta":{"version":"public_v1","generated":"2026-12-10","total":51,"sal
     add('text',{x:13,y:T+ph/2,'text-anchor':'middle',class:'axis-t',
       transform:'rotate(-90 13 '+(T+ph/2)+')'},'到手时薪（元/时）→');
 
-    const list=G.filter(g=>(sel==='all'||g.cat===sel)&&g.hourly_lo!=null);
+    const list=G.filter(g=>(sel==='all'||g.cat===sel)&&g.hourly_lo!=null&&gigHit(g));
     // 待补薪酬的岗位：只知风险度、不知时薪，在底部画短竖线，避免「右上角一片空白」被误读成没有高风险零工
-    G.filter(g=>(sel==='all'||g.cat===sel)&&g.hourly_lo==null).forEach(g=>{
+    const pend=G.filter(g=>(sel==='all'||g.cat===sel)&&g.hourly_lo==null&&gigHit(g));
+    pend.forEach(g=>{
       const x=gx(g.ai);
       const m=add('line',{x1:x,y1:T+ph-7,x2:x,y2:T+ph,stroke:'#c9a3ae','stroke-width':2,'stroke-opacity':.75});
       const t=document.createElementNS(NS,'title');
@@ -892,7 +912,14 @@ data.pub={"meta":{"version":"public_v1","generated":"2026-12-10","total":51,"sal
       r.appendChild(t);
     });
 
+    /* 搜索命中时补标名称：点少了才标得下，96 个全标会糊成一片 */
+    if(gq){ list.forEach(g=>{ const ts=g.tier_split;
+      const y=ts? gy((ts.mid[0]+ts.mid[1])/2) : gy((g.hourly_lo+g.hourly_hi)/2);
+      add('text',{x:gx(g.ai)+8,y:y+3.5,'font-size':10,fill:'#6b625b'}, g.name); }); }
     const shown=list.length;
+    if(gq && !shown && !pend.length){ add('text',{x:L+pw/2,y:T+ph/2,'text-anchor':'middle','font-size':12,fill:'#a89f97'},'没有匹配的零工。试试「骑手」「司机」「保姆」「主播」'); }
+    const gc=document.getElementById('gigcount');
+    if(gc) gc.textContent = gq ? ('显示 '+shown+' / '+G.length+' 条') : ('共 '+G.length+' 条');
     note.innerHTML='涵盖三类：<b>零工</b>（按单 / 按时计酬）、<b>灵活用工</b>（含劳务派遣与外包）、<b>自由职业与自雇</b>（按项目或分成）。<br>'+
       '当前显示 <b>'+shown+'</b> 条；全库 '+G.length+' 条中，'+
       '有公开来源 <b>'+(META.sourced||0)+'</b> 条、暂挂行业均值 <b>'+(META.anchored||0)+
