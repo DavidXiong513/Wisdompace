@@ -200,9 +200,10 @@ body.gig #pubView,body.pub #gigView{display:none}
         <button data-k="hourly">时薪</button>
       </div>
       <div class="searchbox">
-        <input class="search" id="q" placeholder="搜岗位，如「结构工程师」" autocomplete="off" spellcheck="false">
+        <input class="search" id="q" placeholder="搜岗位，如「产品经理」「护士」「机械工程师」" autocomplete="off" spellcheck="false">
         <div class="sug" id="sug"></div>
       </div>
+      <span class="pubcount" id="empcount"></span>
       <label class="mini"><input type="checkbox" id="allLabels"> 显示全部名称</label>
     </div>
     <div class="chips" id="chips"></div>
@@ -449,7 +450,11 @@ function layout(){
     const isFocus = S.focus && f===S.focus;
     c.classList.toggle('ghost', !!S.focus && !isFocus);
     c.classList.toggle('dim', !vis && !S.focus);
-    c.style.display=inScope?'':'none';
+    /* 搜索时直接隐藏未命中的点（原先是调暗）。纵轴是固定 4–520，隐藏后位置完全可比，
+       不会像自动定域那样「过滤完像换了一张图」。其他筛选（门类/象限）仍只调暗。 */
+    const hideBySearch = !!S.search && !isMatch;
+    c.style.display=(inScope && !hideBySearch)?'':'none';
+    hit.style.display=hideBySearch?'none':'';
 
     const _b=5.0;
     const hotPt=S.sel===f||S.hover===i;
@@ -469,16 +474,31 @@ function layout(){
     t.classList.remove('show');
     pos.push({f,i,x,y,vis,t,isMatch});
   });
+  // 搜索计数与空态
+  {
+    const mc=pos.filter(o=>o.isMatch).length;
+    const ec=document.getElementById('empcount');
+    if(ec) ec.textContent = S.search ? ('显示 '+mc+' / '+F.length+' 条') : ('共 '+F.length+' 条');
+    if(S.search && !mc){
+      const t=document.createElementNS('http://www.w3.org/2000/svg','text');
+      t.setAttribute('x',L+pw/2); t.setAttribute('y',T+ph/2);
+      t.setAttribute('text-anchor','middle'); t.setAttribute('font-size','12');
+      t.setAttribute('fill','#a89f97');
+      t.textContent='没有匹配的岗位。试试「经理」「工程师」「护士」，或清空搜索';
+      gEl.appendChild(t);
+    }
+  }
   // 标签避让：从上往下依次尝试 右 / 左 / 上 / 下
   const placed=[[L-4,T+ph-26,L+112,T+ph+6],[L+pw-112,T+ph-26,L+pw+18,T+ph+6]];
   const seenName=new Set();
   pos.slice().sort((a,b)=>a.y-b.y).forEach(o=>{
     const {f,x,y,vis,t,isMatch}=o;
+    if(S.search && !isMatch) return;   // 搜索时不给隐藏的点留标签
     const hot=(S.sel===f||S.hover===o.i);
     const small=W<520;
     const on = S.focus
       ? (o.f===S.focus)                                   // 聚焦时只留目标标签
-      : ((S.allLabels||hot||topMatch.has(o.i)||(!small&&AUTO.has(f.n)&&S.group==='all'&&!S.quad))&&vis);
+      : ((S.allLabels||hot||isMatch||topMatch.has(o.i)||(!small&&AUTO.has(f.n)&&S.group==='all'&&!S.quad))&&vis);
     if(!on) return;
     if(seenName.has(f.nm)) return;            // 同名岗位只标一次（选中项也去重）
     seenName.add(f.nm);
