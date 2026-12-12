@@ -40,6 +40,7 @@
    "ai": 85,
    "write_class": "材料",
    "audit_class": null,
+   "top": "录入、系统操作",
    "acts": [
     [
      "录入",
@@ -77,6 +78,7 @@
    "ai": 75,
    "write_class": "材料",
    "audit_class": null,
+   "top": "录入、系统操作",
    "acts": [
     [
      "录入",
@@ -114,6 +116,7 @@
    "ai": 73,
    "write_class": "材料",
    "audit_class": null,
+   "top": "系统操作、审核",
    "acts": [
     [
      "系统操作",
@@ -155,6 +158,7 @@
    "ai": 65,
    "write_class": "材料",
    "audit_class": null,
+   "top": "系统操作、录入",
    "acts": [
     [
      "撰写─材料",
@@ -192,6 +196,7 @@
    "ai": 65,
    "write_class": "材料",
    "audit_class": null,
+   "top": "系统操作、录入",
    "acts": [
     [
      "撰写─材料",
@@ -229,6 +234,7 @@
    "ai": 65,
    "write_class": "材料",
    "audit_class": null,
+   "top": "录入、核算",
    "acts": [
     [
      "录入",
@@ -270,6 +276,7 @@
    "ai": 50,
    "write_class": "创意",
    "audit_class": null,
+   "top": "录入",
    "acts": [
     [
      "录入",
@@ -303,6 +310,7 @@
    "ai": 48,
    "write_class": "创意",
    "audit_class": null,
+   "top": "系统操作、审核",
    "acts": [
     [
      "撰写─创意",
@@ -344,6 +352,7 @@
    "ai": 48,
    "write_class": "创意",
    "audit_class": null,
+   "top": "系统操作、审核",
    "acts": [
     [
      "审核",
@@ -385,6 +394,7 @@
    "ai": 42,
    "write_class": "创意",
    "audit_class": null,
+   "top": "系统操作、审核",
    "acts": [
     [
      "系统操作",
@@ -426,6 +436,7 @@
    "ai": 42,
    "write_class": "创意",
    "audit_class": "专业",
+   "top": "系统操作、审核（专业）",
    "acts": [
     [
      "现场",
@@ -463,6 +474,7 @@
    "ai": 38,
    "write_class": "材料",
    "audit_class": null,
+   "top": "系统操作、撰写（材料）",
    "acts": [
     [
      "现场",
@@ -504,6 +516,7 @@
    "ai": 35,
    "write_class": "创意",
    "audit_class": null,
+   "top": "系统操作、审核",
    "acts": [
     [
      "撰写─创意",
@@ -545,6 +558,7 @@
    "ai": 35,
    "write_class": "创意",
    "audit_class": null,
+   "top": "系统操作、演示",
    "acts": [
     [
      "演示",
@@ -586,6 +600,7 @@
    "ai": 32,
    "write_class": "创意",
    "audit_class": null,
+   "top": "系统操作、审核",
    "acts": [
     [
      "撰写─创意",
@@ -631,6 +646,7 @@
    "ai": 32,
    "write_class": "创意",
    "audit_class": null,
+   "top": "演示、检索",
    "acts": [
     [
      "演示",
@@ -668,6 +684,7 @@
    "ai": 32,
    "write_class": "创意",
    "audit_class": null,
+   "top": "演示、检索",
    "acts": [
     [
      "演示",
@@ -709,6 +726,7 @@
    "ai": 32,
    "write_class": "创意",
    "audit_class": null,
+   "top": "录入",
    "acts": [
     [
      "现场",
@@ -746,6 +764,7 @@
    "ai": 32,
    "write_class": "创意",
    "audit_class": null,
+   "top": "录入、演示",
    "acts": [
     [
      "演示",
@@ -787,6 +806,7 @@
    "ai": 31,
    "write_class": "创意",
    "audit_class": "专业",
+   "top": "审核（专业）、检索",
    "acts": [
     [
      "审核─专业",
@@ -824,6 +844,7 @@
    "ai": 31,
    "write_class": "创意",
    "audit_class": "专业",
+   "top": "审核（专业）、检索",
    "acts": [
     [
      "审核─专业",
@@ -861,6 +882,7 @@
    "ai": 31,
    "write_class": "创意",
    "audit_class": "专业",
+   "top": "审核（专业）、检索",
    "acts": [
     [
      "审核─专业",
@@ -902,6 +924,7 @@
    "ai": 31,
    "write_class": "创意",
    "audit_class": "专业",
+   "top": "审核（专业）、检索",
    "acts": [
     [
      "审核─专业",
@@ -943,6 +966,7 @@
    "ai": 30,
    "write_class": "创意",
    "audit_class": null,
+   "top": "检索、演示",
    "acts": [
     [
      "撰写─创意",
@@ -984,6 +1008,7 @@
    "ai": 30,
    "write_class": "创意",
    "audit_class": null,
+   "top": "录入",
    "acts": [
     [
      "现场",
@@ -1021,6 +1046,7 @@
    "ai": 30,
    "write_class": "创意",
    "audit_class": null,
+   "top": "系统操作",
    "acts": [
     [
      "撰写─创意",
@@ -1062,6 +1088,7 @@
    "ai": 30,
    "write_class": "创意",
    "audit_class": null,
+   "top": "录入",
    "acts": [
     [
      "现场",
@@ -1099,6 +1126,7 @@
    "ai": 28,
    "write_class": "创意",
    "audit_class": null,
+   "top": "检索",
    "acts": [
     [
      "撰写─创意",
@@ -1136,6 +1164,7 @@
    "ai": 28,
    "write_class": "创意",
    "audit_class": null,
+   "top": "录入",
    "acts": [
     [
      "撰写─创意",
@@ -1177,6 +1206,7 @@
    "ai": 27,
    "write_class": "创意",
    "audit_class": null,
+   "top": "演示、审核",
    "acts": [
     [
      "现场",
@@ -1218,6 +1248,7 @@
    "ai": 27,
    "write_class": "创意",
    "audit_class": null,
+   "top": "演示、审核",
    "acts": [
     [
      "现场",
@@ -1259,6 +1290,7 @@
    "ai": 25,
    "write_class": "创意",
    "audit_class": null,
+   "top": "系统操作",
    "acts": [
     [
      "现场",
@@ -1296,6 +1328,7 @@
    "ai": 25,
    "write_class": "创意",
    "audit_class": null,
+   "top": "系统操作",
    "acts": [
     [
      "撰写─创意",
@@ -1341,6 +1374,7 @@
    "ai": 25,
    "write_class": "创意",
    "audit_class": null,
+   "top": "录入",
    "acts": [
     [
      "现场",
@@ -1378,6 +1412,7 @@
    "ai": 22,
    "write_class": "创意",
    "audit_class": null,
+   "top": "录入",
    "acts": [
     [
      "沟通协调",
@@ -1419,6 +1454,7 @@
    "ai": 22,
    "write_class": "创意",
    "audit_class": null,
+   "top": "演示",
    "acts": [
     [
      "撰写─创意",
@@ -1460,6 +1496,7 @@
    "ai": 22,
    "write_class": "创意",
    "audit_class": null,
+   "top": "演示",
    "acts": [
     [
      "撰写─创意",
@@ -1501,6 +1538,7 @@
    "ai": 22,
    "write_class": "创意",
    "audit_class": null,
+   "top": "录入",
    "acts": [
     [
      "现场",
@@ -1542,6 +1580,7 @@
    "ai": 20,
    "write_class": "创意",
    "audit_class": null,
+   "top": "审核",
    "acts": [
     [
      "撰写─创意",
@@ -1583,6 +1622,7 @@
    "ai": 20,
    "write_class": "创意",
    "audit_class": null,
+   "top": "审核",
    "acts": [
     [
      "撰写─创意",
@@ -1624,6 +1664,7 @@
    "ai": 18,
    "write_class": "创意",
    "audit_class": null,
+   "top": "检索",
    "acts": [
     [
      "判断决策",
@@ -1665,6 +1706,7 @@
    "ai": 18,
    "write_class": "创意",
    "audit_class": null,
+   "top": "演示",
    "acts": [
     [
      "现场",
@@ -1710,6 +1752,7 @@
    "ai": 18,
    "write_class": "创意",
    "audit_class": null,
+   "top": "系统操作、审核",
    "acts": [
     [
      "现场",
@@ -1747,6 +1790,7 @@
    "ai": 18,
    "write_class": "创意",
    "audit_class": null,
+   "top": "审核",
    "acts": [
     [
      "判断决策",
@@ -1792,6 +1836,7 @@
    "ai": 10,
    "write_class": "创意",
    "audit_class": null,
+   "top": "审核",
    "acts": [
     [
      "判断决策",
@@ -1833,6 +1878,7 @@
    "ai": 10,
    "write_class": "创意",
    "audit_class": null,
+   "top": "撰写（创意）、分析",
    "acts": [
     [
      "现场",
@@ -1870,6 +1916,7 @@
    "ai": 10,
    "write_class": "创意",
    "audit_class": null,
+   "top": "录入",
    "acts": [
     [
      "现场",
@@ -1907,6 +1954,7 @@
    "ai": 8,
    "write_class": "创意",
    "audit_class": null,
+   "top": "审核",
    "acts": [
     [
      "判断决策",
@@ -1944,6 +1992,7 @@
    "ai": 2,
    "write_class": "创意",
    "audit_class": null,
+   "top": "撰写（创意）",
    "acts": [
     [
      "判断决策",
@@ -1985,6 +2034,7 @@
    "ai": 2,
    "write_class": "创意",
    "audit_class": null,
+   "top": "撰写（创意）",
    "acts": [
     [
      "判断决策",
@@ -2026,6 +2076,7 @@
    "ai": 2,
    "write_class": "创意",
    "audit_class": null,
+   "top": "撰写（创意）",
    "acts": [
     [
      "现场",

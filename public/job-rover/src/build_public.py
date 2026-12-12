@@ -13,7 +13,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from risk_score import risk_score, validate, split_write, split_audit
+from risk_score import risk_score, validate, split_write, split_audit, top_tasks
 
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "acts_public_v1.json")
 
@@ -92,6 +92,7 @@ out = []
 for name, seq, gross, acts in ROWS:
     acts, wcls = split_write(acts, name, "体制内")
     acts, acls = split_audit(acts, name)
+    tsk = top_tasks(acts)
     validate(acts)
     ai, on, sop = risk_score(acts)
     fixed = seq == "村级"          # 村级按补贴制发放，直接给本地区实际值，不乘地区系数
@@ -100,7 +101,7 @@ for name, seq, gross, acts in ROWS:
         "salary": gross,
         "salary_net": round(gross / GROSS_K, 1) if not fixed else round(gross * 0.92, 1),
         "salary_region": {k: round(gross * v, 1) for k, v in REGION.items()},
-        "online_pct": on, "sop_pct": sop, "ai": ai, "write_class": wcls, "audit_class": acls,
+        "online_pct": on, "sop_pct": sop, "ai": ai, "write_class": wcls, "audit_class": acls, "top": tsk,
         "acts": [[a, h] for a, h in acts],
     })
 
@@ -129,3 +130,4 @@ print(f"写入 {OUT}（{len(out)} 条）")
 print(f"风险分 中位 {vals[len(vals)//2]}｜范围 {vals[0]}–{vals[-1]}")
 sal = sorted(x["salary"] for x in out)
 print(f"薪酬 税前现金 {sal[0]}–{sal[-1]} 万｜中位 {sal[len(sal)//2]} 万｜到手中位 {round(sal[len(sal)//2]/GROSS_K,1)} 万")
+

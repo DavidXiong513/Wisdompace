@@ -167,6 +167,9 @@ body.gig #pubView,body.pub #gigView{display:none}
 .pubrow .nm{color:#4a423c;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .pubrow .track{height:10px;border-radius:2px;background:#f4efea;overflow:hidden}
 .pubrow .track i{display:block;height:100%;border-radius:2px}
+.pubrow .tk{display:none;grid-column:1/-1;font-size:11.5px;color:#8a7f76;padding:1px 0 3px}
+.pubrow.open .tk{display:block}
+.pubrow{cursor:pointer}
 .pubrow .sc{font-size:11.5px;color:#8a7f76;text-align:right;font-variant-numeric:tabular-nums}
 .pubrow .pay{font-size:11.5px;color:#6b625b;text-align:right;font-variant-numeric:tabular-nums}
 @media(max-width:520px){.pubhead,.pubrow{grid-template-columns:minmax(96px,50%) 1fr 26px 42px;gap:5px;font-size:12px}}
@@ -296,7 +299,7 @@ const QSAY={'高薪且稳':'钱到手了，护城河也还在。这是最舒服�
 const KEY=['飞机机长/副机长','首席执行官CEO/总裁/总经理','外科医生','牙科医生','软件工程师','架构师','算法工程师','大学教师/教授','公务员/事业单位人员','房地产销售人员','护士/护理人员','农艺师','客户服务专员/助理','运营经理/主管','电脑操作/打字/录入员','内科医生'];
 
 const F=data.rows.map(r=>({n:r[0],sal:r[1],ai:r[2],busy:r[3],hourly:r[4],
-  g:r[5],cat:r[6],tier:r[7],city:r[8],ind:r[9],lo:r[10],hi:r[11],src:r[12],ct:r[13],ind2:r[14],sec:r[15],al:r[16],nm:r[17],
+  g:r[5],cat:r[6],tier:r[7],city:r[8],ind:r[9],lo:r[10],hi:r[11],src:r[12],ct:r[13],ind2:r[14],sec:r[15],al:r[16],nm:r[17],top:r[18]||'',
   q:(r[1]>=24?(r[2]>=55?'高薪高危':'高薪且稳'):(r[2]>=55?'低薪高危':'暂时稳'))}));
 
 const MED=data.median_hourly;
@@ -560,7 +563,7 @@ function drawDetail(){
       <div><div class="k">AI 替代风险</div><div class="v">${f.ai}<small>/100</small></div></div>
       <div><div class="k">工作强度</div><div class="v">${f.busy}<small>/100</small></div></div>
     </div>
-    <div style="margin-top:8px;font-size:12px;color:#8a7f77">薪酬带宽 ${f.lo} – ${f.hi} 万（报告低/高值）</div>
+    <div style="margin-top:8px;font-size:12px;color:#6b625b">${f.top?'<b>最易被接走</b>：'+f.top:''}</div><div style="margin-top:6px;font-size:12px;color:#8a7f77">薪酬带宽 ${f.lo} – ${f.hi} 万（报告低/高值）</div>
     <div class="say">${QSAY[f.q]}<br><span style="color:#8a7f77;font-size:12px">
       时薪是中位的 ${(f.hourly/MED).toFixed(2)} 倍，在 ${F.length} 个岗位里排第 ${F.length-better} 高；估算年工时 ${Math.round(1800+12*f.busy)} 小时。</span></div>
     <div class="meta">${f.sec?f.sec.replace('产业-','产业 · ')+' / ':''}${f.ind2||''}　·　${f.ct||''}　·　${f.cat}　·　${f.src==='md'
@@ -811,6 +814,8 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
   const G=(data.gig&&data.gig.gigs)||[];
   const CATS=(data.gig&&data.gig.cats)||[];
   const META=(data.gig&&data.gig.meta)||{};
+  const GIG_TOP={A:'接单派单',B:'调度导航',C:'接单匹配与工时结算',D:'点单收银',E:'剪辑字幕与选题',F:'接单与报价',G:'资料整理与初稿',H:'商品上架与客服',I:'考勤与报表',J:'派工记账',K:'排课与批改',L:'标注与清洗'};
+  G.forEach(g=>{ g.top=GIG_TOP[g.cat]||''; });
   const el=document.getElementById('gigplot');
   if(!el||!G.length) return;
   const chips=document.getElementById('gigchips');
@@ -892,7 +897,7 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
       const x=gx(g.ai);
       const m=add('line',{x1:x,y1:T+ph-7,x2:x,y2:T+ph,stroke:'#c9a3ae','stroke-width':2,'stroke-opacity':.75});
       const t=document.createElementNS(NS,'title');
-      t.textContent=g.name+'｜薪酬待补｜风险 '+g.ai;
+      t.textContent=g.name+'｜薪酬待补｜风险 '+g.ai+(g.top?'｜最易被接走：'+g.top:'');
       m.appendChild(t);
     });
     list.forEach(g=>{
@@ -917,7 +922,7 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
         const ti=document.createElementNS(NS,'title');
         ti.textContent=g.name+'｜底部 '+ts.base[0]+'–'+ts.base[1]+' 元/时（'+ts.share.base+'%）'
           +'｜中间 '+ts.mid[0]+'–'+ts.mid[1]+'（'+ts.share.mid+'%）'
-          +'｜头部 '+ts.top[0]+'+（'+ts.share.top+'%）';
+          +'｜头部 '+ts.top[0]+'+（'+ts.share.top+'%）'+(g.top?'｜最易被接走：'+g.top:'');
         dot.appendChild(ti);
         return;
       }
@@ -928,7 +933,7 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
         'fill-opacity':solid?0.78:0});
       r.style.cursor='pointer';
       const t=document.createElementNS(NS,'title');
-      t.textContent=g.name+'｜'+g.hourly_lo+'–'+g.hourly_hi+' 元/时｜风险 '+g.ai+'｜'+g.basis;
+      t.textContent=g.name+'｜'+g.hourly_lo+'–'+g.hourly_hi+' 元/时｜风险 '+g.ai+'｜'+g.basis+(g.top?'｜最易被接走：'+g.top:'');
       r.appendChild(t);
     });
 
@@ -948,7 +953,7 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
       '横轴为<b>AI 替代风险（粗估）</b>：衡量岗位任务被 AI 完成的比例，<b>不是失业概率</b>。'+
       'PwC 2025 晴雨表显示高暴露岗位 2019–2024 就业仍增 38%——暴露不等于被替代。<br>'+
       '<b>主播、网文、翻译、律师</b> 4 条画的是三层收入（底部／中间／头部），竖线跨度就是分化程度：'+
-      '主播和网文底部到头部差 40–100 倍，翻译只有 5–8 倍。其余岗位仍是单点，数据不足以拆层。';
+      '主播和网文底部到头部差 40–100 倍，翻译只有 5–8 倍。其余岗位仍是单点，数据不足以拆层。<br><b>最易被接走</b>：零工数据只到类别级，没有逐岗位活动清单，所以按类别给代表性答案——这类活儿的接单、派单、结算早就在平台侧自动化了，难替的是上门干活本身。';
   }
 
   draw();
@@ -988,7 +993,8 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
       return '<div class="pubrow" title="'+j.norm+'｜'+j.seq+'｜线上 '+j.online_pct+'% × SOP '+j.sop_pct
         +'%｜到手 '+net+' 万"><span class="nm">'+j.norm+'</span>'
         +'<span class="track"><i style="width:'+Math.max(1.5,j.ai)+'%;background:'+col+'"></i></span>'
-        +'<span class="sc">'+j.ai+'</span><span class="pay">'+pay+'万</span></div>';
+        +'<span class="sc">'+j.ai+'</span><span class="pay">'+pay+'万</span>'
+        +'<span class="tk">最易被接走：'+(j.top||'—')+'</span></div>';
     }).join('');
   }
   function initPub(){
@@ -1002,6 +1008,8 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
       [...box.children].forEach(x=>x.classList.remove('on'));
       b.classList.add('on'); pubKey=b.dataset.r; drawPub();
     });
+    const pe=document.getElementById('pubplot');
+    if(pe) pe.addEventListener('click',e=>{const r=e.target.closest('.pubrow'); if(r) r.classList.toggle('open');});
     const qi=document.getElementById('pubq');
     if(qi) qi.addEventListener('input',()=>{ pubQ=qi.value.trim(); drawPub(); });
     const n=document.getElementById('pubnote');
@@ -1049,3 +1057,10 @@ requestAnimationFrame(()=>requestAnimationFrame(()=>gEl.classList.remove('noanim
 </script>
 </body>
 </html>
+
+
+
+
+
+
+

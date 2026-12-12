@@ -8,7 +8,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-from risk_score import risk_score, validate, split_write, split_audit
+from risk_score import risk_score, validate, split_write, split_audit, top_tasks
 
 JOB = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(JOB, "data")
@@ -689,6 +689,7 @@ def main():
         acts = lookup(j["cat"], j["norm"])
         acts, wcls = split_write(acts, j["norm"], j["cat"])
         acts, acls = split_audit(acts, j["norm"])
+        tsk = top_tasks(acts)
         validate(acts)
         new_ai, on, sop = risk_score(acts)
         out.append({
@@ -701,7 +702,7 @@ def main():
             "sop_pct": sop,
             "ai_new": new_ai,
             "acts": [[a, h] for a, h in acts],
-            "write_class": wcls, "audit_class": acls,
+            "write_class": wcls, "audit_class": acls, "top": tsk,
         })
 
     out.sort(key=lambda x: -x["ai_new"])
@@ -740,3 +741,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

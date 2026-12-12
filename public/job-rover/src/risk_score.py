@@ -151,9 +151,27 @@ AUDIT_JUDGE = {
 }
 
 
+def top_tasks(activities, n=2):
+    """最易被接走的任务：线上活动里 时长×SOP 最高的 n 项。
+    用来回答「为什么是这个分」——比分数本身好懂。"""
+    rows = [(a, h * ACTIVITY_SOP[a]) for a, h in activities if a in ACTIVITY_SOP and ACTIVITY_SOP[a] >= 0.4]
+    if not rows:
+        rows = [(a, h * ACTIVITY_SOP[a]) for a, h in activities if a in ACTIVITY_SOP]
+    rows.sort(key=lambda x: -x[1])
+
+    def _fmt(a):
+        if "\u2500" in a:
+            b, s = a.split("\u2500", 1)
+            return b + "\uff08" + s + "\uff09"
+        return a
+
+    return "\u3001".join(_fmt(a) for a, _ in rows[:n])
+
+
 def split_audit(activities, norm):
     """只给「审的是什么」一望即知的岗位换档，其余保持原样。"""
     k = "核对" if norm in AUDIT_CHECK else ("专业" if norm in AUDIT_JUDGE else None)
     if not k:
         return activities, None
     return [("审核─" + k, h) if a == "审核" else (a, h) for a, h in activities], k
+

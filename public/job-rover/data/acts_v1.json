@@ -38,7 +38,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "录入、审核（核对）"
   },
   {
    "norm": "医保主任",
@@ -68,7 +69,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "审核（核对）、系统操作"
   },
   {
    "norm": "出纳",
@@ -98,7 +100,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "录入、系统操作"
   },
   {
    "norm": "财务文员",
@@ -128,7 +131,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "录入、审核（核对）"
   },
   {
    "norm": "临床数据管理总监",
@@ -162,7 +166,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "录入、审核"
   },
   {
    "norm": "测试",
@@ -192,7 +197,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "系统操作、审核（核对）"
   },
   {
    "norm": "ADAS测试经理",
@@ -222,7 +228,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "系统操作、审核（核对）"
   },
   {
    "norm": "测试工程师",
@@ -252,7 +259,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "系统操作、审核（核对）"
   },
   {
    "norm": "自动化测试",
@@ -282,7 +290,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "系统操作、审核（核对）"
   },
   {
    "norm": "质量保证与软件",
@@ -312,7 +321,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "系统操作、审核（核对）"
   },
   {
    "norm": "医学翻译",
@@ -334,7 +344,8 @@
     ]
    ],
    "write_class": "翻译",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（翻译）、检索"
   },
   {
    "norm": "客服",
@@ -360,7 +371,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "录入、系统操作"
   },
   {
    "norm": "服务交付经理",
@@ -390,7 +402,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "录入、系统操作"
   },
   {
    "norm": "IT服务台和桌面",
@@ -420,7 +433,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "录入、系统操作"
   },
   {
    "norm": "数据库",
@@ -450,7 +464,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "薪酬福利总监",
@@ -484,7 +499,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "核算、系统操作"
   },
   {
    "norm": "薪资福利经理",
@@ -518,7 +534,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "核算、系统操作"
   },
   {
    "norm": "进口/出口经理",
@@ -552,7 +569,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "录入、系统操作"
   },
   {
    "norm": "质检经理",
@@ -582,7 +600,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "录入、审核（核对）"
   },
   {
    "norm": "检验科主任",
@@ -612,7 +631,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "系统操作、审核（核对）"
   },
   {
    "norm": "医学检验中心主任",
@@ -642,7 +662,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "系统操作、审核（核对）"
   },
   {
    "norm": "税务经理",
@@ -676,7 +697,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "核算、录入"
   },
   {
    "norm": "高级媒介经理",
@@ -710,7 +732,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "数据安全专家",
@@ -744,7 +767,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "渗透测试工程师/专家",
@@ -778,7 +802,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "网络信息安全工程师",
@@ -812,7 +837,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "安全合规工程师/专家",
@@ -846,7 +872,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "嵌入式安全专家",
@@ -880,7 +907,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "信息安全专家",
@@ -914,7 +942,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "信息安全工程师",
@@ -948,7 +977,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "临床研究经理",
@@ -982,7 +1012,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "数字广告经理",
@@ -1012,7 +1043,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "质量稽查/控制经理",
@@ -1042,7 +1074,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "审核（核对）、录入"
   },
   {
    "norm": "会计经理",
@@ -1076,7 +1109,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "审核（核对）、核算"
   },
   {
    "norm": "运维工程师",
@@ -1110,7 +1144,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "系统",
@@ -1144,7 +1179,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "质量法规经理",
@@ -1170,7 +1206,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "运维工程师",
@@ -1204,7 +1241,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "财务经理",
@@ -1238,7 +1276,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "核算、审核（核对）"
   },
   {
    "norm": "验证经理",
@@ -1268,7 +1307,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "药剂科负责人",
@@ -1298,7 +1338,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "检测工程师",
@@ -1332,7 +1373,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "系统操作、审核（核对）"
   },
   {
    "norm": "质检员",
@@ -1362,7 +1404,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "录入、审核（核对）"
   },
   {
    "norm": "测试工程师",
@@ -1396,7 +1439,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "系统操作、审核（核对）"
   },
   {
    "norm": "IT审计/安全经理",
@@ -1430,7 +1474,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "注册经理",
@@ -1456,7 +1501,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（材料）、审核"
   },
   {
    "norm": "法规经理",
@@ -1482,7 +1528,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（材料）、审核"
   },
   {
    "norm": "项目|成本",
@@ -1516,7 +1563,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算、系统操作"
   },
   {
    "norm": "电子商务经理",
@@ -1550,7 +1598,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "电商经理",
@@ -1584,7 +1633,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "财务共享中心负责人",
@@ -1618,7 +1668,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "系统操作、审核（核对）"
   },
   {
    "norm": "财务共享服务中心负责人",
@@ -1652,7 +1703,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "核对"
+   "audit_class": "核对",
+   "top": "系统操作、审核（核对）"
   },
   {
    "norm": "质控主任",
@@ -1686,7 +1738,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "网络",
@@ -1720,7 +1773,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "用户运营总监",
@@ -1754,7 +1808,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "资深数字营销产品经理",
@@ -1788,7 +1843,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "零售运营总监",
@@ -1822,7 +1878,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "用户增长策略高级经理",
@@ -1856,7 +1913,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "电子商务总监",
@@ -1890,7 +1948,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "电子商务经理",
@@ -1924,7 +1983,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "电商通路营销经理",
@@ -1958,7 +2018,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "电商推广经理",
@@ -1992,7 +2053,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "线上客户关系管理",
@@ -2026,7 +2088,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "电商数据经理",
@@ -2060,7 +2123,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "数字营销总监",
@@ -2094,7 +2158,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "数字营销经理",
@@ -2128,7 +2193,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "社群运营",
@@ -2162,7 +2228,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "交易员-副总裁",
@@ -2192,7 +2259,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "企业财务总监",
@@ -2226,7 +2294,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算、审核"
   },
   {
    "norm": "企业财务管理总监",
@@ -2260,7 +2329,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算、审核"
   },
   {
    "norm": "运营副总裁",
@@ -2290,7 +2360,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "财务管控副总裁助理",
@@ -2324,7 +2395,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算、审核"
   },
   {
    "norm": "管理报告副总裁助理",
@@ -2358,7 +2430,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算、审核"
   },
   {
    "norm": "验证工程师",
@@ -2392,7 +2465,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "数字营销总监",
@@ -2426,7 +2500,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "数字营销经理",
@@ -2460,7 +2535,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "IT基础设施经理",
@@ -2494,7 +2570,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "数据中心经理",
@@ -2528,7 +2605,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "网络工程师",
@@ -2562,7 +2640,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "基础架构经理",
@@ -2596,7 +2675,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "注册总监",
@@ -2626,7 +2706,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "质量体系与合规经理",
@@ -2656,7 +2737,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "法规总监",
@@ -2686,7 +2768,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "资产监控与处置主管",
@@ -2720,7 +2803,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "资产监控与处置岗",
@@ -2754,7 +2838,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "兽药注册经理",
@@ -2784,7 +2869,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "疫苗注册经理",
@@ -2814,7 +2900,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "农药法规事务经理",
@@ -2844,7 +2931,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "搜索营销总监",
@@ -2874,7 +2962,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "注册法规与政府事务",
@@ -2904,7 +2993,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "医学影像岗",
@@ -2934,7 +3024,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "系统操作、审核（专业）"
   },
   {
    "norm": "REITs项目运管岗",
@@ -2968,7 +3059,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "质量经理",
@@ -2998,7 +3090,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "销售效率优化总监",
@@ -3028,7 +3121,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "销售效率优化经理",
@@ -3058,7 +3152,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "风险总监",
@@ -3092,7 +3187,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "风险经理",
@@ -3126,7 +3222,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "信贷风险管理副总裁",
@@ -3160,7 +3257,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "风险按揭副总裁",
@@ -3194,7 +3292,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "市场风险副总裁",
@@ -3228,7 +3327,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "质量管理经理",
@@ -3258,7 +3358,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "供应商质量总监",
@@ -3288,7 +3389,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "质量总监",
@@ -3318,7 +3420,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "质量经理",
@@ -3348,7 +3451,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "客户质量管理经理",
@@ -3378,7 +3482,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "高级质量工程师",
@@ -3408,7 +3513,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "风险管理经理",
@@ -3442,7 +3548,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "风险管理总监",
@@ -3476,7 +3583,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "短视频运营负责人",
@@ -3510,7 +3618,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "项目经理",
@@ -3544,7 +3653,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "数字化营销经理",
@@ -3578,7 +3688,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "影像科主任",
@@ -3612,7 +3723,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "系统操作、审核（专业）"
   },
   {
    "norm": "风险管理岗",
@@ -3646,7 +3758,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "系统操作、审核（专业）"
   },
   {
    "norm": "人力资源经理",
@@ -3680,7 +3793,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "人力资源业务合作伙伴",
@@ -3714,7 +3828,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "采购经理",
@@ -3748,7 +3863,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、核算"
   },
   {
    "norm": "临床研发经理",
@@ -3782,7 +3898,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "精算总监",
@@ -3812,7 +3929,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算、演示"
   },
   {
    "norm": "精算负责人",
@@ -3842,7 +3960,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算、演示"
   },
   {
    "norm": "MCN运营负责人",
@@ -3872,7 +3991,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "测试专家",
@@ -3906,7 +4026,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、撰写（代码）"
   },
   {
    "norm": "资金总监",
@@ -3940,7 +4061,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算、系统操作"
   },
   {
    "norm": "商务经理",
@@ -3974,7 +4096,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "大区商务经理",
@@ -4008,7 +4131,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "技术应用总监",
@@ -4042,7 +4166,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "采购工程师",
@@ -4076,7 +4201,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、核算"
   },
   {
    "norm": "高级采购工程师",
@@ -4110,7 +4236,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、核算"
   },
   {
    "norm": "补货经理",
@@ -4140,7 +4267,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "数字广告总监",
@@ -4174,7 +4302,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "业务分析经理",
@@ -4204,7 +4333,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "商业智能分析师/顾问（数据可视化报告）",
@@ -4234,7 +4364,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "间接采购经理",
@@ -4268,7 +4399,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、核算"
   },
   {
    "norm": "统计编程总监",
@@ -4294,7 +4426,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（代码）"
   },
   {
    "norm": "授信审批主管",
@@ -4328,7 +4461,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "系统操作、审核（专业）"
   },
   {
    "norm": "授信审批岗",
@@ -4362,7 +4496,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "系统操作、审核（专业）"
   },
   {
    "norm": "财务分析",
@@ -4392,7 +4527,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "录入、演示"
   },
   {
    "norm": "病理科主任",
@@ -4426,7 +4562,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "系统操作、审核（专业）"
   },
   {
    "norm": "整车认证经理",
@@ -4456,7 +4593,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、检索"
   },
   {
    "norm": "招聘总监",
@@ -4490,7 +4628,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "招聘经理",
@@ -4524,7 +4663,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "国际税务总监",
@@ -4558,7 +4698,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算、检索"
   },
   {
    "norm": "供应商质量工程师",
@@ -4588,7 +4729,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "库存规划经理",
@@ -4622,7 +4764,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "高级库存规划经理",
@@ -4656,7 +4799,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "贸易合规经理",
@@ -4690,7 +4834,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、检索"
   },
   {
    "norm": "SAP咨询顾问",
@@ -4720,7 +4865,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、撰写（代码）"
   },
   {
    "norm": "合规副总裁",
@@ -4754,7 +4900,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "SAP实施经理",
@@ -4784,7 +4931,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、撰写（代码）"
   },
   {
    "norm": "ERP顾问",
@@ -4814,7 +4962,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、撰写（代码）"
   },
   {
    "norm": "实验室经理",
@@ -4848,7 +4997,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "实验室指导/经理",
@@ -4882,7 +5032,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "ERP/CRM/SAP经理",
@@ -4912,7 +5063,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、撰写（代码）"
   },
   {
    "norm": "SAP技术顾问",
@@ -4942,7 +5094,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、撰写（代码）"
   },
   {
    "norm": "Oracle技术顾问",
@@ -4972,7 +5125,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、撰写（代码）"
   },
   {
    "norm": "授信审批总经理",
@@ -5006,7 +5160,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "系统操作、审核（专业）"
   },
   {
    "norm": "风控经理",
@@ -5040,7 +5195,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "系统操作、审核（专业）"
   },
   {
    "norm": "人员管理经理",
@@ -5074,7 +5230,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "质量稽查/控制总监",
@@ -5104,7 +5261,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "供应链经理",
@@ -5138,7 +5296,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "产品经理",
@@ -5172,7 +5331,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、撰写（材料）"
   },
   {
    "norm": "规培住院医",
@@ -5202,7 +5362,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "录入"
   },
   {
    "norm": "总经济师",
@@ -5232,7 +5393,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算、演示"
   },
   {
    "norm": "财务总监",
@@ -5270,7 +5432,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算、审核"
   },
   {
    "norm": "财务分析经理",
@@ -5300,7 +5463,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算、演示"
   },
   {
    "norm": "产品经理",
@@ -5334,7 +5498,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、撰写（材料）"
   },
   {
    "norm": "需求规划经理",
@@ -5364,7 +5529,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "高级需求规划经理",
@@ -5394,7 +5560,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "S&OP/IBP经理",
@@ -5424,7 +5591,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "S&OP/IBP高级经理",
@@ -5454,7 +5622,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "供应链经理",
@@ -5488,7 +5657,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "高级供应链经理",
@@ -5522,7 +5692,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "营销经理",
@@ -5556,7 +5727,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "客户经理",
@@ -5590,7 +5762,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、撰写（材料）"
   },
   {
    "norm": "高级客户经理",
@@ -5624,7 +5797,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、撰写（材料）"
   },
   {
    "norm": "媒介总监",
@@ -5658,7 +5832,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "供应链金融风控专家",
@@ -5692,7 +5867,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "店员",
@@ -5722,7 +5898,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、录入"
   },
   {
    "norm": "广告经理",
@@ -5756,7 +5933,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "产品经理",
@@ -5790,7 +5968,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、撰写（材料）"
   },
   {
    "norm": "品类采购经理",
@@ -5824,7 +6003,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、核算"
   },
   {
    "norm": "高级品类采购经理",
@@ -5858,7 +6038,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、核算"
   },
   {
    "norm": "统计总监",
@@ -5888,7 +6069,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（材料）、审核"
   },
   {
    "norm": "合规经理",
@@ -5922,7 +6104,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "撰写（材料）、审核（专业）"
   },
   {
    "norm": "医务科主任",
@@ -5956,7 +6139,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "院感主任",
@@ -5990,7 +6174,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "录入、审核"
   },
   {
    "norm": "信息副院长",
@@ -6024,7 +6209,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "售后工程师",
@@ -6058,7 +6244,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、录入"
   },
   {
    "norm": "EPC设计管理岗",
@@ -6092,7 +6279,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "教育运营总监",
@@ -6126,7 +6314,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "审计经理",
@@ -6160,7 +6349,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "核算、审核（专业）"
   },
   {
    "norm": "SAP解决方案架构师",
@@ -6190,7 +6380,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "市场经理",
@@ -6224,7 +6415,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "解决方案经理",
@@ -6258,7 +6450,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "审计总监",
@@ -6292,7 +6485,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "投资经理",
@@ -6326,7 +6520,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算、检索"
   },
   {
    "norm": "采购流程优化经理",
@@ -6360,7 +6555,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、撰写（材料）"
   },
   {
    "norm": "通路行销经理",
@@ -6394,7 +6590,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "设计经理",
@@ -6428,7 +6625,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、系统操作"
   },
   {
    "norm": "项目规划实施经理",
@@ -6462,7 +6660,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "电子商务总监",
@@ -6496,7 +6695,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "设计经理",
@@ -6530,7 +6730,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、系统操作"
   },
   {
    "norm": "短视频编导",
@@ -6560,7 +6761,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "视觉营销经理",
@@ -6594,7 +6796,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、系统操作"
   },
   {
    "norm": "电商总监",
@@ -6628,7 +6831,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "项目经理",
@@ -6662,7 +6866,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、撰写（代码）"
   },
   {
    "norm": "工程经理",
@@ -6692,7 +6897,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "工程部门经理",
@@ -6726,7 +6932,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "机电主管",
@@ -6760,7 +6967,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "BIM技术总监",
@@ -6794,7 +7002,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、审核"
   },
   {
    "norm": "间接采购总监",
@@ -6828,7 +7037,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "供应链经理",
@@ -6862,7 +7072,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "采购经理",
@@ -6896,7 +7107,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "需求规划经理",
@@ -6930,7 +7142,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "资源管理经理",
@@ -6964,7 +7177,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "买手",
@@ -6994,7 +7208,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "供应商质量与开发经理",
@@ -7028,7 +7243,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "供应商质量经理",
@@ -7062,7 +7278,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "工程部经理",
@@ -7096,7 +7313,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "供应链总监",
@@ -7130,7 +7348,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "物流总监",
@@ -7164,7 +7383,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "采购总监",
@@ -7198,7 +7418,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "供应链计划经理",
@@ -7232,7 +7453,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "物料计划经理",
@@ -7266,7 +7488,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "物流经理",
@@ -7300,7 +7523,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "供应商开发经理",
@@ -7334,7 +7558,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "生产计划经理物控经理PMC",
@@ -7368,7 +7593,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "商品总监",
@@ -7402,7 +7628,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "商品经理",
@@ -7436,7 +7663,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "生鲜采购总监",
@@ -7470,7 +7698,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "生鲜采购经理",
@@ -7504,7 +7733,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "生产规划经理",
@@ -7538,7 +7768,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "临床研究总监",
@@ -7572,7 +7803,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "买手经理",
@@ -7602,7 +7834,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "合规总监",
@@ -7636,7 +7869,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "撰写（材料）、检索"
   },
   {
    "norm": "高级开发经理",
@@ -7670,7 +7904,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、审核"
   },
   {
    "norm": "法务总监",
@@ -7704,7 +7939,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "审核（专业）、撰写（材料）"
   },
   {
    "norm": "法务经理",
@@ -7738,7 +7974,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "审核（专业）、撰写（材料）"
   },
   {
    "norm": "法务岗",
@@ -7772,7 +8009,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "审核（专业）、撰写（材料）"
   },
   {
    "norm": "移动开发总监",
@@ -7806,7 +8044,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、审核"
   },
   {
    "norm": "合规总监",
@@ -7840,7 +8079,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "撰写（材料）、检索"
   },
   {
    "norm": "程序经理",
@@ -7874,7 +8114,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、审核"
   },
   {
    "norm": "软件开发经理",
@@ -7908,7 +8149,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、审核"
   },
   {
    "norm": "技术经理",
@@ -7942,7 +8184,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、审核"
   },
   {
    "norm": "诊所经理",
@@ -7976,7 +8219,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "内审副总裁助理",
@@ -8010,7 +8254,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "审核（专业）、撰写（材料）"
   },
   {
    "norm": "医学经理",
@@ -8044,7 +8289,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、检索"
   },
   {
    "norm": "税务总监",
@@ -8078,7 +8324,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算、检索"
   },
   {
    "norm": "项目实施经理",
@@ -8112,7 +8359,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "运输经理",
@@ -8146,7 +8394,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "供应链流程优化经理",
@@ -8180,7 +8429,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "建筑设计师",
@@ -8210,7 +8460,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "医学总监",
@@ -8244,7 +8495,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、检索"
   },
   {
    "norm": "生产经理",
@@ -8274,7 +8526,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "环境安全健康经理",
@@ -8308,7 +8561,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "招商经理",
@@ -8338,7 +8592,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "住院医",
@@ -8368,7 +8623,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "录入"
   },
   {
    "norm": "产品经理",
@@ -8402,7 +8658,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（材料）、系统操作"
   },
   {
    "norm": "产品经理（安全方向）",
@@ -8436,7 +8693,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（材料）、系统操作"
   },
   {
    "norm": "安全解决方案专家",
@@ -8466,7 +8724,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（材料）、演示"
   },
   {
    "norm": "招商经理",
@@ -8496,7 +8755,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "成本总监",
@@ -8530,7 +8790,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算、审核"
   },
   {
    "norm": "首席设计师",
@@ -8560,7 +8821,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "算法工程师\\专家",
@@ -8586,7 +8848,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "作物种植农场经理",
@@ -8616,7 +8879,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "投行部室经理",
@@ -8650,7 +8914,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "投行专员",
@@ -8684,7 +8949,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "金融同业部产品经理Product",
@@ -8718,7 +8984,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（材料）、系统操作"
   },
   {
    "norm": "资产管理部产品经理PM-Assets",
@@ -8752,7 +9019,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（材料）、系统操作"
   },
   {
    "norm": "营运经理",
@@ -8782,7 +9050,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "建筑设计经理",
@@ -8812,7 +9081,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "电气工程师",
@@ -8842,7 +9112,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、审核"
   },
   {
    "norm": "生产经理",
@@ -8872,7 +9143,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "造型总监/总工",
@@ -8902,7 +9174,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "运营经理",
@@ -8932,7 +9205,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "UI/UE设计师",
@@ -8962,7 +9236,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "产品经理",
@@ -8996,7 +9271,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（材料）、系统操作"
   },
   {
    "norm": "音、视频算法",
@@ -9022,7 +9298,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "仓储总监",
@@ -9052,7 +9329,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "仓储经理",
@@ -9082,7 +9360,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "深度学习算法专家",
@@ -9108,7 +9387,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "生产总监",
@@ -9138,7 +9418,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "叶片设计专家",
@@ -9168,7 +9449,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "人力资源总监",
@@ -9202,7 +9484,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "财务总监",
@@ -9236,7 +9519,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "风控总监",
@@ -9270,7 +9554,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "环境健康安全总监",
@@ -9304,7 +9589,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "环境健康安全经理",
@@ -9338,7 +9624,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "设计总监",
@@ -9368,7 +9655,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "餐饮营运总监",
@@ -9398,7 +9686,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "餐饮营运经理",
@@ -9428,7 +9717,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "生产/运营",
@@ -9458,7 +9748,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "操作经理",
@@ -9488,7 +9779,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "生产工程师",
@@ -9522,7 +9814,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "生产主管",
@@ -9552,7 +9845,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "工艺工程经理",
@@ -9586,7 +9880,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "护士",
@@ -9616,7 +9911,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "录入"
   },
   {
    "norm": "投资银行业务承做",
@@ -9650,7 +9946,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "零售经理",
@@ -9680,7 +9977,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "零售设计经理",
@@ -9714,7 +10012,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、系统操作"
   },
   {
    "norm": "高级产品经理",
@@ -9748,7 +10047,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（材料）、系统操作"
   },
   {
    "norm": "UI设计师",
@@ -9778,7 +10078,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "基础架构技术专家",
@@ -9812,7 +10113,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "平台架构师",
@@ -9846,7 +10148,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "云计算架构师",
@@ -9880,7 +10183,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "车载软件架构师",
@@ -9914,7 +10218,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "（高精）地图架构师",
@@ -9948,7 +10253,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "自动驾驶架构师",
@@ -9982,7 +10288,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "高级架构师",
@@ -10016,7 +10323,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "IOT/物联网架构",
@@ -10050,7 +10358,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "地图架构师",
@@ -10084,7 +10393,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "IC设计专家",
@@ -10118,7 +10428,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "FPGA专家",
@@ -10152,7 +10463,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "SOC系统架构师",
@@ -10186,7 +10498,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "软件架构师",
@@ -10220,7 +10533,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "硬件架构师",
@@ -10254,7 +10568,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "首席架构师",
@@ -10288,7 +10603,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "架构师",
@@ -10322,7 +10638,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "IoT解决方案架构师",
@@ -10356,7 +10673,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "IT架构师",
@@ -10390,7 +10708,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "技术/基础/应用/架构师",
@@ -10424,7 +10743,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "数据架构",
@@ -10458,7 +10778,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、检索"
   },
   {
    "norm": "精益生产经理",
@@ -10488,7 +10809,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "质量总监",
@@ -10522,7 +10844,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "深度学习专家",
@@ -10552,7 +10875,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "计算机视觉专家",
@@ -10582,7 +10906,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "Java技术专家",
@@ -10612,7 +10937,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "开发工程师",
@@ -10642,7 +10968,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "安全研发工程师",
@@ -10672,7 +10999,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "投行质控（债）",
@@ -10706,7 +11034,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "审核（专业）"
   },
   {
    "norm": "基金经理助理",
@@ -10736,7 +11065,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "高级研究员",
@@ -10766,7 +11096,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "研究员",
@@ -10796,7 +11127,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "后端工程师",
@@ -10826,7 +11158,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "软件设计",
@@ -10856,7 +11189,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "项目总工",
@@ -10890,7 +11224,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "学科教研负责人",
@@ -10920,7 +11255,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "学科教研老师",
@@ -10950,7 +11286,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "教辅总监",
@@ -10980,7 +11317,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "投融资总监/副总裁",
@@ -11014,7 +11352,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算"
   },
   {
    "norm": "董事会秘书",
@@ -11052,7 +11391,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（材料）、审核"
   },
   {
    "norm": "质控总监",
@@ -11086,7 +11426,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "生物信息学主任",
@@ -11116,7 +11457,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "股票研究副总裁",
@@ -11146,7 +11488,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "股票研究总监",
@@ -11176,7 +11519,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "股票研究分析师",
@@ -11206,7 +11550,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "投资经理",
@@ -11240,7 +11585,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算"
   },
   {
    "norm": "制造/规划总监",
@@ -11270,7 +11616,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "精益生产/可持续",
@@ -11300,7 +11647,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "精益生产总监",
@@ -11330,7 +11678,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "精益生产经理",
@@ -11360,7 +11709,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "推荐算法工程师",
@@ -11390,7 +11740,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "投资副总",
@@ -11424,7 +11775,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算"
   },
   {
    "norm": "投资经理",
@@ -11458,7 +11810,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算"
   },
   {
    "norm": "投资专员",
@@ -11492,7 +11845,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算"
   },
   {
    "norm": "投融资总监",
@@ -11526,7 +11880,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算"
   },
   {
    "norm": "课程研发总监",
@@ -11556,7 +11911,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "投资总监",
@@ -11590,7 +11946,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算"
   },
   {
    "norm": "前端开发",
@@ -11620,7 +11977,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "精益经理",
@@ -11650,7 +12008,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "软件工程师",
@@ -11680,7 +12039,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "高级固定收入分析师",
@@ -11710,7 +12070,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "高级股权分析师",
@@ -11740,7 +12101,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "股权分析师",
@@ -11770,7 +12132,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "软件工程师",
@@ -11800,7 +12163,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "Java开发",
@@ -11830,7 +12194,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "python开发",
@@ -11860,7 +12225,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "区块链开发",
@@ -11890,7 +12256,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "移动端开发",
@@ -11920,7 +12287,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "高级产品经理",
@@ -11954,7 +12322,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（材料）、演示"
   },
   {
    "norm": "区域市场经理",
@@ -11988,7 +12357,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、系统操作"
   },
   {
    "norm": "护士长",
@@ -12022,7 +12392,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "录入、审核"
   },
   {
    "norm": "市场|客研",
@@ -12056,7 +12427,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索、演示"
   },
   {
    "norm": "电驱动软件开发经理",
@@ -12090,7 +12462,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、审核"
   },
   {
    "norm": "学科带头人",
@@ -12124,7 +12497,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、审核"
   },
   {
    "norm": "学科教学负责人",
@@ -12158,7 +12532,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、审核"
   },
   {
    "norm": "学科主讲老师",
@@ -12192,7 +12567,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、审核"
   },
   {
    "norm": "规划总监",
@@ -12226,7 +12602,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、系统操作"
   },
   {
    "norm": "ADAS软件开发经理ADAS",
@@ -12260,7 +12637,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、审核"
   },
   {
    "norm": "ADAS算法经理",
@@ -12294,7 +12672,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、审核"
   },
   {
    "norm": "电驱动软件开发经理",
@@ -12328,7 +12707,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、审核"
   },
   {
    "norm": "嵌入式模块专家",
@@ -12362,7 +12742,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、演示"
   },
   {
    "norm": "教学总监",
@@ -12396,7 +12777,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、审核"
   },
   {
    "norm": "学科教师",
@@ -12430,7 +12812,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、审核"
   },
   {
    "norm": "电商平台总监",
@@ -12464,7 +12847,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、系统操作"
   },
   {
    "norm": "设备经理",
@@ -12498,7 +12882,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、审核"
   },
   {
    "norm": "软件经理",
@@ -12532,7 +12917,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）、审核"
   },
   {
    "norm": "算法",
@@ -12562,7 +12948,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "算法专家",
@@ -12592,7 +12979,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "数据挖掘",
@@ -12622,7 +13010,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "算法工程师",
@@ -12652,7 +13041,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "大数据专家",
@@ -12682,7 +13072,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "AI工程师",
@@ -12712,7 +13103,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "数据科学家（机器学习/建模）",
@@ -12742,7 +13134,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "数据工程师/ETL开发",
@@ -12772,7 +13165,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "销售培训总监",
@@ -12802,7 +13196,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "销售培训经理",
@@ -12832,7 +13227,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "大客户经理",
@@ -12866,7 +13262,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "市场准入经理",
@@ -12900,7 +13297,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "研发首席工程师",
@@ -12934,7 +13332,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "培训经理",
@@ -12964,7 +13363,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "项目总监",
@@ -12998,7 +13398,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、系统操作"
   },
   {
    "norm": "数据科学家",
@@ -13028,7 +13429,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "运营副院长",
@@ -13062,7 +13464,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "销售经理",
@@ -13096,7 +13499,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "销售工程师",
@@ -13130,7 +13534,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "设计部门经理",
@@ -13164,7 +13569,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "渠道/分销总监",
@@ -13194,7 +13600,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "售后总监",
@@ -13224,7 +13631,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "公关经理",
@@ -13258,7 +13666,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "政府关系总监",
@@ -13292,7 +13701,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "政府关系经理",
@@ -13326,7 +13736,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "培训总监",
@@ -13356,7 +13767,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "培训经理",
@@ -13386,7 +13798,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "仓储经理",
@@ -13420,7 +13833,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "贸易合规总监",
@@ -13454,7 +13868,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、检索"
   },
   {
    "norm": "云架构师",
@@ -13484,7 +13899,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（代码）"
   },
   {
    "norm": "公关经理",
@@ -13518,7 +13934,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、检索"
   },
   {
    "norm": "经销商网络总监",
@@ -13548,7 +13965,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "售后市场销售经理",
@@ -13578,7 +13996,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "电站运维总监",
@@ -13608,7 +14027,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "电站运维经理",
@@ -13638,7 +14058,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "政府事务总监",
@@ -13672,7 +14093,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "资深专家",
@@ -13702,7 +14124,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "政府事务总监",
@@ -13736,7 +14159,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "政府事务经理",
@@ -13770,7 +14194,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "临床研发医师",
@@ -13804,7 +14229,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "公关经理",
@@ -13838,7 +14264,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "公关总监",
@@ -13872,7 +14299,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "设计总监",
@@ -13902,7 +14330,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "渠道营销总监",
@@ -13932,7 +14361,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "渠道营销经理",
@@ -13962,7 +14392,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "渠道销售经理",
@@ -13992,7 +14423,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "法务总监",
@@ -14026,7 +14458,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "撰写（材料）、审核（专业）"
   },
   {
    "norm": "诊断医学经理",
@@ -14060,7 +14493,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "审核（专业）"
   },
   {
    "norm": "研发经理",
@@ -14094,7 +14528,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "科室骨干",
@@ -14128,7 +14563,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "录入"
   },
   {
    "norm": "售前/售后工程师",
@@ -14158,7 +14594,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "售前工程师",
@@ -14188,7 +14625,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "投行部总经理",
@@ -14226,7 +14664,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "债权/股权团队负责人",
@@ -14264,7 +14703,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "全国市场总监",
@@ -14298,7 +14738,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "市场总监",
@@ -14332,7 +14773,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "（高精）地图开发专家",
@@ -14366,7 +14808,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "语音开发专家",
@@ -14400,7 +14843,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "商务BD经理",
@@ -14434,7 +14878,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "自动驾驶研发经理",
@@ -14468,7 +14913,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "电驱动硬件设计经理",
@@ -14502,7 +14948,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "新能源汽车项目经理",
@@ -14536,7 +14983,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "BMS开发经理",
@@ -14570,7 +15018,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "电机设计经理",
@@ -14604,7 +15053,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "高压动力系统安全专家",
@@ -14638,7 +15088,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "四驱系统专家",
@@ -14672,7 +15123,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "车身轻量化专家",
@@ -14706,7 +15158,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "行业经理-运营方向",
@@ -14740,7 +15193,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "市场经理-推广方向",
@@ -14774,7 +15228,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "市场经理-新媒体方向",
@@ -14808,7 +15263,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "市场经理-数据方向",
@@ -14842,7 +15298,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "市场经理-会员营销方向",
@@ -14876,7 +15333,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "市场经理-内容营销方向",
@@ -14910,7 +15368,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "市场经理",
@@ -14944,7 +15403,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "高级品牌经理",
@@ -14978,7 +15438,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "产品/品牌经理",
@@ -15012,7 +15473,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "市场研究经理",
@@ -15046,7 +15508,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "全国大客户经理",
@@ -15080,7 +15543,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "数字化产品开发经理",
@@ -15114,7 +15578,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "大区销售经理",
@@ -15148,7 +15613,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "市场运营总监",
@@ -15182,7 +15648,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "市场经理",
@@ -15216,7 +15683,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "销售经理",
@@ -15250,7 +15718,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "市场运营",
@@ -15284,7 +15753,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "现金产品管理副总裁",
@@ -15318,7 +15788,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "贸易融资产品管理副总裁Trade",
@@ -15352,7 +15823,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "客户经理-副总裁",
@@ -15386,7 +15858,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "产品管理/市场副总裁",
@@ -15420,7 +15893,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "客户关系副总裁",
@@ -15454,7 +15928,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "债务资本市场总监",
@@ -15492,7 +15967,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "债务资本市场管理总监",
@@ -15530,7 +16006,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "公司业务部经理",
@@ -15564,7 +16041,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "支行行长",
@@ -15602,7 +16080,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "高级客户经理",
@@ -15636,7 +16115,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "客户经理",
@@ -15670,7 +16150,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "投行部副总经理",
@@ -15708,7 +16189,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "金融同业部室经理",
@@ -15742,7 +16224,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "资产管理部室经理",
@@ -15780,7 +16263,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "大客户经理",
@@ -15814,7 +16298,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "通路行销总监",
@@ -15848,7 +16333,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "通路行销经理",
@@ -15882,7 +16368,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "大客户经理/批售经理Key",
@@ -15916,7 +16403,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "大区市场经理",
@@ -15950,7 +16438,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "项目总监",
@@ -15984,7 +16473,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "工程管理经理",
@@ -16018,7 +16508,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "语音开发经理",
@@ -16052,7 +16543,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "ADAS系统开发经理ADAS",
@@ -16086,7 +16578,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "ADAS项目经理",
@@ -16120,7 +16613,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "大区销售经理",
@@ -16154,7 +16648,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "小区销售经理",
@@ -16188,7 +16683,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "市场总监",
@@ -16222,7 +16718,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "市场经理",
@@ -16256,7 +16753,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "产品总监",
@@ -16290,7 +16788,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "4S店总经理",
@@ -16328,7 +16827,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "电驱动硬件设计经理",
@@ -16362,7 +16862,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "新能源汽车项目经理",
@@ -16396,7 +16897,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "高压动力系统安全专家",
@@ -16430,7 +16932,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "四驱系统专家",
@@ -16464,7 +16967,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "车身轻量化专家",
@@ -16498,7 +17002,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "研发经理",
@@ -16532,7 +17037,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "IC工艺开发专家",
@@ -16566,7 +17072,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "项目经理",
@@ -16600,7 +17107,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "应用开发经理",
@@ -16634,7 +17142,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "高级产品调研经理",
@@ -16668,7 +17177,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "工程/技术经理",
@@ -16702,7 +17212,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "区域销售经理",
@@ -16736,7 +17247,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "销售经理",
@@ -16770,7 +17282,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "业务开发经理",
@@ -16804,7 +17317,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "国内销售经理",
@@ -16838,7 +17352,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "海外销售经理",
@@ -16872,7 +17387,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "客户经理",
@@ -16906,7 +17422,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "销售运营总监",
@@ -16940,7 +17457,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "市场战略策划总监",
@@ -16974,7 +17492,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "市场传播经理",
@@ -17008,7 +17527,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "研发项目经理",
@@ -17042,7 +17562,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "全国行业销售经理",
@@ -17076,7 +17597,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "组件销售国别经理Country",
@@ -17110,7 +17632,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "组件销售经理",
@@ -17144,7 +17667,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "项目开发大区总监Development",
@@ -17178,7 +17702,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "项目开发经理",
@@ -17212,7 +17737,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "充电桩项目总监",
@@ -17246,7 +17772,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "工程经理",
@@ -17280,7 +17807,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "项目总监(新业务）",
@@ -17314,7 +17842,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "社会化营销总监",
@@ -17348,7 +17877,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "销售",
@@ -17382,7 +17912,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "区域运营总监",
@@ -17416,7 +17947,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "市场主管",
@@ -17450,7 +17982,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "大客户经理",
@@ -17484,7 +18017,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "产品总监",
@@ -17518,7 +18052,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "新产品导入（NPI）经理",
@@ -17552,7 +18087,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "新产品导入（NPI）工程师",
@@ -17586,7 +18122,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "产品开发经理",
@@ -17620,7 +18157,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "机械/结构研发经理",
@@ -17654,7 +18192,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "电子/硬件研发经理",
@@ -17688,7 +18227,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "项目工程师",
@@ -17722,7 +18262,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "硬件经理",
@@ -17756,7 +18297,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "机械经理",
@@ -17790,7 +18332,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "市场总监",
@@ -17824,7 +18367,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "市场经理",
@@ -17858,7 +18402,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "大客户经理",
@@ -17892,7 +18437,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "工艺开发",
@@ -17926,7 +18472,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "资产管理总监",
@@ -17964,7 +18511,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "高级资产管理经理",
@@ -18002,7 +18550,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "投资经理",
@@ -18040,7 +18589,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "投资总监",
@@ -18078,7 +18628,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "品牌VP/GM",
@@ -18112,7 +18663,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "品牌营销总监",
@@ -18146,7 +18698,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "品牌营销经理",
@@ -18180,7 +18733,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "市场活动经理",
@@ -18214,7 +18768,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "区域销售经理",
@@ -18248,7 +18803,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "品牌总监",
@@ -18282,7 +18838,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "品牌经理",
@@ -18316,7 +18873,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "营销推广总监",
@@ -18350,7 +18908,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "营销推广经理",
@@ -18384,7 +18943,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "重点客户经理",
@@ -18418,7 +18978,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "高级销售经理",
@@ -18452,7 +19013,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "软件架构/解决方案架构",
@@ -18486,7 +19048,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "保荐代表人",
@@ -18520,7 +19083,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "审核（专业）"
   },
   {
    "norm": "投行项目负责人",
@@ -18554,7 +19118,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "审核（专业）"
   },
   {
    "norm": "工厂经理/厂长",
@@ -18584,7 +19149,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "生产总监",
@@ -18614,7 +19180,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "维修经理",
@@ -18644,7 +19211,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "OTC销售经理",
@@ -18678,7 +19246,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "工厂厂长",
@@ -18708,7 +19277,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "后勤副院长",
@@ -18738,7 +19308,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "首席信息官",
@@ -18772,7 +19343,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "技术总监",
@@ -18806,7 +19378,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "项目工程",
@@ -18836,7 +19409,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "设计部门总监",
@@ -18870,7 +19444,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "地产金融投资负责人",
@@ -18904,7 +19479,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算"
   },
   {
    "norm": "投资总监",
@@ -18938,7 +19514,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算"
   },
   {
    "norm": "机关安全总监",
@@ -18972,7 +19549,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "机关质量总监",
@@ -19006,7 +19584,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、撰写（材料）"
   },
   {
    "norm": "仿真工程师/专家",
@@ -19036,7 +19615,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "V2X工程师/专家",
@@ -19066,7 +19646,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "养殖运营总经理",
@@ -19096,7 +19677,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "生产基地管理经理",
@@ -19126,7 +19708,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "厂长/总经理",
@@ -19156,7 +19739,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "基因编译与生物科学家",
@@ -19186,7 +19770,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "幼儿园园长",
@@ -19220,7 +19805,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "人力资源总监",
@@ -19254,7 +19840,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "组织发展总监",
@@ -19288,7 +19875,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "组织发展经理",
@@ -19322,7 +19910,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "投资总监",
@@ -19356,7 +19945,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算"
   },
   {
    "norm": "关务总监",
@@ -19390,7 +19980,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、检索"
   },
   {
    "norm": "数字化转型",
@@ -19424,7 +20015,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "技术总监",
@@ -19458,7 +20050,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "数据总监",
@@ -19492,7 +20085,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "工厂总经理|厂长",
@@ -19522,7 +20116,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "区域经理",
@@ -19556,7 +20151,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "投资总监",
@@ -19590,7 +20186,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "核算"
   },
   {
    "norm": "术官",
@@ -19624,7 +20221,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "现金销售副总裁",
@@ -19658,7 +20256,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、系统操作"
   },
   {
    "norm": "贸易融资销售副总裁",
@@ -19692,7 +20291,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、系统操作"
   },
   {
    "norm": "财富管理销售副总裁",
@@ -19726,7 +20326,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、系统操作"
   },
   {
    "norm": "财富管理",
@@ -19760,7 +20361,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、系统操作"
   },
   {
    "norm": "融资总监",
@@ -19794,7 +20396,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、系统操作"
   },
   {
    "norm": "销售经理",
@@ -19824,7 +20427,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "工厂总经理",
@@ -19854,7 +20458,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "工厂(总)经理",
@@ -19884,7 +20489,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "研发工程师",
@@ -19914,7 +20520,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "智能化工程师",
@@ -19944,7 +20551,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "风资源分析师",
@@ -19974,7 +20582,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "生产厂长",
@@ -20004,7 +20613,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "销售经理",
@@ -20034,7 +20644,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "大客户经理",
@@ -20064,7 +20675,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、系统操作"
   },
   {
    "norm": "信息技术总监",
@@ -20098,7 +20710,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "信息技术经理",
@@ -20132,7 +20745,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "互金CEO",
@@ -20166,7 +20780,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "工厂总经理",
@@ -20196,7 +20811,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "工厂总监",
@@ -20226,7 +20842,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "自动化工程师",
@@ -20256,7 +20873,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "产品开发工程师",
@@ -20286,7 +20904,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "机械工程师",
@@ -20316,7 +20935,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "材料工程师",
@@ -20346,7 +20966,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "电气工程师",
@@ -20376,7 +20997,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "工厂管理总监",
@@ -20406,7 +21028,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "工厂经理",
@@ -20436,7 +21059,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "PCB布局/电源管理/机械设计工程师",
@@ -20466,7 +21090,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "工厂GM（负责P&L）",
@@ -20496,7 +21121,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "工厂GM（不负责P&L）",
@@ -20526,7 +21152,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "硬件工程师",
@@ -20556,7 +21183,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "医药代表",
@@ -20582,7 +21210,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "临床研发总监",
@@ -20616,7 +21245,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "投资者关系总监",
@@ -20650,7 +21280,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "投资者关系",
@@ -20684,7 +21315,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "投资银行承揽岗",
@@ -20718,7 +21350,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、系统操作"
   },
   {
    "norm": "机构销售部负责人",
@@ -20752,7 +21385,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、系统操作"
   },
   {
    "norm": "衍生品销售经理",
@@ -20786,7 +21420,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、系统操作"
   },
   {
    "norm": "零售总监",
@@ -20820,7 +21455,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "高级零售经理",
@@ -20850,7 +21486,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "零售设计总监",
@@ -20884,7 +21521,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "区域经理",
@@ -20918,7 +21556,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "IT总监/负责人",
@@ -20952,7 +21591,8 @@
     ]
    ],
    "write_class": "代码",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "诊断医学总监",
@@ -20986,7 +21626,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": "专业"
+   "audit_class": "专业",
+   "top": "审核（专业）"
   },
   {
    "norm": "研发总监",
@@ -21020,7 +21661,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "临床总监",
@@ -21054,7 +21696,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "市场及业务拓展|营销",
@@ -21088,7 +21731,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "市场总监",
@@ -21122,7 +21766,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "市场准入总监",
@@ -21156,7 +21801,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "营销总监",
@@ -21190,7 +21836,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "客研总监",
@@ -21224,7 +21871,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "市场总监",
@@ -21258,7 +21906,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "技术副总（水务）",
@@ -21292,7 +21941,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "产品经理",
@@ -21326,7 +21976,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（材料）"
   },
   {
    "norm": "需求规划总监",
@@ -21360,7 +22011,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "计划总监",
@@ -21394,7 +22046,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "跨境电商产品总监",
@@ -21428,7 +22081,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "营销总监",
@@ -21462,7 +22116,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "产品经理/总监",
@@ -21496,7 +22151,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（材料）"
   },
   {
    "norm": "业务总监",
@@ -21530,7 +22186,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "项目营销总监",
@@ -21564,7 +22221,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "药物发现总监",
@@ -21598,7 +22256,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "首席运营官",
@@ -21632,7 +22291,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "首席护理部主任",
@@ -21666,7 +22326,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "护理部主任",
@@ -21700,7 +22361,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "医疗副院长",
@@ -21734,7 +22396,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "商业地产",
@@ -21768,7 +22431,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "工程部门总监",
@@ -21802,7 +22466,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "SPV项目总",
@@ -21836,7 +22501,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作、演示"
   },
   {
    "norm": "首席财务官",
@@ -21874,7 +22540,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示、撰写（材料）"
   },
   {
    "norm": "供应商质量与开发总监",
@@ -21908,7 +22575,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "监",
@@ -21942,7 +22610,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "医务总监",
@@ -21976,7 +22645,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "护理总监",
@@ -22010,7 +22680,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "监",
@@ -22044,7 +22715,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "工程部总监",
@@ -22078,7 +22750,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "客户总监",
@@ -22112,7 +22785,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "创意群总监",
@@ -22146,7 +22820,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）"
   },
   {
    "norm": "创意总监",
@@ -22176,7 +22851,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）"
   },
   {
    "norm": "策略总监",
@@ -22206,7 +22882,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "高级客户总监",
@@ -22240,7 +22917,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "买手总监",
@@ -22274,7 +22952,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "重点客户总监",
@@ -22308,7 +22987,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "化学工艺合成总监",
@@ -22342,7 +23022,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "首席科学家",
@@ -22376,7 +23057,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "首席医学官",
@@ -22410,7 +23092,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "院长",
@@ -22444,7 +23127,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "首席医疗官",
@@ -22478,7 +23162,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "基金经理",
@@ -22512,7 +23197,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "集团技术副总经理（副处）",
@@ -22546,7 +23232,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "项目经理（EPC）",
@@ -22580,7 +23267,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "水生态修复高级工程师",
@@ -22610,7 +23298,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "APP产品总监",
@@ -22644,7 +23333,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "车联网负责人",
@@ -22678,7 +23368,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "车联网产品总监",
@@ -22712,7 +23403,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "车载娱乐系统总监\\专家",
@@ -22746,7 +23438,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "自动驾驶产品总监",
@@ -22780,7 +23473,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "自动驾驶研发总监",
@@ -22814,7 +23508,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "新能源研发总工",
@@ -22848,7 +23543,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "新能源战略总监",
@@ -22882,7 +23578,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "电驱动系统总监",
@@ -22916,7 +23613,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "动力电池总监",
@@ -22950,7 +23648,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "电控系统总监",
@@ -22984,7 +23683,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "兽医总监",
@@ -23018,7 +23718,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "遗传育种/基因总监",
@@ -23052,7 +23753,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "技术/配方开发总监",
@@ -23086,7 +23788,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "新业务战略开发总监",
@@ -23120,7 +23823,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "数字化战略总监",
@@ -23154,7 +23858,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "作物经理",
@@ -23188,7 +23893,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "制剂开发总监",
@@ -23222,7 +23928,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "首席医务官",
@@ -23256,7 +23963,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核、演示"
   },
   {
    "norm": "公关总监",
@@ -23290,7 +23998,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "项目经理",
@@ -23324,7 +24033,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "产品规划总监",
@@ -23358,7 +24068,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "研发总监/研究院院长",
@@ -23392,7 +24103,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "电子电器总监/总工",
@@ -23426,7 +24138,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "内外饰总监/总工",
@@ -23460,7 +24173,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "整车集成总监/总工",
@@ -23494,7 +24208,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "动力总成总监/总工",
@@ -23528,7 +24243,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "车联网总监",
@@ -23562,7 +24278,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "ADAS技术总监",
@@ -23596,7 +24313,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "ADAS部门高级经理ADAS",
@@ -23630,7 +24348,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "新能源研发总工",
@@ -23664,7 +24383,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "电驱动系统总监",
@@ -23698,7 +24418,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "研发总监",
@@ -23732,7 +24453,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "首席研究科学家",
@@ -23766,7 +24488,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "工程/技术总监",
@@ -23800,7 +24523,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "智能化总工程师",
@@ -23834,7 +24558,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "工程总监",
@@ -23868,7 +24593,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "工程设计总监",
@@ -23902,7 +24628,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "客户群总监",
@@ -23936,7 +24663,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "机械/结构研发总监",
@@ -23970,7 +24698,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "电子/硬件研发总监",
@@ -24004,7 +24733,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "产品开发总监",
@@ -24038,7 +24768,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "大分子工艺开发总监",
@@ -24072,7 +24803,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "高级投资组合经理",
@@ -24106,7 +24838,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "高级私募经理",
@@ -24140,7 +24873,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "投资组合经理",
@@ -24174,7 +24908,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "债券投资经理",
@@ -24208,7 +24943,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "医学联络官",
@@ -24242,7 +24978,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "销售",
@@ -24272,7 +25009,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "大区经理",
@@ -24306,7 +25044,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "地区经理",
@@ -24340,7 +25079,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "产品总监",
@@ -24374,7 +25114,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "医疗事业群副总裁",
@@ -24404,7 +25145,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "学科带头人",
@@ -24442,7 +25184,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "区域总经理",
@@ -24472,7 +25215,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "商业项目总经理",
@@ -24502,7 +25246,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "营运总监",
@@ -24536,7 +25281,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "销售",
@@ -24566,7 +25312,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "技术服务总监",
@@ -24596,7 +25343,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "首席运营官",
@@ -24626,7 +25374,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "运营副总",
@@ -24656,7 +25405,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "总经理",
@@ -24686,7 +25436,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "人力资源副总裁",
@@ -24716,7 +25467,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "产品总监",
@@ -24750,7 +25502,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析、撰写（创意）"
   },
   {
    "norm": "间接采购总监",
@@ -24784,7 +25537,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "采购副总监",
@@ -24818,7 +25572,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "采购总监",
@@ -24852,7 +25607,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "高级采购总监",
@@ -24886,7 +25642,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "系统操作"
   },
   {
    "norm": "城市总经理",
@@ -24916,7 +25673,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "应用经理",
@@ -24946,7 +25704,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "技术服务部经理",
@@ -24976,7 +25735,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "执行董事",
@@ -25006,7 +25766,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "客户服务总监",
@@ -25040,7 +25801,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "副总裁",
@@ -25070,7 +25832,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "省区总经理",
@@ -25100,7 +25863,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "供应链金融事业部总经理",
@@ -25130,7 +25894,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "高级应用工程师",
@@ -25160,7 +25925,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "应用工程师",
@@ -25190,7 +25956,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "技术服务",
@@ -25220,7 +25987,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "医学联络员",
@@ -25254,7 +26022,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "检索"
   },
   {
    "norm": "券商副总经理",
@@ -25284,7 +26053,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "产品总监",
@@ -25314,7 +26084,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）、分析"
   },
   {
    "norm": "副总经理",
@@ -25348,7 +26119,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "销售总监",
@@ -25386,7 +26158,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "OTC销售总监",
@@ -25424,7 +26197,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "事业部总监",
@@ -25458,7 +26232,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "总监",
@@ -25492,7 +26267,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "总经理",
@@ -25526,7 +26302,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "事业部总经理",
@@ -25560,7 +26337,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "医疗事业部总经理",
@@ -25594,7 +26372,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "首席风险官",
@@ -25628,7 +26407,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "风险管理部总经理",
@@ -25662,7 +26442,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "资产监控与处置总经理",
@@ -25696,7 +26477,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "前期部经理",
@@ -25726,7 +26508,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）"
   },
   {
    "norm": "城市总经理",
@@ -25760,7 +26543,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "自动驾驶CTO",
@@ -25794,7 +26578,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "总经理/首席代表",
@@ -25828,7 +26613,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "事业部经理",
@@ -25862,7 +26648,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "企业大学执行院长",
@@ -25900,7 +26687,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "总校长",
@@ -25938,7 +26726,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "中国籍校长",
@@ -25976,7 +26765,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "外籍校长",
@@ -26014,7 +26804,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "总经理",
@@ -26048,7 +26839,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "供应链总监",
@@ -26082,7 +26874,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "业务拓展经理",
@@ -26116,7 +26909,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "护理经理",
@@ -26146,7 +26940,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "商务拓展总监",
@@ -26180,7 +26975,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "分行行长",
@@ -26214,7 +27010,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "私人银行总经理",
@@ -26248,7 +27045,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "私人银行副总经理",
@@ -26282,7 +27080,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "金融同业部总经理",
@@ -26316,7 +27115,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "金融同业部副总经理Vice",
@@ -26350,7 +27150,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "资产管理部总经理",
@@ -26384,7 +27185,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "资产管理部副总经理Vice",
@@ -26418,7 +27220,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "区域总经理",
@@ -26452,7 +27255,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "副总",
@@ -26486,7 +27290,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "事业部总经理",
@@ -26520,7 +27325,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "运营总监",
@@ -26554,7 +27360,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "总经理",
@@ -26588,7 +27395,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "总经理",
@@ -26618,7 +27426,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "事业部总经理",
@@ -26652,7 +27461,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "医院主任",
@@ -26686,7 +27496,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "审核"
   },
   {
    "norm": "首席投资官",
@@ -26720,7 +27531,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "销售副总",
@@ -26758,7 +27570,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "销售总监",
@@ -26796,7 +27609,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "行业总监-运营方向",
@@ -26834,7 +27648,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "首席营销官",
@@ -26872,7 +27687,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "全国销售VP(TOB)",
@@ -26910,7 +27726,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "区域销售总监(TOB)",
@@ -26948,7 +27765,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "全国销售VP(TOC)",
@@ -26986,7 +27804,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "区域销售总监(TOC)",
@@ -27024,7 +27843,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "大客户总监",
@@ -27062,7 +27882,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "全国销售总监",
@@ -27100,7 +27921,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "全国销售总监",
@@ -27138,7 +27960,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "销售总监",
@@ -27176,7 +27999,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "销售大区总监",
@@ -27214,7 +28038,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "销售总监",
@@ -27252,7 +28077,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "销售总监",
@@ -27290,7 +28116,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "全国销售总监",
@@ -27328,7 +28155,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "区域销售总监",
@@ -27366,7 +28194,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "业务拓展总监",
@@ -27400,7 +28229,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "大客户总监",
@@ -27434,7 +28264,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "首席执行官",
@@ -27464,7 +28295,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "高层管理",
@@ -27494,7 +28326,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "招商总监",
@@ -27524,7 +28357,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "供应链副总裁",
@@ -27554,7 +28388,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "高级管理",
@@ -27584,7 +28419,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "销售总监",
@@ -27618,7 +28454,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "销总监",
@@ -27652,7 +28489,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "监",
@@ -27682,7 +28520,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "高层管理",
@@ -27712,7 +28551,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "总裁/首席执行官",
@@ -27742,7 +28582,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "区域销售总监",
@@ -27776,7 +28617,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "项目拓展经理",
@@ -27806,7 +28648,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "分析"
   },
   {
    "norm": "副主任医师",
@@ -27840,7 +28683,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）"
   },
   {
    "norm": "采购副总裁",
@@ -27878,7 +28722,8 @@
     ]
    ],
    "write_class": "材料",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "销售总经理",
@@ -27916,7 +28761,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "演示"
   },
   {
    "norm": "外科科室主任",
@@ -27950,7 +28796,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）"
   },
   {
    "norm": "内科科室主任",
@@ -27984,7 +28831,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）"
   },
   {
    "norm": "科室副主任",
@@ -28018,7 +28866,8 @@
     ]
    ],
    "write_class": "创意",
-   "audit_class": null
+   "audit_class": null,
+   "top": "撰写（创意）"
   }
  ]
 }

@@ -23,9 +23,9 @@ OUT = os.path.join(JOB, 'jobs_matrix.html')
 # 8 city 9 ind 10 lo 11 hi 12 src 13 ctier 14 ind2 15 sec 16 al 17 nm
 COLS = ['name', 'salary', 'ai', 'busy', 'hourly', 'g', 'cat', 'tier',
         'city', 'ind', 'sal_lo', 'sal_hi', 'src', 'ctier', 'industry', 'sector',
-        'alias', 'norm']
+        'alias', 'norm', 'top']
 
-DEFAULTS = {'ind': '', 'ctier': '', 'industry': '', 'sector': '', 'alias': '', 'norm': ''}
+DEFAULTS = {'ind': '', 'ctier': '', 'industry': '', 'sector': '', 'alias': '', 'norm': '', 'top': ''}
 
 
 def main():
@@ -84,3 +84,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+
