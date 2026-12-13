@@ -2,10 +2,17 @@
 
 import React from 'react';
 import { ITEMS, PROVINCES } from '@/data/academic-assessment/items';
-import { CALIBRATION, CAN, CANNOT, INTRO } from '@/data/academic-assessment/content';
+import {
+  CALIBRATION,
+  CAN,
+  CANNOT,
+  INTENT_OPTIONS,
+  INTENT_QUESTION,
+  INTRO,
+} from '@/data/academic-assessment/content';
 import { bandIndex } from '@/lib/academic-assessment/engine';
 import { useAcademicAssessmentStore } from '@/stores/academicAssessmentStore';
-import { ItemId, Role, Stage } from '@/types/academic-assessment';
+import { ItemId, Role, Stage, TALENT_ITEMS } from '@/types/academic-assessment';
 import { RichText } from './RichText';
 
 const ROLE_OPTIONS: { value: Role; label: string; hint: string }[] = [
@@ -135,6 +142,7 @@ export function Wizard() {
   const setProvince = useAcademicAssessmentStore((s) => s.setProvince);
   const finish = useAcademicAssessmentStore((s) => s.finish);
   const startItems = useAcademicAssessmentStore((s) => s.startItems);
+  const setIntent = useAcademicAssessmentStore((s) => s.setIntent);
   const goBack = useAcademicAssessmentStore((s) => s.goBack);
   const openHistory = useAcademicAssessmentStore((s) => s.openHistory);
 
@@ -145,7 +153,9 @@ export function Wizard() {
   const stage = record.stage ?? 'senior';
   const introKey = `${role}-${stage}` as const;
   const itemsHint = `每一项拖动滑块打分，**选最像${role === 'parent' ? '孩子' : '你'}的那一档**，两档之间可以取中间值。`;
-  const missing = ITEMS.filter((item) => typeof record.scores[item.id] !== 'number').length;
+  const missingScores = ITEMS.filter((item) => typeof record.scores[item.id] !== 'number').length;
+  const missingIntents = TALENT_ITEMS.filter((t) => !record.intents[t]).length;
+  const missing = missingScores + missingIntents;
 
   return (
     <div className="mx-auto max-w-2xl">
@@ -276,6 +286,42 @@ export function Wizard() {
             <ItemCard key={item.id} id={item.id} role={role} stage={stage} />
           ))}
 
+          <div className="rounded-2xl border border-[#E8D9C2] bg-white p-5">
+            <h3 className="text-base font-bold text-[#2B2320]">{INTENT_QUESTION}</h3>
+            <p className="mt-1 text-xs leading-relaxed text-[#8A7E6A]">
+              把「孩子喜欢」和「要走这条路」分开。不打算走的话，结果页不会拿招生方案来打扰你。
+            </p>
+            {TALENT_ITEMS.map((tid) => {
+              const picked = record.intents[tid];
+              const title = ITEMS.find((x) => x.id === tid)?.title ?? tid;
+              return (
+                <div key={tid} className="mt-4">
+                  <div className="text-xs font-semibold text-[#2B2320]">{title}</div>
+                  <div className="mt-2 space-y-2">
+                    {INTENT_OPTIONS.map((o) => {
+                      const on = picked === o.value;
+                      return (
+                        <button
+                          key={o.value}
+                          type="button"
+                          onClick={() => setIntent(tid, o.value)}
+                          className={
+                            on
+                              ? 'w-full rounded-xl border border-[#AB1942] bg-[#FDF5F7] px-3.5 py-2.5 text-left'
+                              : 'w-full rounded-xl border border-[#E8D9C2] bg-white px-3.5 py-2.5 text-left transition hover:border-[#AB1942]'
+                          }
+                        >
+                          <div className="text-sm text-[#2B2320]">{o.label}</div>
+                          <div className="mt-0.5 text-[11px] text-[#8A7E6A]">{o.hint}</div>
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+
           <button
             type="button"
             onClick={finish}
@@ -300,4 +346,5 @@ export function Wizard() {
     </div>
   );
 }
+
 

@@ -1,6 +1,6 @@
-import { create } from 'zustand';
+﻿import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
-import { AssessmentRecord, ItemId, Role, Stage } from '@/types/academic-assessment';
+import { AssessmentRecord, Intent, ItemId, Role, Stage, TalentItemId } from '@/types/academic-assessment';
 import { defaultRecordName } from '@/lib/academic-assessment/engine';
 
 export type Step = 'role' | 'stage' | 'province' | 'intro' | 'items' | 'result' | 'history';
@@ -21,6 +21,7 @@ interface AcademicAssessmentState {
   startItems: () => void;
   goBack: () => void;
   setScore: (id: ItemId, score: number) => void;
+  setIntent: (id: TalentItemId, intent: Intent) => void;
   finish: () => void;
   /** 重新测评：新建一条记录回到第一步（不能只是跳转到当前页） */
   reset: () => void;
@@ -46,6 +47,7 @@ function createRecord(existing: AssessmentRecord[]): AssessmentRecord {
     stage: null,
     province: '',
     scores: {},
+    intents: {},
     createdAt: new Date().toISOString(),
     completedAt: null,
   };
@@ -71,6 +73,7 @@ function isRecord(v: unknown): v is AssessmentRecord {
     typeof r.province === 'string' &&
     typeof r.scores === 'object' &&
     r.scores !== null &&
+    (r.intents === undefined || typeof r.intents === 'object') &&
     typeof r.createdAt === 'string'
   );
 }
@@ -123,6 +126,14 @@ export const useAcademicAssessmentStore = create<AcademicAssessmentState>()(
             records: patchActive(s.records, s.activeId, (r) => ({
               ...r,
               scores: { ...r.scores, [id]: score },
+            })),
+          })),
+
+        setIntent: (id, intent) =>
+          set((s) => ({
+            records: patchActive(s.records, s.activeId, (r) => ({
+              ...r,
+              intents: { ...r.intents, [id]: intent },
             })),
           })),
 
@@ -182,7 +193,9 @@ export const useAcademicAssessmentStore = create<AcademicAssessmentState>()(
             const state = (parsed as { state?: unknown }).state;
             if (!state || typeof state !== 'object') return null;
             const st = state as Record<string, unknown>;
-            const records = Array.isArray(st.records) ? st.records.filter(isRecord) : [];
+            const records = Array.isArray(st.records)
+              ? st.records.filter(isRecord).map((r) => ({ ...r, intents: r.intents ?? {} }))
+              : [];
             const activeId =
               typeof st.activeId === 'string' && records.some((r) => r.id === st.activeId)
                 ? st.activeId
@@ -210,3 +223,4 @@ export function useActiveRecord(): AssessmentRecord | null {
   const activeId = useAcademicAssessmentStore((s) => s.activeId);
   return records.find((r) => r.id === activeId) ?? null;
 }
+

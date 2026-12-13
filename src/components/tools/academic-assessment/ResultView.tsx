@@ -7,6 +7,7 @@ import {
   ENDING,
   EXTRA_34,
   FOOTER,
+  INTENT_TEXT,
   METHODS,
   POLICY,
   STAGE_TIP,
@@ -160,14 +161,20 @@ export function ResultView({ record }: { record: AssessmentRecord }) {
         {(['art', 'sports'] as const).map((id) => {
           const s = scoreOf(record, id);
           const level = channelLevel(stage, s);
+          const intent = record.intents[id] ?? 'unsure';
           return (
             <div key={id} className="mt-3">
               <div className="text-xs font-semibold text-[#2B2320]">
                 {ITEM_BY_ID[id].title}（{s} 分）
               </div>
               <p className="mt-1 text-sm leading-relaxed text-[#5C5349]">
-                <RichText text={CHANNEL[stage][id][level]} />
+                <RichText text={INTENT_TEXT[intent]} />
               </p>
+              {intent === 'hobby' ? null : (
+                <p className="mt-1.5 text-sm leading-relaxed text-[#5C5349]">
+                  <RichText text={CHANNEL[stage][id][level]} />
+                </p>
+              )}
             </div>
           );
         })}

@@ -2,6 +2,10 @@ export type Role = 'student' | 'parent';
 export type Stage = 'junior' | 'senior';
 export type ItemId = 'logic' | 'memory' | 'language' | 'art' | 'sports';
 export type AcademicItemId = 'logic' | 'memory' | 'language';
+/** 特长是否打算走升学通道 */
+export type Intent = 'path' | 'hobby' | 'unsure';
+export type TalentItemId = 'art' | 'sports';
+export const TALENT_ITEMS: TalentItemId[] = ['art', 'sports'];
 
 export const ACADEMIC_ITEMS: AcademicItemId[] = ['logic', 'memory', 'language'];
 export const ALL_ITEMS: ItemId[] = ['logic', 'memory', 'language', 'art', 'sports'];
@@ -34,6 +38,8 @@ export interface AssessmentRecord {
   stage: Stage | null;
   province: string;
   scores: Partial<Record<ItemId, number>>;
+  /** 特长意向：才艺与体育各一个 */
+  intents: Partial<Record<TalentItemId, Intent>>;
   createdAt: string;
   completedAt: string | null;
 }
