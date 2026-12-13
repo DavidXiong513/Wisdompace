@@ -513,6 +513,46 @@ export default function ServicesPage() {
                 ) : null}
               </div>
             ))}
+
+            {/* 学业能力自测入口：面向中学生与家长，与上方 6 张咨询卡不同人群，
+                放在网格末尾并跨两列，避免第 7 张卡落单留半格空白。 */}
+            <div className="as-card p-5 lg:col-span-2">
+              <div className="lg:grid lg:grid-cols-12 lg:items-center lg:gap-8">
+                <div className="lg:col-span-8">
+                  <div className="mb-2 flex items-center gap-2">
+                    <h3 className="as-serif text-lg font-bold text-[var(--as-primary-700)]">
+                      学业能力自测
+                    </h3>
+                  </div>
+                  <p className="text-xl font-bold text-[var(--as-accent)]">免费</p>
+                  <p className="mt-2 text-sm leading-relaxed text-[var(--as-gray-600)]">
+                    给中学生和家长的一份自测：看清孩子的学习能力结构——哪块是长板、哪块是短板、下一步往哪儿使劲最划算。2 分钟完成，给出行动建议与特长通道判断。
+                  </p>
+                  <p className="mt-2 text-xs leading-relaxed text-[var(--as-gray-500)]">
+                    仅供参考，不预测升学结果；招生政策以当地当年规定为准。
+                  </p>
+                </div>
+                <div className="mt-4 lg:col-span-4 lg:mt-0 lg:flex lg:flex-col lg:items-end lg:gap-4">
+                  <div className="flex flex-wrap gap-2 lg:justify-end">
+                    {['五项能力结构', '行动建议', '特长通道识别'].map(f => (
+                      <span
+                        key={f}
+                        className="rounded-full bg-[var(--as-primary-50)] px-2.5 py-0.5 text-xs text-[var(--as-primary-600)]"
+                      >
+                        {f}
+                      </span>
+                    ))}
+                  </div>
+                  <Link
+                    scroll={false}
+                    href="/tools/academic-assessment"
+                    className="mt-3 inline-block rounded-md bg-[var(--as-primary-600)] px-4 py-2 text-sm font-medium text-white transition hover:bg-[var(--as-primary-700)] lg:mt-0"
+                  >
+                    立即体验 →
+                  </Link>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
