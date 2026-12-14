@@ -59,10 +59,10 @@ function ItemCard({ id, role, stage }: { id: ItemId; role: Role; stage: Stage })
   const raw = scores[id];
   const touched = typeof raw === 'number';
   const unknown = raw === null;
-  // 未打分时滑块停在中间但置灰：不做预填，避免把答案往中间锚定。
-  // 记录里没有值就不算分，必须逐项拖过才能看结果。
-  const value = touched ? (raw as number) : 5;
-  const current = bandIndex(value);
+  // 未打分时滑块停在最左并置灰：不预填任何分数，避免把答案往中间锚定。
+  // 记录里没有值就不算分，必须逐项点过或拖过才能看结果。
+  const value = touched ? (raw as number) : 0;
+  const current = touched ? bandIndex(value) : -1;
   const who = role === 'parent' ? '孩子' : '你';
 
   return (
@@ -84,24 +84,28 @@ function ItemCard({ id, role, stage }: { id: ItemId; role: Role; stage: Stage })
         </p>
       ) : null}
 
-      <div className="mt-4 space-y-1">
+      <p className="mt-3 text-[11px] text-[#A89F97]">点下面任意一档，或拖动滑块微调</p>
+      <div className="mt-1.5 space-y-1">
         {item.bands.map((band, i) => {
           const active = i === current;
           const range = band.range[0] === band.range[1] ? `${band.range[0]}` : `${band.range[0]}–${band.range[1]}`;
           return (
-            <div
+            <button
               key={range}
+              type="button"
+              aria-pressed={active}
+              onClick={() => setScore(id, band.range[0])}
               className={
                 active
-                  ? 'flex gap-2 rounded-lg bg-[#FDF5F7] px-2.5 py-1.5 text-xs leading-relaxed text-[#2B2320] ring-1 ring-[#AB1942]/30'
-                  : 'flex gap-2 px-2.5 py-1.5 text-xs leading-relaxed text-[#8A7E6A]'
+                  ? 'flex min-h-[40px] w-full items-center gap-2 rounded-lg bg-[#FDF5F7] px-2.5 py-1.5 text-left text-xs leading-relaxed text-[#2B2320] ring-1 ring-[#AB1942]/30'
+                  : 'flex min-h-[40px] w-full items-center gap-2 rounded-lg px-2.5 py-1.5 text-left text-xs leading-relaxed text-[#8A7E6A] transition hover:bg-[#F5F0E8]'
               }
             >
               <span className="w-9 shrink-0 font-semibold">{range}</span>
               <span>
                 <RichText text={stage === 'junior' ? band.junior : band.senior} />
               </span>
-            </div>
+            </button>
           );
         })}
       </div>
@@ -110,7 +114,7 @@ function ItemCard({ id, role, stage }: { id: ItemId; role: Role; stage: Stage })
         <div className="flex items-center justify-between text-xs text-[#8A7E6A]">
           <span>{unknown ? '这一项填了不清楚' : touched ? `${who}目前这一项` : '还没打分'}</span>
           <span className={touched ? 'text-base font-bold text-[#AB1942]' : 'text-xs text-[#A89F97]'}>
-            {unknown ? '不计入' : touched ? value : '拖动滑块'}
+            {unknown ? '不计入' : touched ? value : '未选择'}
           </span>
         </div>
         <input
@@ -122,8 +126,8 @@ function ItemCard({ id, role, stage }: { id: ItemId; role: Role; stage: Stage })
           disabled={unknown}
           aria-label={`${item.title} 评分`}
           onChange={(e) => setScore(id, Number(e.target.value))}
-          // 只拖到默认值 5 时 React 不会触发 onChange，所以按下即提交当前值：
-          // 否则「想打 5 分」的人怎么都记不进去。
+          // 滑块停在默认值时 React 不触发 onChange，所以按下即提交当前值：
+          // 否则「想打 0 分」的人怎么都记不进去。
           onPointerDown={(e) => setScore(id, Number((e.currentTarget as HTMLInputElement).value))}
           className={
             touched
