@@ -53,10 +53,12 @@ function ItemCard({ id, role, stage }: { id: ItemId; role: Role; stage: Stage })
     return rec?.scores ?? {};
   });
   const setScore = useAcademicAssessmentStore((s) => s.setScore);
+  const setUnknown = useAcademicAssessmentStore((s) => s.setUnknown);
 
   if (!item) return null;
   const raw = scores[id];
   const touched = typeof raw === 'number';
+  const unknown = raw === null;
   // 未打分时滑块停在中间但置灰：不做预填，避免把答案往中间锚定。
   // 记录里没有值就不算分，必须逐项拖过才能看结果。
   const value = touched ? (raw as number) : 5;
@@ -106,9 +108,9 @@ function ItemCard({ id, role, stage }: { id: ItemId; role: Role; stage: Stage })
 
       <div className="mt-4">
         <div className="flex items-center justify-between text-xs text-[#8A7E6A]">
-          <span>{touched ? `${who}目前这一项` : '还没打分'}</span>
+          <span>{unknown ? '这一项填了不清楚' : touched ? `${who}目前这一项` : '还没打分'}</span>
           <span className={touched ? 'text-base font-bold text-[#AB1942]' : 'text-xs text-[#A89F97]'}>
-            {touched ? value : '拖动滑块'}
+            {unknown ? '不计入' : touched ? value : '拖动滑块'}
           </span>
         </div>
         <input
@@ -117,17 +119,29 @@ function ItemCard({ id, role, stage }: { id: ItemId; role: Role; stage: Stage })
           max={10}
           step={1}
           value={value}
+          disabled={unknown}
           aria-label={`${item.title} 评分`}
           onChange={(e) => setScore(id, Number(e.target.value))}
           // 只拖到默认值 5 时 React 不会触发 onChange，所以按下即提交当前值：
           // 否则「想打 5 分」的人怎么都记不进去。
           onPointerDown={(e) => setScore(id, Number((e.currentTarget as HTMLInputElement).value))}
-          className={touched ? 'mt-1 w-full accent-[#AB1942]' : 'mt-1 w-full accent-[#C9A3AE] opacity-60'}
+          className={
+            touched
+              ? 'mt-1 w-full accent-[#AB1942]'
+              : 'mt-1 w-full accent-[#C9A3AE] opacity-60'
+          }
         />
         <div className="flex justify-between text-[11px] text-[#A89F97]">
           <span>0</span>
           <span>10</span>
         </div>
+        <button
+          type="button"
+          onClick={() => setUnknown(id, !unknown)}
+          className="mt-2 text-[11px] text-[#8A7E6A] underline decoration-dotted underline-offset-2 hover:text-[#5C5349]"
+        >
+          {unknown ? '其实我知道，回去选一个分数' : '这些我不清楚'}
+        </button>
       </div>
     </div>
   );
@@ -153,7 +167,7 @@ export function Wizard() {
   const stage = record.stage ?? 'senior';
   const introKey = `${role}-${stage}` as const;
   const itemsHint = `每一项拖动滑块打分，**选最像${role === 'parent' ? '孩子' : '你'}的那一档**，两档之间可以取中间值。`;
-  const missingScores = ITEMS.filter((item) => typeof record.scores[item.id] !== 'number').length;
+  const missingScores = ITEMS.filter((item) => record.scores[item.id] === undefined).length;
   const missingIntents = TALENT_ITEMS.filter((t) => !record.intents[t]).length;
   const missing = missingScores + missingIntents;
 
@@ -346,5 +360,6 @@ export function Wizard() {
     </div>
   );
 }
+
 
 

@@ -21,6 +21,8 @@ interface AcademicAssessmentState {
   startItems: () => void;
   goBack: () => void;
   setScore: (id: ItemId, score: number) => void;
+  /** 标记「不清楚」：true 记为 null（不计入计算），false 回到未答 */
+  setUnknown: (id: ItemId, unknown: boolean) => void;
   setIntent: (id: TalentItemId, intent: Intent) => void;
   finish: () => void;
   /** 重新测评：新建一条记录回到第一步（不能只是跳转到当前页） */
@@ -127,6 +129,19 @@ export const useAcademicAssessmentStore = create<AcademicAssessmentState>()(
               ...r,
               scores: { ...r.scores, [id]: score },
             })),
+          })),
+
+        setUnknown: (id, unknown) =>
+          set((s) => ({
+            records: patchActive(s.records, s.activeId, (r) => {
+              const next = { ...r.scores };
+              if (unknown) {
+                next[id] = null;
+              } else {
+                delete next[id];
+              }
+              return { ...r, scores: next };
+            }),
           })),
 
         setIntent: (id, intent) =>

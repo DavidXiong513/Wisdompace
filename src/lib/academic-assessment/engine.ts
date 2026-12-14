@@ -5,6 +5,7 @@ import {
   ItemId,
   Structure,
   StructureType,
+  Total,
 } from '@/types/academic-assessment';
 import { STRUCTURE_TEXT } from '@/data/academic-assessment/content';
 
@@ -27,40 +28,67 @@ export function nextBandStart(score: number): number | null {
   return null;
 }
 
-function get(scores: Partial<Record<ItemId, number>>, id: AcademicItemId): number {
+/**
+ * 分数三态：
+ *   number    = 打了分
+ *   null      = 填了「不清楚」→ 不计入任何计算
+ *   undefined = 还没答
+ */
+export type ScoreValue = number | null | undefined;
+
+export function isKnown(scores: Partial<Record<ItemId, ScoreValue>>, id: ItemId): boolean {
+  return typeof scores[id] === 'number';
+}
+
+export function knownScore(scores: Partial<Record<ItemId, ScoreValue>>, id: ItemId): number {
   const v = scores[id];
   return typeof v === 'number' ? v : 0;
 }
 
-/** 学术三项总分：等权相加，满分 30。不加权——权重没有依据，本身就是无源数据。 */
-export function academicTotal(scores: Partial<Record<ItemId, number>>): number {
-  return ACADEMIC_ITEMS.reduce((sum, id) => sum + get(scores, id), 0);
+/**
+ * 学术三项总分：等权相加。不加权——权重没有依据，本身就是无源数据。
+ * 填了「不清楚」的项不计入，max 随之变小。
+ */
+export function academicTotal(scores: Partial<Record<ItemId, ScoreValue>>): Total {
+  let total = 0;
+  let max = 0;
+  const unknown: AcademicItemId[] = [];
+  for (const id of ACADEMIC_ITEMS) {
+    if (isKnown(scores, id)) {
+      total += knownScore(scores, id);
+      max += 10;
+    } else {
+      unknown.push(id);
+    }
+  }
+  return { total, max, unknown };
 }
 
-export function detectStructure(scores: Partial<Record<ItemId, number>>): Structure {
-  const logic = get(scores, 'logic');
-  const memory = get(scores, 'memory');
-  const language = get(scores, 'language');
-  const vals = [logic, memory, language];
-  const max = Math.max(...vals);
-
+export function detectStructure(scores: Partial<Record<ItemId, ScoreValue>>): Structure {
+  const known = ACADEMIC_ITEMS.filter((id) => isKnown(scores, id));
   const mk = (type: StructureType): Structure => ({ type, ...STRUCTURE_TEXT[type] });
 
-  // 三项都在低位
+  // 可评的项不足两项，给不出结构判断
+  if (known.length < 2) return mk('unknown');
+
+  const vals = known.map((id) => knownScore(scores, id));
+  const max = Math.max(...vals);
+
+  // 已知项都在低位
   if (max <= 4) return mk('low');
 
-  // 偏科：某项比其余两项均低 ≥ 3
-  const weak = ACADEMIC_ITEMS.find((id) => {
-    const v = get(scores, id);
-    const others = ACADEMIC_ITEMS.filter((x) => x !== id).map((x) => get(scores, x));
+  // 偏科：某项比其余已知项均低 ≥ 3
+  const weak = known.find((id) => {
+    const v = knownScore(scores, id);
+    const others = known.filter((x) => x !== id).map((x) => knownScore(scores, x));
     return others.every((o) => o - v >= 3);
   });
   if (weak) return mk('weak');
 
-  // 突出：某项比其余两项均高 ≥ 2
-  const strong = ACADEMIC_ITEMS.find((id) => {
-    const v = get(scores, id);
-    const others = ACADEMIC_ITEMS.filter((x) => x !== id).map((x) => get(scores, x));
+  // 突出：某项比其余已知项均高 ≥ 2
+  const strong = known.find((id) => {
+    const v = knownScore(scores, id);
+    const others = known.filter((x) => x !== id).map((x) => knownScore(scores, x));
     return others.every((o) => v - o >= 2);
   });
   if (strong) return mk(strong);
@@ -71,10 +99,11 @@ export function detectStructure(scores: Partial<Record<ItemId, number>>): Struct
 /**
  * 行动建议：优先补「离上一档只差 1–2 分」的那一项，而不是最弱项。
  * 已在 7 分以上的项边际收益递减，先从 7 分以下的项里挑；都不满足再放宽到 9 分以下。
+ * 填了「不清楚」的项不参与。
  */
-export function pickAdvice(scores: Partial<Record<ItemId, number>>): Advice {
-  const withGap = ACADEMIC_ITEMS.map((id) => {
-    const v = get(scores, id);
+export function pickAdvice(scores: Partial<Record<ItemId, ScoreValue>>): Advice {
+  const withGap = ACADEMIC_ITEMS.filter((id) => isKnown(scores, id)).map((id) => {
+    const v = knownScore(scores, id);
     const next = nextBandStart(v);
     return { id, score: v, next, gap: next === null ? null : next - v };
   });

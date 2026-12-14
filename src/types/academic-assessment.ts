@@ -37,7 +37,7 @@ export interface AssessmentRecord {
   role: Role | null;
   stage: Stage | null;
   province: string;
-  scores: Partial<Record<ItemId, number>>;
+  scores: Partial<Record<ItemId, number | null>>;
   /** 特长意向：才艺与体育各一个 */
   intents: Partial<Record<TalentItemId, Intent>>;
   createdAt: string;
@@ -50,7 +50,8 @@ export type StructureType =
   | 'memory'
   | 'language'
   | 'weak'
-  | 'low';
+  | 'low'
+  | 'unknown';
 
 export interface Structure {
   type: StructureType;
@@ -63,4 +64,12 @@ export interface Advice {
   gap: number | null;
   nextBand: number | null;
   other: AcademicItemId | null;
+}
+
+/** 学术三项总分。max 随「不清楚」的项数变化，不满 30。 */
+export interface Total {
+  total: number;
+  max: number;
+  /** 填了「不清楚」的学术项 */
+  unknown: AcademicItemId[];
 }

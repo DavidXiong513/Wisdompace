@@ -54,7 +54,22 @@ export const STRUCTURE_TEXT: Record<StructureType, { label: string; desc: string
   language: { label: '表达突出型', desc: '语言是优势，论述与面试会受益。' },
   weak: { label: '偏科明显', desc: '存在明显短板。' },
   low: { label: '三项偏低', desc: '三项都在低位。' },
+  unknown: {
+    label: '暂时给不出结构判断',
+    desc: '学术三项里可评的不足两项，判不出结构。填了「不清楚」的项不参与计算。',
+  },
 };
+
+/** 结果页的参照系说明：自评偏差是双向的，低水平高估、高水平低估 */
+export const REFERENCE_FRAME = [
+  '**自评的参照系是你自己，不是全体学生。**',
+  '30 分看 40 分觉得「很厉害」，100 分看 90 分觉得「都很弱」——所以自评分数**不能当成水平排名**，也不能和同学比。',
+  '想校准的话：拿最近一次成绩单和年级排名横向对一次，比自评准得多。',
+];
+
+/** 填了「不清楚」时的说明 */
+export const UNKNOWN_NOTE =
+  '这一项填了「不清楚」，**不计入总分，也不参与结构判断**。如果这一项其实有明确表现，可以回去补上。';
 
 /** 行动建议里的具体做法 */
 export const METHODS: Record<AcademicItemId, string> = {

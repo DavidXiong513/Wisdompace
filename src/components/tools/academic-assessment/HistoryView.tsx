@@ -48,7 +48,7 @@ export function HistoryView() {
                   </div>
                   {done ? (
                     <span className="shrink-0 text-sm font-bold text-[#AB1942]">
-                      {academicTotal(r.scores)}/30
+                      {academicTotal(r.scores).total}/{academicTotal(r.scores).max}
                     </span>
                   ) : (
                     <span className="shrink-0 text-xs text-[#A89F97]">未完成</span>

@@ -10,8 +10,10 @@ import {
   INTENT_TEXT,
   METHODS,
   POLICY,
+  REFERENCE_FRAME,
   STAGE_TIP,
   TOTAL_NOTE,
+  UNKNOWN_NOTE,
   channelLevel,
 } from '@/data/academic-assessment/content';
 import {
@@ -19,16 +21,13 @@ import {
   detectStructure,
   formatDate,
   formatSigned,
+  isKnown,
+  knownScore,
   pickAdvice,
 } from '@/lib/academic-assessment/engine';
 import { useAcademicAssessmentStore } from '@/stores/academicAssessmentStore';
-import { ACADEMIC_ITEMS, AssessmentRecord } from '@/types/academic-assessment';
+import { ACADEMIC_ITEMS, AssessmentRecord, ItemId } from '@/types/academic-assessment';
 import { RichText } from './RichText';
-
-function scoreOf(rec: AssessmentRecord, id: keyof AssessmentRecord['scores']): number {
-  const v = rec.scores[id];
-  return typeof v === 'number' ? v : 0;
-}
 
 function CompareBlock({ current }: { current: AssessmentRecord }) {
   const records = useAcademicAssessmentStore((s) => s.records);
@@ -44,6 +43,11 @@ function CompareBlock({ current }: { current: AssessmentRecord }) {
   const isPrevious = base.id === done[done.length - 1].id;
   const curTotal = academicTotal(current.scores);
   const baseTotal = academicTotal(base.scores);
+  // 只有两次都评满三项时总分才可比
+  const totalComparable = curTotal.max === 30 && baseTotal.max === 30;
+  const comparable = ACADEMIC_ITEMS.filter(
+    (id) => isKnown(current.scores, id) && isKnown(base.scores, id)
+  );
 
   return (
     <div className="rounded-2xl border border-[#E8D9C2] bg-white p-5">
@@ -70,18 +74,29 @@ function CompareBlock({ current }: { current: AssessmentRecord }) {
       </p>
 
       <div className="mt-3 space-y-1.5 text-sm text-[#2B2320]">
-        <div>
-          学术三项总分 {baseTotal} → <strong>{curTotal}</strong>（{formatSigned(curTotal - baseTotal)}）
-        </div>
-        {ACADEMIC_ITEMS.map((id) => {
-          const a = scoreOf(base, id);
-          const b = scoreOf(current, id);
-          return (
-            <div key={id} className="text-xs text-[#5C5349]">
-              {ITEM_BY_ID[id].title} {a} → {b}（{formatSigned(b - a)}）
-            </div>
-          );
-        })}
+        {totalComparable ? (
+          <div>
+            学术三项总分 {baseTotal.total} → <strong>{curTotal.total}</strong>（
+            {formatSigned(curTotal.total - baseTotal.total)}）
+          </div>
+        ) : (
+          <div className="text-xs text-[#8A7E6A]">
+            两次记录里都有填「不清楚」的项，总分不可比，下面只逐项对比。
+          </div>
+        )}
+        {comparable.length ? (
+          comparable.map((id) => {
+            const a = knownScore(base.scores, id);
+            const b = knownScore(current.scores, id);
+            return (
+              <div key={id} className="text-xs text-[#5C5349]">
+                {ITEM_BY_ID[id].title} {a} → {b}（{formatSigned(b - a)}）
+              </div>
+            );
+          })
+        ) : (
+          <div className="text-xs text-[#8A7E6A]">两次没有同时评过的项可比。</div>
+        )}
       </div>
 
       <p className="mt-3 text-xs leading-relaxed text-[#8A7E6A]">
@@ -102,24 +117,42 @@ export function ResultView({ record }: { record: AssessmentRecord }) {
   const structure = detectStructure(record.scores);
   const advice = pickAdvice(record.scores);
   const policy = POLICY[stage].map((p) => p.replace('{province}', record.province || '本省'));
+  const talentUnknown = (['art', 'sports'] as const).filter((id) => record.scores[id] === null);
 
   return (
     <div className="mx-auto max-w-2xl space-y-4">
       <div className="rounded-2xl border border-[#E8D9C2] bg-white p-6">
         <p className="text-xs text-[#8A7E6A]">{record.name}</p>
         <h1 className="mt-1 text-xl font-bold text-[#2B2320]">
-          {who}的学业三项总分 <span className="text-[#AB1942]">{total}</span> / 30
+          {who}的学业三项总分 <span className="text-[#AB1942]">{total.total}</span> / {total.max}
         </h1>
         <div className="mt-3 flex flex-wrap gap-2 text-xs text-[#5C5349]">
           {ACADEMIC_ITEMS.map((id) => (
             <span key={id} className="rounded-full bg-[#F5F0E8] px-3 py-1">
-              {ITEM_BY_ID[id].title} {scoreOf(record, id)}
+              {ITEM_BY_ID[id].title}{' '}
+              {isKnown(record.scores, id) ? knownScore(record.scores, id) : '不清楚'}
             </span>
           ))}
         </div>
+        {total.unknown.length ? (
+          <p className="mt-3 text-xs leading-relaxed text-[#8A7E6A]">
+            <RichText text={UNKNOWN_NOTE} />
+          </p>
+        ) : null}
         <p className="mt-3 text-xs leading-relaxed text-[#8A7E6A]">
           <RichText text={TOTAL_NOTE} />
         </p>
+      </div>
+
+      <div className="rounded-2xl border border-[#E8D9C2] bg-white p-5">
+        <h2 className="text-sm font-bold text-[#2B2320]">怎么看待这个分数</h2>
+        <div className="mt-2 space-y-2 text-sm leading-relaxed text-[#5C5349]">
+          {REFERENCE_FRAME.map((p, i) => (
+            <p key={i}>
+              <RichText text={p} />
+            </p>
+          ))}
+        </div>
       </div>
 
       <div className="rounded-2xl border border-[#E8D9C2] bg-white p-5">
@@ -131,16 +164,12 @@ export function ResultView({ record }: { record: AssessmentRecord }) {
         <div className="rounded-2xl border border-[#E8D9C2] bg-white p-5">
           <h2 className="text-sm font-bold text-[#2B2320]">下一步往哪儿使劲</h2>
           <p className="mt-2 text-sm leading-relaxed text-[#5C5349]">
-            {ACADEMIC_ITEMS.filter((x) => x !== advice.item).length ? (
-              <>
-                {who}的三项里，<strong>{ITEM_BY_ID[advice.item].title}</strong>性价比最高——它离上一档只差{' '}
-                {advice.gap} 分
-                {advice.other && scoreOf(record, advice.other) >= 7
-                  ? `，而${ITEM_BY_ID[advice.other].title}已经接近上限，再投入收益有限`
-                  : ''}
-                。
-              </>
-            ) : null}
+            {who}的三项里，<strong>{ITEM_BY_ID[advice.item].title}</strong>性价比最高——它离上一档只差{' '}
+            {advice.gap} 分
+            {advice.other && isKnown(record.scores, advice.other) && knownScore(record.scores, advice.other) >= 7
+              ? `，而${ITEM_BY_ID[advice.other].title}已经接近上限，再投入收益有限`
+              : ''}
+            。
           </p>
           <p className="mt-2 text-sm leading-relaxed text-[#5C5349]">
             做法：{METHODS[advice.item]}。
@@ -151,17 +180,29 @@ export function ResultView({ record }: { record: AssessmentRecord }) {
         <div className="rounded-2xl border border-[#E8D9C2] bg-white p-5">
           <h2 className="text-sm font-bold text-[#2B2320]">下一步往哪儿使劲</h2>
           <p className="mt-2 text-sm leading-relaxed text-[#5C5349]">
-            三项都已经在最高档。这个阶段更值得做的是保持节奏，而不是继续加码。
+            可评的项都已经在最高档，或者可评的项太少。这个阶段更值得做的是保持节奏，而不是继续加码。
           </p>
         </div>
       )}
 
       <div className="rounded-2xl border border-[#E8D9C2] bg-white p-5">
         <h2 className="text-sm font-bold text-[#2B2320]">特长通道</h2>
-        {(['art', 'sports'] as const).map((id) => {
-          const s = scoreOf(record, id);
+        {(['art', 'sports'] as const).map((id: ItemId) => {
+          if (talentUnknown.includes(id as 'art' | 'sports')) {
+            return (
+              <div key={id} className="mt-3">
+                <div className="text-xs font-semibold text-[#2B2320]">
+                  {ITEM_BY_ID[id].title}（不清楚）
+                </div>
+                <p className="mt-1 text-sm leading-relaxed text-[#8A7E6A]">
+                  这一项填了「不清楚」，跳过通道判断。
+                </p>
+              </div>
+            );
+          }
+          const s = knownScore(record.scores, id);
           const level = channelLevel(stage, s);
-          const intent = record.intents[id] ?? 'unsure';
+          const intent = record.intents[id as 'art' | 'sports'] ?? 'unsure';
           return (
             <div key={id} className="mt-3">
               <div className="text-xs font-semibold text-[#2B2320]">
@@ -172,7 +213,7 @@ export function ResultView({ record }: { record: AssessmentRecord }) {
               </p>
               {intent === 'hobby' ? null : (
                 <p className="mt-1.5 text-sm leading-relaxed text-[#5C5349]">
-                  <RichText text={CHANNEL[stage][id][level]} />
+                  <RichText text={CHANNEL[stage][id as 'art' | 'sports'][level]} />
                 </p>
               )}
             </div>
