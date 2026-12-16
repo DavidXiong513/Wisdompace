@@ -1,0 +1,7401 @@
+{
+ "note": "岗位名 → 职业分类大典（2022 年版）职业中类代码。status=mapped 才有外部暴露度可对照；no_value 一律不显示外部值。",
+ "policy": "B 方案：映射不了的一律标「大典无对应中类」，不硬凑。最高领导层属大类 1（论文已排除）；中层管理岗大典归属不明确；其余未命中项需人工判断。",
+ "caveats": [
+  "论文 63 个中类 = 大典 79 个去掉大类 1（负责人 6）、大类 7（军人 4）、大类 8（1）、各类 xx-99（5）",
+  "大典按「职业工种」分类，本工具数据大量是「管理职级」，两套体系不完全对应",
+  "conf=low 的条目建议人工复核；no_value 条目按 B 方案不显示外部值"
+ ],
+ "stats": {
+  "rows": 2020,
+  "distinct_names": 738,
+  "by_status": {
+   "no_value": 998,
+   "mapped": 1022
+  },
+  "mappable_rows": 1022,
+  "mappable_pct": 50.6
+ },
+ "entries": [
+  {
+   "name": "市场总监",
+   "cat": "医疗护理",
+   "fam": "Marketing Director",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 34
+  },
+  {
+   "name": "市场经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 27
+  },
+  {
+   "name": "产品经理",
+   "cat": "医疗护理",
+   "fam": "PM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 24
+  },
+  {
+   "name": "销售总监",
+   "cat": "医疗护理",
+   "fam": "Sales Director",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 23
+  },
+  {
+   "name": "研发总监",
+   "cat": "医疗护理",
+   "fam": "R&D Director",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 21
+  },
+  {
+   "name": "生产经理",
+   "cat": "医疗护理",
+   "fam": "Plant Manager",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 20
+  },
+  {
+   "name": "项目经理",
+   "cat": "医疗护理",
+   "fam": "PM PJM",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 18
+  },
+  {
+   "name": "总经理",
+   "cat": "医疗护理",
+   "fam": "GM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 16
+  },
+  {
+   "name": "研发经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 14
+  },
+  {
+   "name": "质量经理",
+   "cat": "医疗护理",
+   "fam": "QA QC",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 14
+  },
+  {
+   "name": "销售经理",
+   "cat": "IT",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 14
+  },
+  {
+   "name": "供应链总监",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 13
+  },
+  {
+   "name": "采购总监",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 13
+  },
+  {
+   "name": "采购经理",
+   "cat": "生产制造",
+   "fam": "SCM",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 12
+  },
+  {
+   "name": "产品总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 11
+  },
+  {
+   "name": "工程经理",
+   "cat": "医疗护理",
+   "fam": "Engineering Manager",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 11
+  },
+  {
+   "name": "仓储经理",
+   "cat": "采购物流",
+   "fam": "Logistics",
+   "code": "4-02",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "交通运输、仓储物流和邮政业服务人员",
+   "rows": 10
+  },
+  {
+   "name": "大客户经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "4-05",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "金融服务人员",
+   "rows": 10
+  },
+  {
+   "name": "测试工程师",
+   "cat": "生产制造",
+   "fam": "QA",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 10
+  },
+  {
+   "name": "大区经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 9
+  },
+  {
+   "name": "投资总监",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 9
+  },
+  {
+   "name": "事业部总经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 8
+  },
+  {
+   "name": "供应链经理",
+   "cat": "医疗护理",
+   "fam": "SCM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 8
+  },
+  {
+   "name": "地区经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 8
+  },
+  {
+   "name": "大区销售经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 8
+  },
+  {
+   "name": "客户经理",
+   "cat": "金融",
+   "fam": "",
+   "code": "4-05",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "金融服务人员",
+   "rows": 8
+  },
+  {
+   "name": "投资经理",
+   "cat": "财务",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 8
+  },
+  {
+   "name": "电气工程师",
+   "cat": "房地产建筑",
+   "fam": "EE",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 8
+  },
+  {
+   "name": "运营经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 8
+  },
+  {
+   "name": "全国销售总监",
+   "cat": "生产制造",
+   "fam": "Sales Director",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 7
+  },
+  {
+   "name": "公关经理",
+   "cat": "生产制造",
+   "fam": "PR",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 7
+  },
+  {
+   "name": "合规总监",
+   "cat": "医疗护理",
+   "fam": "Compliance Director",
+   "code": "2-07",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "监察、法律、社会和宗教专业人员",
+   "rows": 7
+  },
+  {
+   "name": "质量总监",
+   "cat": "医疗护理",
+   "fam": "QA QC",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 7
+  },
+  {
+   "name": "运营总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 7
+  },
+  {
+   "name": "IoT解决方案架构师",
+   "cat": "生产制造",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 6
+  },
+  {
+   "name": "事业部总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 6
+  },
+  {
+   "name": "事业部经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 6
+  },
+  {
+   "name": "供应商开发经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 6
+  },
+  {
+   "name": "供应链计划经理",
+   "cat": "生产制造",
+   "fam": "SCM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 6
+  },
+  {
+   "name": "区域总经理",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 6
+  },
+  {
+   "name": "区域销售经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 6
+  },
+  {
+   "name": "医学总监",
+   "cat": "医疗护理",
+   "fam": "Medical Director MD",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 6
+  },
+  {
+   "name": "合规经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-07",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "监察、法律、社会和宗教专业人员",
+   "rows": 6
+  },
+  {
+   "name": "学科带头人",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 6
+  },
+  {
+   "name": "市场准入总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 6
+  },
+  {
+   "name": "市场准入经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 6
+  },
+  {
+   "name": "总经理/首席代表",
+   "cat": "生产制造",
+   "fam": "GM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 6
+  },
+  {
+   "name": "技术总监",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 6
+  },
+  {
+   "name": "技术服务",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 6
+  },
+  {
+   "name": "新能源研发总工",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 6
+  },
+  {
+   "name": "材料工程师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 6
+  },
+  {
+   "name": "物料计划经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 6
+  },
+  {
+   "name": "物流经理",
+   "cat": "生产制造",
+   "fam": "Logistics",
+   "code": "4-02",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "交通运输、仓储物流和邮政业服务人员",
+   "rows": 6
+  },
+  {
+   "name": "监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 6
+  },
+  {
+   "name": "质检员",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-08",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "技术辅助服务人员",
+   "rows": 6
+  },
+  {
+   "name": "软件工程师",
+   "cat": "生产制造",
+   "fam": "SE SDE RD",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 6
+  },
+  {
+   "name": "销售",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 6
+  },
+  {
+   "name": "首席执行官",
+   "cat": "医疗护理",
+   "fam": "CEO GM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 6
+  },
+  {
+   "name": "首席研究科学家",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "科学研究人员",
+   "rows": 6
+  },
+  {
+   "name": "首席运营官",
+   "cat": "医疗护理",
+   "fam": "COO",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 6
+  },
+  {
+   "name": "IT总监/负责人",
+   "cat": "IT",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 5
+  },
+  {
+   "name": "产品开发工程师",
+   "cat": "生产制造",
+   "fam": "SE SDE RD",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 5
+  },
+  {
+   "name": "公关总监",
+   "cat": "医疗护理",
+   "fam": "PR",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 5
+  },
+  {
+   "name": "区域经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 5
+  },
+  {
+   "name": "培训经理",
+   "cat": "医疗护理",
+   "fam": "L&D Manager",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 5
+  },
+  {
+   "name": "工厂总经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 5
+  },
+  {
+   "name": "政府事务总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 5
+  },
+  {
+   "name": "检测工程师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 5
+  },
+  {
+   "name": "电子商务总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 5
+  },
+  {
+   "name": "财务经理",
+   "cat": "财务",
+   "fam": "FM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 5
+  },
+  {
+   "name": "业务开发经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 4
+  },
+  {
+   "name": "业务拓展总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "业务拓展经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "中国籍校长",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 4
+  },
+  {
+   "name": "人力资源总监",
+   "cat": "人力资源",
+   "fam": "HRD",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "仓储总监",
+   "cat": "生产制造",
+   "fam": "Logistics",
+   "code": "4-02",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "交通运输、仓储物流和邮政业服务人员",
+   "rows": 4
+  },
+  {
+   "name": "信息安全专家",
+   "cat": "IT",
+   "fam": "Security",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 4
+  },
+  {
+   "name": "全国大客户经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-05",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "金融服务人员",
+   "rows": 4
+  },
+  {
+   "name": "内审副总裁助理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 4
+  },
+  {
+   "name": "前端开发",
+   "cat": "IT",
+   "fam": "SE SDE RD",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 4
+  },
+  {
+   "name": "医学经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 4
+  },
+  {
+   "name": "合规副总裁",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 4
+  },
+  {
+   "name": "四驱系统专家",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 4
+  },
+  {
+   "name": "城市总经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 4
+  },
+  {
+   "name": "大客户总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "客服",
+   "cat": "客户服务",
+   "fam": "CS",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 4
+  },
+  {
+   "name": "工厂厂长",
+   "cat": "医疗护理",
+   "fam": "Plant Manager",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 4
+  },
+  {
+   "name": "市场传播经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "市场运营总监",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "市场风险副总裁",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 4
+  },
+  {
+   "name": "幼儿园园长",
+   "cat": "教育培训",
+   "fam": "",
+   "code": "2-08",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "教学人员",
+   "rows": 4
+  },
+  {
+   "name": "店员",
+   "cat": "客户服务",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 4
+  },
+  {
+   "name": "开发工程师",
+   "cat": "IT",
+   "fam": "SE SDE RD",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 4
+  },
+  {
+   "name": "总监",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "技术应用总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "投行部总经理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 4
+  },
+  {
+   "name": "招商经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "4-06",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "房地产服务人员",
+   "rows": 4
+  },
+  {
+   "name": "新能源汽车项目经理",
+   "cat": "生产制造",
+   "fam": "PM PJM",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 4
+  },
+  {
+   "name": "机械工程师",
+   "cat": "生产制造",
+   "fam": "ME",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 4
+  },
+  {
+   "name": "法务总监",
+   "cat": "金融",
+   "fam": "GC Legal Head",
+   "code": "2-07",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "监察、法律、社会和宗教专业人员",
+   "rows": 4
+  },
+  {
+   "name": "物流总监",
+   "cat": "生产制造",
+   "fam": "Logistics",
+   "code": "4-02",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "交通运输、仓储物流和邮政业服务人员",
+   "rows": 4
+  },
+  {
+   "name": "生产/运营",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 4
+  },
+  {
+   "name": "生产总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "电子商务经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 4
+  },
+  {
+   "name": "电驱动硬件设计经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 4
+  },
+  {
+   "name": "电驱动系统总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 4
+  },
+  {
+   "name": "电驱动软件开发经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 4
+  },
+  {
+   "name": "算法专家",
+   "cat": "IT",
+   "fam": "Algorithm MLE",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 4
+  },
+  {
+   "name": "精益生产经理",
+   "cat": "医疗护理",
+   "fam": "Plant Manager",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 4
+  },
+  {
+   "name": "营销总监",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "财务总监",
+   "cat": "财务",
+   "fam": "FD",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "资源管理经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "车联网产品总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "车身轻量化专家",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 4
+  },
+  {
+   "name": "运维工程师",
+   "cat": "金融",
+   "fam": "DevOps SRE",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 4
+  },
+  {
+   "name": "运营副总裁",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 4
+  },
+  {
+   "name": "运输经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "通路行销经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "销售培训总监",
+   "cat": "医疗护理",
+   "fam": "L&D Director TD",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 4
+  },
+  {
+   "name": "销售效率优化总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 4
+  },
+  {
+   "name": "销售效率优化经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 4
+  },
+  {
+   "name": "间接采购总监",
+   "cat": "生产制造",
+   "fam": "SCM",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 4
+  },
+  {
+   "name": "需求规划经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "项目总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 4
+  },
+  {
+   "name": "首席医学官",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 4
+  },
+  {
+   "name": "高层管理",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 4
+  },
+  {
+   "name": "高级产品调研经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 4
+  },
+  {
+   "name": "高级客户经理",
+   "cat": "金融",
+   "fam": "",
+   "code": "4-05",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "金融服务人员",
+   "rows": 4
+  },
+  {
+   "name": "产品开发经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 3
+  },
+  {
+   "name": "区域销售总监",
+   "cat": "采购物流",
+   "fam": "Sales Director",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 3
+  },
+  {
+   "name": "医学翻译",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 3
+  },
+  {
+   "name": "医药代表",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 3
+  },
+  {
+   "name": "培训总监",
+   "cat": "人力资源",
+   "fam": "L&D Director TD",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 3
+  },
+  {
+   "name": "审计经理",
+   "cat": "财务",
+   "fam": "Audit",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 3
+  },
+  {
+   "name": "护士",
+   "cat": "医疗护理",
+   "fam": "RN",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 3
+  },
+  {
+   "name": "政府事务经理",
+   "cat": "市场",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 3
+  },
+  {
+   "name": "数字营销总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 3
+  },
+  {
+   "name": "数字营销经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 3
+  },
+  {
+   "name": "数据工程师/ETL开发",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 3
+  },
+  {
+   "name": "新产品导入（NPI）经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 3
+  },
+  {
+   "name": "注册总监",
+   "cat": "医疗护理",
+   "fam": "RA",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 3
+  },
+  {
+   "name": "研究员",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "科学研究人员",
+   "rows": 3
+  },
+  {
+   "name": "算法工程师",
+   "cat": "IT",
+   "fam": "Algorithm MLE",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 3
+  },
+  {
+   "name": "设备经理",
+   "cat": "生产制造",
+   "fam": "Engineering Manager",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 3
+  },
+  {
+   "name": "设计总监",
+   "cat": "销售",
+   "fam": "",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 3
+  },
+  {
+   "name": "设计经理",
+   "cat": "销售",
+   "fam": "",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 3
+  },
+  {
+   "name": "财务分析",
+   "cat": "财务",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 3
+  },
+  {
+   "name": "软件开发经理",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 3
+  },
+  {
+   "name": "首席风险官",
+   "cat": "金融",
+   "fam": "CRO",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 3
+  },
+  {
+   "name": "高级产品经理",
+   "cat": "医疗护理",
+   "fam": "PM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 3
+  },
+  {
+   "name": "高级采购工程师",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 3
+  },
+  {
+   "name": "4S店总经理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "ADAS技术总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "ADAS测试经理",
+   "cat": "生产制造",
+   "fam": "QA",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "ADAS算法经理",
+   "cat": "生产制造",
+   "fam": "Algorithm MLE",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "ADAS系统开发经理ADAS",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "ADAS软件开发经理ADAS",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "ADAS部门高级经理ADAS",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "ADAS项目经理",
+   "cat": "生产制造",
+   "fam": "PM PJM",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "APP产品总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "BIM技术总监",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "BMS开发经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "EPC设计管理岗",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 2
+  },
+  {
+   "name": "ERP顾问",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "FPGA专家",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "IC工艺开发专家",
+   "cat": "生产制造",
+   "fam": "Process",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "IC设计专家",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "IOT/物联网架构",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "IT服务台和桌面",
+   "cat": "IT",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "IT架构师",
+   "cat": "IT",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "Java开发",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "Java技术专家",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "OTC销售总监",
+   "cat": "医疗护理",
+   "fam": "Sales Director",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "OTC销售经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "PCB布局/电源管理/机械设计工程师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "S&OP/IBP经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "S&OP/IBP高级经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "SAP咨询顾问",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "SAP实施经理",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "SOC系统架构师",
+   "cat": "生产制造",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "SPV项目总",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "UI/UE设计师",
+   "cat": "生产制造",
+   "fam": "UI UX",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 2
+  },
+  {
+   "name": "V2X工程师/专家",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "业务分析经理",
+   "cat": "IT",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "业务总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "临床总监",
+   "cat": "医疗护理",
+   "fam": "Clinical",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 2
+  },
+  {
+   "name": "临床数据管理总监",
+   "cat": "医疗护理",
+   "fam": "Clinical",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 2
+  },
+  {
+   "name": "临床研究总监",
+   "cat": "医疗护理",
+   "fam": "Clinical",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 2
+  },
+  {
+   "name": "临床研究经理",
+   "cat": "医疗护理",
+   "fam": "Clinical",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 2
+  },
+  {
+   "name": "买手",
+   "cat": "采购物流",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "云架构师",
+   "cat": "采购物流",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "云计算架构师",
+   "cat": "IT",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "互金CEO",
+   "cat": "IT",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "交易员-副总裁",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "产品/品牌经理",
+   "cat": "生产制造",
+   "fam": "BM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "产品管理/市场副总裁",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "产品经理/总监",
+   "cat": "生产制造",
+   "fam": "PM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "产品经理（安全方向）",
+   "cat": "IT",
+   "fam": "PM",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "产品规划总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "人力资源业务合作伙伴",
+   "cat": "人力资源",
+   "fam": "HRBP",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "人力资源业务合作伙伴HR",
+   "cat": "人力资源",
+   "fam": "HRBP",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "人力资源副总裁",
+   "cat": "人力资源",
+   "fam": "CHO HRVP",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "人力资源经理",
+   "cat": "人力资源",
+   "fam": "HRM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "人员管理经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "仿真工程师/专家",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "企业大学执行院长",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "企业财务总监",
+   "cat": "金融",
+   "fam": "FD",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "企业财务管理总监",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "会计经理",
+   "cat": "财务",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "住院医",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 2
+  },
+  {
+   "name": "作物种植农场经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "5-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "农业生产人员",
+   "rows": 2
+  },
+  {
+   "name": "作物经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "供应商质量与开发总监",
+   "cat": "采购物流",
+   "fam": "QA QC",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "供应商质量与开发经理",
+   "cat": "采购物流",
+   "fam": "QA QC",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "供应商质量工程师",
+   "cat": "采购物流",
+   "fam": "QA QC",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "供应商质量总监",
+   "cat": "生产制造",
+   "fam": "QA QC",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "供应商质量经理",
+   "cat": "采购物流",
+   "fam": "QA QC",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "供应链副总裁",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "供应链流程优化经理",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "供应链金融事业部总经理",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "供应链金融风控专家",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "保荐代表人",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "信息副院长",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "信息安全工程师",
+   "cat": "IT",
+   "fam": "Security",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "信息技术总监",
+   "cat": "IT",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "信息技术经理",
+   "cat": "IT",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "信贷风险管理副总裁",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "债务资本市场总监",
+   "cat": "金融",
+   "fam": "Marketing Director",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "债务资本市场管理总监",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "债权/股权团队负责人",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "充电桩项目总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "全国市场总监",
+   "cat": "生产制造",
+   "fam": "Marketing Director",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "全国行业销售经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "全国销售VP(TOB)",
+   "cat": "教育培训",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "全国销售VP(TOC)",
+   "cat": "教育培训",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "公司业务部经理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "关务总监",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "养殖运营总经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "兽医总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "5-03",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "畜牧业生产人员",
+   "rows": 2
+  },
+  {
+   "name": "兽药注册经理",
+   "cat": "生产制造",
+   "fam": "RA",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "内外饰总监/总工",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "内科科室主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "农药法规事务经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "出纳",
+   "cat": "金融",
+   "fam": "Cashier",
+   "code": "4-05",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "金融服务人员",
+   "rows": 2
+  },
+  {
+   "name": "分行行长",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "创意总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "创意群总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "制剂开发总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "制造/规划总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "前期部经理",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "副总",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "副总经理",
+   "cat": "医疗护理",
+   "fam": "VP",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "副总裁",
+   "cat": "采购物流",
+   "fam": "VP",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "动力总成总监/总工",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "动力电池总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "化学工艺合成总监",
+   "cat": "医疗护理",
+   "fam": "Process",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "区块链开发",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "区域市场经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "区域运营总监",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "区域销售总监(TOB)",
+   "cat": "教育培训",
+   "fam": "Sales Director",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "区域销售总监(TOC)",
+   "cat": "教育培训",
+   "fam": "Sales Director",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "医保主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "医务总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "医务科主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "医学影像岗",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 2
+  },
+  {
+   "name": "医学检验中心主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 2
+  },
+  {
+   "name": "医学联络官",
+   "cat": "医疗护理",
+   "fam": "MSL",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 2
+  },
+  {
+   "name": "医疗事业群副总裁",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "医疗事业部总经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "医疗副院长",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "厂长/总经理",
+   "cat": "生产制造",
+   "fam": "Plant Manager",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "叶片设计专家",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "后勤副院长",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "后端工程师",
+   "cat": "金融",
+   "fam": "SE SDE RD",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "品类采购经理",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 2
+  },
+  {
+   "name": "售前/售后工程师",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "售前工程师",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "售后工程师",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "售后市场销售经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "售后总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "商业地产",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "4-06",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "房地产服务人员",
+   "rows": 2
+  },
+  {
+   "name": "商业智能分析师/顾问（数据可视化报告）",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "商业项目总经理",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "商务BD经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 2
+  },
+  {
+   "name": "商务拓展总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "商务经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 2
+  },
+  {
+   "name": "商品总监",
+   "cat": "销售",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "商品经理",
+   "cat": "销售",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "国内销售经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "国际税务总监",
+   "cat": "财务",
+   "fam": "Tax",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "地产金融投资负责人",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "地图架构师",
+   "cat": "生产制造",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "基因编译与生物科学家",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "科学研究人员",
+   "rows": 2
+  },
+  {
+   "name": "基础架构技术专家",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "基金经理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "基金经理助理",
+   "cat": "金融",
+   "fam": "",
+   "code": "3-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "行政办事及辅助人员",
+   "rows": 2
+  },
+  {
+   "name": "外科科室主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "外籍校长",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "大区商务经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 2
+  },
+  {
+   "name": "大区市场经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "大客户经理/批售经理Key",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-05",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "金融服务人员",
+   "rows": 2
+  },
+  {
+   "name": "大数据专家",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "媒介总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "学科主讲老师",
+   "cat": "教育培训",
+   "fam": "",
+   "code": "2-08",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "教学人员",
+   "rows": 2
+  },
+  {
+   "name": "学科教学负责人",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "学科教师",
+   "cat": "教育培训",
+   "fam": "",
+   "code": "2-08",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "教学人员",
+   "rows": 2
+  },
+  {
+   "name": "学科教研老师",
+   "cat": "教育培训",
+   "fam": "",
+   "code": "2-08",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "教学人员",
+   "rows": 2
+  },
+  {
+   "name": "学科教研负责人",
+   "cat": "教育培训",
+   "fam": "",
+   "code": "2-08",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "教学人员",
+   "rows": 2
+  },
+  {
+   "name": "安全合规工程师/专家",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-07",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "监察、法律、社会和宗教专业人员",
+   "rows": 2
+  },
+  {
+   "name": "安全研发工程师",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "安全解决方案专家",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "实验室指导/经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "实验室经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "审计总监",
+   "cat": "财务",
+   "fam": "Audit",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "客户关系副总裁",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "客户总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "客户服务总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "客户经理-副总裁",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "客户群总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "客户质量管理经理",
+   "cat": "生产制造",
+   "fam": "QA QC",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "客研总监",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "小区销售经理",
+   "cat": "金融",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "嵌入式安全专家",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "嵌入式模块专家",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "工厂(总)经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "工厂总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "工厂总经理|厂长",
+   "cat": "医疗护理",
+   "fam": "Plant Manager",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "工厂管理总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "工厂经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "工厂经理/厂长",
+   "cat": "医疗护理",
+   "fam": "Plant Manager",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "工程/技术总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "工程/技术经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "工程总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "工程管理经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "工程设计总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 2
+  },
+  {
+   "name": "工程部总监",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "工程部经理",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "工程部门总监",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "工程部门经理",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "工艺开发",
+   "cat": "医疗护理",
+   "fam": "Process",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "市场|客研",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "市场主管",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "市场及业务拓展|营销",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "市场战略策划总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-10",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "新闻出版、文化专业人员",
+   "rows": 2
+  },
+  {
+   "name": "市场研究经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "市场经理-会员营销方向",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "市场经理-内容营销方向",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-10",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "新闻出版、文化专业人员",
+   "rows": 2
+  },
+  {
+   "name": "市场经理-推广方向",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "市场经理-数据方向",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "市场经理-新媒体方向",
+   "cat": "生产制造",
+   "fam": "Content",
+   "code": "2-10",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "新闻出版、文化专业人员",
+   "rows": 2
+  },
+  {
+   "name": "市场运营",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "平台架构师",
+   "cat": "IT",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "库存规划经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "应用工程师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "应用开发经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "应用经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "建筑设计师",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 2
+  },
+  {
+   "name": "建筑设计经理",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 2
+  },
+  {
+   "name": "影像科主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 2
+  },
+  {
+   "name": "总校长",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "总经济师",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "总裁/首席执行官",
+   "cat": "采购物流",
+   "fam": "CEO GM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "成本总监",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "执行董事",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "技术/配方开发总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "技术副总（水务）",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "4-11",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "电力、燃气及水供应服务人员",
+   "rows": 2
+  },
+  {
+   "name": "技术服务总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "技术服务部经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "投融资总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "投融资总监/副总裁",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "投行专员",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "投行质控（债）",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "投行部副总经理",
+   "cat": "金融",
+   "fam": "VP",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "投行部室经理",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "投行项目负责人",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "投资专员",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "投资副总",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "护士长",
+   "cat": "医疗护理",
+   "fam": "RN",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 2
+  },
+  {
+   "name": "护理总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "护理经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "护理部主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "招商总监",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "4-06",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "房地产服务人员",
+   "rows": 2
+  },
+  {
+   "name": "招聘总监",
+   "cat": "人力资源",
+   "fam": "TA Director",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "招聘经理",
+   "cat": "人力资源",
+   "fam": "TA Manager",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "授信审批主管",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "授信审批岗",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "授信审批总经理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "推荐算法工程师",
+   "cat": "生产制造",
+   "fam": "Algorithm MLE",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "搜索营销总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "操作经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "支行行长",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "政府关系总监",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "政府关系经理",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "教学总监",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "教育运营总监",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "教辅总监",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "数字化产品开发经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "数字化战略总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "数字化营销经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "数字化转型",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "数据安全专家",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "数据库",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "数据总监",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "数据挖掘",
+   "cat": "IT",
+   "fam": "DS DA",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "数据科学家",
+   "cat": "医疗护理",
+   "fam": "DS DA",
+   "code": "2-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "科学研究人员",
+   "rows": 2
+  },
+  {
+   "name": "整车认证经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "整车集成总监/总工",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "新业务战略开发总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "新产品导入（NPI）工程师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "新能源战略总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "智能化工程师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "智能化总工程师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "术官",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "机关安全总监",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "机关质量总监",
+   "cat": "房地产建筑",
+   "fam": "QA QC",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "机电主管",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "架构师",
+   "cat": "IT",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "检验科主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 2
+  },
+  {
+   "name": "水生态修复高级工程师",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "法务岗",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-07",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "监察、法律、社会和宗教专业人员",
+   "rows": 2
+  },
+  {
+   "name": "法务经理",
+   "cat": "金融",
+   "fam": "Legal Manager",
+   "code": "2-07",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "监察、法律、社会和宗教专业人员",
+   "rows": 2
+  },
+  {
+   "name": "法规总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "法规经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "注册法规与政府事务",
+   "cat": "生产制造",
+   "fam": "RA",
+   "code": "2-07",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "监察、法律、社会和宗教专业人员",
+   "rows": 2
+  },
+  {
+   "name": "注册经理",
+   "cat": "医疗护理",
+   "fam": "RA",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "测试",
+   "cat": "金融",
+   "fam": "QA",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "测试专家",
+   "cat": "IT",
+   "fam": "QA",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "海外销售经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "深度学习专家",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "深度学习算法专家",
+   "cat": "生产制造",
+   "fam": "Algorithm MLE",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "渗透测试工程师/专家",
+   "cat": "IT",
+   "fam": "QA",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "渠道/分销总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "环境健康安全总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "环境健康安全经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "环境安全健康经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "现金产品管理副总裁",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "现金销售副总裁",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "生产主管",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "生产厂长",
+   "cat": "生产制造",
+   "fam": "Plant Manager",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "生产基地管理经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "生产工程师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "生产规划经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "生产计划经理物控经理PMC",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "生物信息学主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "生鲜采购总监",
+   "cat": "销售",
+   "fam": "SCM",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 2
+  },
+  {
+   "name": "生鲜采购经理",
+   "cat": "销售",
+   "fam": "SCM",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 2
+  },
+  {
+   "name": "用户增长策略高级经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "用户运营总监",
+   "cat": "生产制造",
+   "fam": "User Ops",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "电商平台总监",
+   "cat": "IT",
+   "fam": "E-commerce",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "电商推广经理",
+   "cat": "生产制造",
+   "fam": "E-commerce",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "电商数据经理",
+   "cat": "生产制造",
+   "fam": "E-commerce",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "电商经理",
+   "cat": "广告传媒",
+   "fam": "E-commerce",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "电商通路营销经理",
+   "cat": "生产制造",
+   "fam": "E-commerce",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "电子电器总监/总工",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "电控系统总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "电机设计经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 2
+  },
+  {
+   "name": "电站运维总监",
+   "cat": "生产制造",
+   "fam": "DevOps SRE",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "电站运维经理",
+   "cat": "生产制造",
+   "fam": "DevOps SRE",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "疫苗注册经理",
+   "cat": "生产制造",
+   "fam": "RA",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "病案主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "病理科主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "省区总经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "研发工程师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "研发总监/研究院院长",
+   "cat": "生产制造",
+   "fam": "R&D Director",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "研发项目经理",
+   "cat": "生产制造",
+   "fam": "PM PJM",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "研发首席工程师",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "硬件架构师",
+   "cat": "生产制造",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "社会化营销总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "社群运营",
+   "cat": "教育培训",
+   "fam": "User Ops",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "私人银行副总经理",
+   "cat": "金融",
+   "fam": "VP",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "私人银行总经理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "科室副主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "科室骨干",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 2
+  },
+  {
+   "name": "移动开发总监",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "移动端开发",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "税务总监",
+   "cat": "财务",
+   "fam": "Tax",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "税务经理",
+   "cat": "财务",
+   "fam": "Tax",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "策略总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "算法",
+   "cat": "金融",
+   "fam": "Algorithm MLE",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "算法工程师\\专家",
+   "cat": "生产制造",
+   "fam": "Algorithm MLE",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "管理报告副总裁助理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "精益生产/可持续",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "精益生产总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "系统",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "线上客户关系管理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "组件销售国别经理Country",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "组件销售经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "组织发展总监",
+   "cat": "人力资源",
+   "fam": "OD Director",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "组织发展经理",
+   "cat": "人力资源",
+   "fam": "OD Manager",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "经销商网络总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "统计总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "统计编程总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "维修经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "4-12",
+   "status": "mapped",
+   "conf": "low",
+   "reason": "修理及制作服务人员（与 6 类生产操作有交叉）",
+   "rows": 2
+  },
+  {
+   "name": "网络",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "网络信息安全工程师",
+   "cat": "IT",
+   "fam": "Security",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "网络工程师",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "股票研究分析师",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "股票研究副总裁",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "股票研究总监",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "自动化工程师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "自动驾驶CTO",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "自动驾驶产品总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "自动驾驶架构师",
+   "cat": "生产制造",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "自动驾驶研发总监",
+   "cat": "生产制造",
+   "fam": "R&D Director",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "自动驾驶研发经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "药剂科负责人",
+   "cat": "医疗护理",
+   "fam": "Pharmacist",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "药物发现总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "营运总监",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "营运经理",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "营销经理",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "董事会秘书",
+   "cat": "财务",
+   "fam": "Board Secretary",
+   "code": "3-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "行政办事及辅助人员",
+   "rows": 2
+  },
+  {
+   "name": "薪资福利经理",
+   "cat": "人力资源",
+   "fam": "C&B Manager",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "薪酬福利总监",
+   "cat": "人力资源",
+   "fam": "C&B Director",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "融资总监",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "行业总监-运营方向",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "行业经理-运营方向",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "补货经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "规划总监",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "规培住院医",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 2
+  },
+  {
+   "name": "解决方案经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "计划总监",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "计算机视觉专家",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "设计部门总监",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 2
+  },
+  {
+   "name": "设计部门经理",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 2
+  },
+  {
+   "name": "诊所经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "语音开发专家",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "语音开发经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "课程研发总监",
+   "cat": "教育培训",
+   "fam": "R&D Director",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "财务共享中心负责人",
+   "cat": "财务",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "财务共享服务中心负责人",
+   "cat": "财务",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "财务分析经理",
+   "cat": "财务",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "财务文员",
+   "cat": "财务",
+   "fam": "",
+   "code": "3-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "行政办事及辅助人员",
+   "rows": 2
+  },
+  {
+   "name": "财务管控副总裁助理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "财务管控副总裁助理Finance",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "财富管理",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "财富管理销售副总裁",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "质控主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "质控总监",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "质检经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "4-08",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "技术辅助服务人员",
+   "rows": 2
+  },
+  {
+   "name": "质量体系与合规经理",
+   "cat": "医疗护理",
+   "fam": "QA QC",
+   "code": "2-07",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "监察、法律、社会和宗教专业人员",
+   "rows": 2
+  },
+  {
+   "name": "质量体系与合规经理Quality",
+   "cat": "医疗护理",
+   "fam": "QA QC",
+   "code": "2-07",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "监察、法律、社会和宗教专业人员",
+   "rows": 2
+  },
+  {
+   "name": "质量法规经理",
+   "cat": "医疗护理",
+   "fam": "QA QC",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "质量稽查/控制总监",
+   "cat": "医疗护理",
+   "fam": "QA QC",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "质量稽查/控制经理",
+   "cat": "医疗护理",
+   "fam": "QA QC",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "质量管理经理",
+   "cat": "生产制造",
+   "fam": "QA QC",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "贸易合规总监",
+   "cat": "采购物流",
+   "fam": "Compliance Director",
+   "code": "2-07",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "监察、法律、社会和宗教专业人员",
+   "rows": 2
+  },
+  {
+   "name": "贸易合规经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": "2-07",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "监察、法律、社会和宗教专业人员",
+   "rows": 2
+  },
+  {
+   "name": "贸易融资产品管理副总裁Trade",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "贸易融资销售副总裁",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "资产监控与处置主管",
+   "cat": "金融",
+   "fam": "",
+   "code": "3-02",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "安全和消防及辅助人员",
+   "rows": 2
+  },
+  {
+   "name": "资产监控与处置岗",
+   "cat": "金融",
+   "fam": "",
+   "code": "3-02",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "安全和消防及辅助人员",
+   "rows": 2
+  },
+  {
+   "name": "资产监控与处置总经理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "资产管理部产品经理PM-Assets",
+   "cat": "金融",
+   "fam": "PM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "资产管理部副总经理Vice",
+   "cat": "金融",
+   "fam": "VP",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "资产管理部室经理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "资产管理部总经理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "资深专家",
+   "cat": "采购物流",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "资深数字营销产品经理",
+   "cat": "生产制造",
+   "fam": "PM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "资金总监",
+   "cat": "财务",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "跨境电商产品总监",
+   "cat": "采购物流",
+   "fam": "E-commerce",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "车联网总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "车联网负责人",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "车载娱乐系统总监\\专家",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "车载软件架构师",
+   "cat": "生产制造",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "软件架构师",
+   "cat": "生产制造",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "软件设计",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 2
+  },
+  {
+   "name": "运营副总",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "运营副院长",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "进口/出口经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "通路行销总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "造型总监/总工",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "遗传育种/基因总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "采购副总监",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 2
+  },
+  {
+   "name": "采购副总裁",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "采购工程师",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "采购流程优化经理",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 2
+  },
+  {
+   "name": "金融同业部产品经理Product",
+   "cat": "金融",
+   "fam": "PM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "金融同业部副总经理Vice",
+   "cat": "金融",
+   "fam": "VP",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "金融同业部室经理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "金融同业部总经理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "销售副总",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "销售培训经理",
+   "cat": "医疗护理",
+   "fam": "L&D Manager",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "销售大区总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "销售工程师",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "销售总经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "销售运营总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 2
+  },
+  {
+   "name": "销总监",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "间接采购经理",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 2
+  },
+  {
+   "name": "院感主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "院长",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "集团技术副总经理（副处）",
+   "cat": "房地产建筑",
+   "fam": "VP",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "零售总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "零售经理",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "零售运营总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "需求规划总监",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "音、视频算法",
+   "cat": "生产制造",
+   "fam": "Algorithm MLE",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "项目|成本",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "项目实施经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "项目工程",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "项目开发大区总监Development",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "项目开发经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "项目总工",
+   "cat": "房地产建筑",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "项目总监(新业务）",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "项目拓展经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "项目经理（EPC）",
+   "cat": "房地产建筑",
+   "fam": "PM PJM",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "项目营销总监",
+   "cat": "采购物流",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "项目规划实施经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "风控总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "风资源分析师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "风险总监",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "风险按揭副总裁",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "风险管理岗",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "风险管理部总经理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "风险经理",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "餐饮营运总监",
+   "cat": "销售",
+   "fam": "",
+   "code": "4-03",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "住宿和餐饮服务人员",
+   "rows": 2
+  },
+  {
+   "name": "餐饮营运经理",
+   "cat": "销售",
+   "fam": "",
+   "code": "4-03",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "住宿和餐饮服务人员",
+   "rows": 2
+  },
+  {
+   "name": "首席信息官",
+   "cat": "金融",
+   "fam": "CIO",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "首席医务官",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "首席医疗官",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "首席投资官",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 2
+  },
+  {
+   "name": "首席护理部主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "首席架构师",
+   "cat": "IT",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "首席科学家",
+   "cat": "医疗护理",
+   "fam": "Chief Scientist",
+   "code": "2-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "科学研究人员",
+   "rows": 2
+  },
+  {
+   "name": "首席营销官",
+   "cat": "教育培训",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "首席设计师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 2
+  },
+  {
+   "name": "首席财务官",
+   "cat": "财务",
+   "fam": "CFO",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 2
+  },
+  {
+   "name": "验证工程师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "验证经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "高压动力系统安全专家",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "高压动力系统安全专家High-Voltage",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "高级供应链经理",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "高级品牌经理",
+   "cat": "生产制造",
+   "fam": "BM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "高级品类采购经理",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 2
+  },
+  {
+   "name": "高级媒介经理",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "高级客户总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "高级库存规划经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "高级应用工程师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "高级开发经理",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "高级架构师",
+   "cat": "IT",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "高级研究员",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "科学研究人员",
+   "rows": 2
+  },
+  {
+   "name": "高级管理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 2
+  },
+  {
+   "name": "高级采购总监",
+   "cat": "采购物流",
+   "fam": "SCM",
+   "code": "4-07",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "租赁和商务服务人员",
+   "rows": 2
+  },
+  {
+   "name": "高级需求规划经理",
+   "cat": "采购物流",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 2
+  },
+  {
+   "name": "（高精）地图开发专家",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "（高精）地图架构师",
+   "cat": "生产制造",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 2
+  },
+  {
+   "name": "AI工程师",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "ERP/CRM/SAP经理",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "IT基础设施经理",
+   "cat": "IT",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "IT审计/安全经理",
+   "cat": "财务",
+   "fam": "Audit",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "MCN运营负责人",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "Oracle技术顾问",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "REITs项目运管岗",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "SAP技术顾问",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "SAP解决方案架构师",
+   "cat": "IT",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "UI设计师",
+   "cat": "IT",
+   "fam": "UI UX",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 1
+  },
+  {
+   "name": "python开发",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "临床研发医师",
+   "cat": "医疗护理",
+   "fam": "Clinical",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 1
+  },
+  {
+   "name": "临床研发总监",
+   "cat": "医疗护理",
+   "fam": "Clinical",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 1
+  },
+  {
+   "name": "临床研发经理",
+   "cat": "医疗护理",
+   "fam": "Clinical",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 1
+  },
+  {
+   "name": "买手总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 1
+  },
+  {
+   "name": "买手经理",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 1
+  },
+  {
+   "name": "产品开发总监",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "债券投资经理",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "券商副总经理",
+   "cat": "高级管理",
+   "fam": "VP",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "最高领导层 → 大典大类 1，论文已排除，无暴露度值",
+   "rows": 1
+  },
+  {
+   "name": "副主任医师",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 1
+  },
+  {
+   "name": "医学联络员",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 1
+  },
+  {
+   "name": "医院主任",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "品牌VP/GM",
+   "cat": "市场",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 1
+  },
+  {
+   "name": "品牌总监",
+   "cat": "市场",
+   "fam": "Brand Director",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "品牌经理",
+   "cat": "市场",
+   "fam": "BM",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "品牌营销总监",
+   "cat": "市场",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "品牌营销经理",
+   "cat": "市场",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "基础架构经理",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "大分子工艺开发总监",
+   "cat": "医疗护理",
+   "fam": "Process",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "工厂GM（不负责P&L）",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 1
+  },
+  {
+   "name": "工厂GM（负责P&L）",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 1
+  },
+  {
+   "name": "工艺工程经理",
+   "cat": "生产制造",
+   "fam": "Engineering Manager",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "市场活动经理",
+   "cat": "市场",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "广告经理",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "技术/基础/应用/架构师",
+   "cat": "IT",
+   "fam": "Architect",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "技术经理",
+   "cat": "IT",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "投资组合经理",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "投资者关系",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "投资者关系总监",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "投资银行业务承做",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "投资银行承揽岗",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "数字广告总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "数字广告经理",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "数据中心经理",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "数据架构",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "数据科学家（机器学习/建模）",
+   "cat": "IT",
+   "fam": "DS DA",
+   "code": "2-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "科学研究人员",
+   "rows": 1
+  },
+  {
+   "name": "服务交付经理",
+   "cat": "IT",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "机构销售部负责人",
+   "cat": "金融",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 1
+  },
+  {
+   "name": "机械/结构研发总监",
+   "cat": "生产制造",
+   "fam": "R&D Director",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "机械/结构研发经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "机械经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "渠道营销总监",
+   "cat": "市场",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 1
+  },
+  {
+   "name": "渠道营销经理",
+   "cat": "市场",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 1
+  },
+  {
+   "name": "渠道销售经理",
+   "cat": "销售",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 1
+  },
+  {
+   "name": "电商总监",
+   "cat": "广告传媒",
+   "fam": "E-commerce",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "电子/硬件研发总监",
+   "cat": "生产制造",
+   "fam": "R&D Director",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "电子/硬件研发经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "短视频编导",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": "2-10",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "新闻出版、文化专业人员",
+   "rows": 1
+  },
+  {
+   "name": "短视频运营负责人",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "硬件工程师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "硬件经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "程序经理",
+   "cat": "IT",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "精益经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "精算总监",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "精算负责人",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "股权分析师",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "自动化测试",
+   "cat": "IT",
+   "fam": "QA",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "营销推广总监",
+   "cat": "市场",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "营销推广经理",
+   "cat": "市场",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "衍生品销售经理",
+   "cat": "销售",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 1
+  },
+  {
+   "name": "视觉营销经理",
+   "cat": "市场",
+   "fam": "",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 1
+  },
+  {
+   "name": "诊断医学总监",
+   "cat": "医疗护理",
+   "fam": "Medical Director MD",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 1
+  },
+  {
+   "name": "诊断医学经理",
+   "cat": "医疗护理",
+   "fam": "",
+   "code": "2-05",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "卫生专业技术人员",
+   "rows": 1
+  },
+  {
+   "name": "质量保证与软件",
+   "cat": "IT",
+   "fam": "QA QC",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "规则未命中，大典无明确对应中类，需人工判断",
+   "rows": 1
+  },
+  {
+   "name": "资产管理总监",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "软件架构/解决方案架构",
+   "cat": "IT",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "软件经理",
+   "cat": "生产制造",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "重点客户总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "重点客户经理",
+   "cat": "销售",
+   "fam": "",
+   "code": "4-05",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "金融服务人员",
+   "rows": 1
+  },
+  {
+   "name": "零售设计总监",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 1
+  },
+  {
+   "name": "零售设计经理",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": "2-09",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "文学艺术、体育专业人员",
+   "rows": 1
+  },
+  {
+   "name": "项目工程师",
+   "cat": "生产制造",
+   "fam": "",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "风控经理",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "风险管理总监",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "风险管理经理",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "高级固定收入分析师",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "高级投资组合经理",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "高级私募经理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "高级股权分析师",
+   "cat": "金融",
+   "fam": "",
+   "code": "2-06",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "经济和金融专业人员",
+   "rows": 1
+  },
+  {
+   "name": "高级质量工程师",
+   "cat": "生产制造",
+   "fam": "QA QC",
+   "code": "2-02",
+   "status": "mapped",
+   "conf": "high",
+   "reason": "工程技术人员",
+   "rows": 1
+  },
+  {
+   "name": "高级资产管理经理",
+   "cat": "金融",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  },
+  {
+   "name": "高级销售经理",
+   "cat": "销售",
+   "fam": "",
+   "code": "4-01",
+   "status": "mapped",
+   "conf": "medium",
+   "reason": "批发与零售服务人员",
+   "rows": 1
+  },
+  {
+   "name": "高级零售经理",
+   "cat": "广告传媒",
+   "fam": "",
+   "code": null,
+   "status": "no_value",
+   "conf": "n/a",
+   "reason": "中层管理岗：大典对管理职级归属不明确，无可靠对应中类",
+   "rows": 1
+  }
+ ]
+}
