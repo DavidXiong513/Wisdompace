@@ -328,6 +328,22 @@
       font-family: Georgia, serif;
     }
 
+    /* ── 薪酬口径小字 ── */
+    .fineprint {
+      position: relative;
+      z-index: 2;
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.55;
+      letter-spacing: 0.04em;
+      text-align: center;
+    }
+    .fineprint strong {
+      color: var(--ink-soft);
+      font-weight: 600;
+    }
+
     /* ── 二维码面板 ── */
     .qr-panel {
       position: relative;
@@ -559,10 +575,14 @@
         <p>微信内长按二维码图片即可识别 · 相机或「扫一扫」同样可用</p>
         <div class="pill-row">
           <span class="pill pill-plain">无需登录即可用</span>
-          <span class="pill pill-warm">薪酬可溯源到公开报告</span>
+          <span class="pill pill-warm">薪酬可溯源 · 仅供参考</span>
         </div>
       </div>
     </section>
+
+    <p class="fineprint">
+      <strong>薪酬数字仅供参考</strong>：不同地域、不同公司差异较大，图表按公开报告取值，不代表具体岗位的实际薪酬。
+    </p>
 
     <footer class="footer">
       <span><strong>之后</strong>，也可以按行业再看一次</span>
